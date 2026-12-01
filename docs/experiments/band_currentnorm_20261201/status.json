@@ -1,0 +1,66 @@
+{
+  "observed_at": "2026-12-01T20:36:58+08:00",
+  "source_commit": "831e64b903f7ff56b1518320f3e478d21c4d1597",
+  "maximum_additional_gpus": 2,
+  "local_tests_passed": 209,
+  "gate_receipts": {
+    "4536389": {
+      "arm": "muonh_elr_control",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:01:49",
+      "steps": 6,
+      "logical_matrices": 196,
+      "norm_measurements": 2352,
+      "aus_measurements": 1176,
+      "vector_scalar_measurements": 18816,
+      "maximum_relative_norm_continuity_error": 0.0,
+      "trace_validation": "PASS"
+    },
+    "4536390": {
+      "arm": "band10_cone_currentnorm",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:01:49",
+      "steps": 6,
+      "logical_matrices": 196,
+      "norm_measurements": 2352,
+      "aus_measurements": 1176,
+      "vector_scalar_measurements": 18816,
+      "maximum_relative_norm_continuity_error": 0.0,
+      "max_trial_elr_lr_error": 5.042238626629114e-9,
+      "trace_validation": "PASS"
+    }
+  },
+  "main_runs": [
+    {
+      "job": "4536391",
+      "arm": "muonh_elr_control",
+      "state": "RUNNING",
+      "last_logged_iteration": 200,
+      "published_trace_steps": 200,
+      "logical_matrices": 196,
+      "finite_published_prefix": true,
+      "last_iteration_ms": 5465.6,
+      "skipped_iterations": 0,
+      "nan_iterations": 0,
+      "final_validation_loss": null
+    },
+    {
+      "job": "4536392",
+      "arm": "band10_cone_currentnorm",
+      "state": "RUNNING",
+      "last_logged_iteration": 200,
+      "published_trace_steps": 200,
+      "logical_matrices": 196,
+      "finite_published_prefix": true,
+      "last_iteration_ms": 5524.6,
+      "skipped_iterations": 0,
+      "nan_iterations": 0,
+      "final_validation_loss": null
+    }
+  ],
+  "momentum_recording": "updated ambient EMA; before source/cone projection and before updating W",
+  "plane": "orthogonal complement of current W; annulus interior diagnostic, not its feasible tangent",
+  "status_scope": "Dated startup snapshot, not a live dashboard or performance conclusion"
+}

@@ -1,6 +1,16 @@
 # Frobenius Sphere Experiments
 
-**Results and queue snapshot: November 27, 2026, 12:16 UTC+8**
+**Latest checked submission: December 1, 2026, 20:36 UTC+8**
+
+[Current-norm step and momentum tangency test](BAND_CURRENTNORM_ELR_20261201.md):
+B-current-norm **4536392** and native MuonH **4536391** are running after two
+passed CUDA/Megatron gates. Both reached step 200 with zero NaN/skips and
+finite every-step, every-matrix traces. Raw ambient M is recorded before any
+source/cone projection, alongside G/S, polar/update angles, norms and AUS.
+This checks the proposed step scaling and ELR interpretation; it is not yet
+a new performance result. The experiment uses two H20s total.
+
+**Earlier results and queue snapshot: November 27, 2026, 12:16 UTC+8**
 
 [Current MCSD tests](MCSD_SPHERE_STATUS_20261127.md): the two missing fixed-sphere
 3B arms are running: **4519941** (MCSD + unit-F, actual-ray AUS replay) and

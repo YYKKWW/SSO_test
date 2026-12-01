@@ -7,6 +7,7 @@ protocols and historical results are kept separate.
 | Start here | What it contains |
 |---|---|
 | **[Results overview](docs/experiments/FROBENIUS_3B_6B_SUMMARY.md)** | Key 3B/6B comparisons, curves and next tests |
+| **[Current-norm / raw-momentum test, December 1](docs/experiments/BAND_CURRENTNORM_ELR_20261201.md)** | B current-norm vs native MuonH; full 3B running, every-step raw M / polar angles and actual AUS |
 | **[MCSD status, November 27](docs/experiments/MCSD_SPHERE_STATUS_20261127.md)** | Fixed-sphere 3B pair running after passed H20 gates; completed MCSD results and next decisions kept separate |
 | [Completed annulus control, November 26](docs/experiments/FROBENIUS_BAND_AUS_RESULTS_20261126.md) | Archived B AUS replay; late loss nearly matches MuonH, not an MCSD performance win |
 | [Full band A/B, November 25](docs/experiments/FROBENIUS_BAND_RESULTS_20261125.md) | Completed full 3B; pilot gains reverse late; norm/AUS and polar-angle diagnostics |
@@ -19,7 +20,15 @@ protocols and historical results are kept separate.
 | [Complete history](docs/experiments/ALL_EXPERIMENTS.md) | LR/momentum/seed coverage, older protocols and cancellations |
 | [Related work](docs/experiments/FROBENIUS_RELATED_WORK.md) | Recent papers, applicability and testable hypotheses |
 
-**November 27, 12:16 UTC+8:** the fixed-sphere **MCSD + unit-F (4519941)**
+**December 1, 20:36 UTC+8:** B's current-norm step **4536392** and native
+MuonH observation control **4536391** are running, one H20 each, after both
+CUDA gates passed. Each has reached step 200 without NaN/skips. The observer
+records raw preprojection EMA, polar/update angles, norms and AUS at every
+matrix/update. The bounds stay fixed at [0.9R,1.1R]; only B's trial scale
+changes from R to the current norm. No full-budget outcome is available yet.
+[Protocol and verified receipts](docs/experiments/BAND_CURRENTNORM_ELR_20261201.md).
+
+**Archived snapshot, November 27, 12:16 UTC+8:** the fixed-sphere **MCSD + unit-F (4519941)**
 and **post-only (4519942)** full 3B jobs are running, each on one H20.
 Both six-update CUDA/Megatron gates passed with master-AUS error below
 6.2e-8. There is no new validation endpoint yet. Norm-band expansion is

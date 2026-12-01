@@ -1,0 +1,36 @@
+{
+  "source_commit": "831e64b903f7ff56b1518320f3e478d21c4d1597",
+  "maximum_additional_gpus": 2,
+  "main_steps": 11445,
+  "main_tokens": 3000238080,
+  "reference_job": 4427413,
+  "checkpoints": false,
+  "scalar_fields_per_matrix": 19,
+  "runs": [
+    {
+      "job": "4536389",
+      "arm": "muonh_elr_control",
+      "gate": true,
+      "dependency": null
+    },
+    {
+      "job": "4536390",
+      "arm": "band10_cone_currentnorm",
+      "gate": true,
+      "dependency": null
+    },
+    {
+      "job": "4536391",
+      "arm": "muonh_elr_control",
+      "gate": false,
+      "dependency": "afterok:4536389:4536390"
+    },
+    {
+      "job": "4536392",
+      "arm": "band10_cone_currentnorm",
+      "gate": false,
+      "dependency": "afterok:4536389:4536390"
+    }
+  ],
+  "inflight": null
+}
