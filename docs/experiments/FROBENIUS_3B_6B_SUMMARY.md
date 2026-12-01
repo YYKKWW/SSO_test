@@ -1,6 +1,16 @@
 # Frobenius Sphere Experiments
 
-**Latest checked submission: December 1, 2026, 20:36 UTC+8**
+**Latest checked submission: December 2, 2026, 00:37 UTC+8**
+
+[Full 3B projection ELR mechanism pair](PROJECTION_ELR_3B_20261202.md):
+**4537211** (ambient LMO input) and **4537212** (projected input) are running
+after both real CUDA gates passed; each reached step 100 without NaN/skips.
+They share momentum arithmetic,
+postprojection, unit-F, actual AUS targets and a common return. Every-step
+raw M/polar measurements and same-state eight-batch held-out audits are
+recorded on both trajectories. No final outcome is available yet.
+
+**Previous checked submission: December 1, 2026, 20:36 UTC+8**
 
 [Current-norm step and momentum tangency test](BAND_CURRENTNORM_ELR_20261201.md):
 B-current-norm **4536392** and native MuonH **4536391** are running after two

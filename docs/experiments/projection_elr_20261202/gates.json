@@ -1,0 +1,83 @@
+{
+  "observed_at": "2026-12-02T00:34:44+08:00",
+  "source_commit": "765097610c6ba7ee8c71253433e5e837a83f160f",
+  "verifier_sha256": "2ea5baf05f6c451727da428a9eecc1e3b90957ff3d12a9e47990a9133bba1d65",
+  "runs": [
+    {
+      "job": "4537209",
+      "arm": "ambient",
+      "gate": true,
+      "config_sha256": "b865ebb23640f28542b7d0c796cb228fd6f16bf04379ec3a852eba9603be05dc",
+      "validation": {
+        "6": 11.54049
+      },
+      "trace": {
+        "steps": 6,
+        "logical_matrices": 196,
+        "norm_measurements": 2352,
+        "aus_measurements": 1176,
+        "maximum_relative_norm_continuity_error": 0.0,
+        "vector_scalar_measurements": 18816,
+        "fields": [
+          "gradient_radial_cosine",
+          "gradient_norm",
+          "momentum_radial_cosine",
+          "momentum_norm",
+          "nesterov_source_radial_cosine",
+          "nesterov_source_norm",
+          "lmo_input_radial_cosine",
+          "lmo_input_norm",
+          "polar_radial_cosine",
+          "polar_norm",
+          "descent_radial_cosine",
+          "descent_norm",
+          "trial_elr",
+          "aus",
+          "nominal_lr",
+          "relative_returned_displacement"
+        ],
+        "max_abs_replay_error": 9.202528872265248e-08
+      },
+      "heldout_candidates": 63,
+      "heldout_microbatches_per_candidate": 8
+    },
+    {
+      "job": "4537210",
+      "arm": "all",
+      "gate": true,
+      "config_sha256": "62eb5fe3208aabb0673305a291bba396dfdd907496065bd2ca2af73cf7cdb59f",
+      "validation": {
+        "6": 11.54041
+      },
+      "trace": {
+        "steps": 6,
+        "logical_matrices": 196,
+        "norm_measurements": 2352,
+        "aus_measurements": 1176,
+        "maximum_relative_norm_continuity_error": 0.0,
+        "vector_scalar_measurements": 18816,
+        "fields": [
+          "gradient_radial_cosine",
+          "gradient_norm",
+          "momentum_radial_cosine",
+          "momentum_norm",
+          "nesterov_source_radial_cosine",
+          "nesterov_source_norm",
+          "lmo_input_radial_cosine",
+          "lmo_input_norm",
+          "polar_radial_cosine",
+          "polar_norm",
+          "descent_radial_cosine",
+          "descent_norm",
+          "trial_elr",
+          "aus",
+          "nominal_lr",
+          "relative_returned_displacement"
+        ],
+        "max_abs_replay_error": 9.202528872265248e-08
+      },
+      "heldout_candidates": 63,
+      "heldout_microbatches_per_candidate": 8
+    }
+  ]
+}

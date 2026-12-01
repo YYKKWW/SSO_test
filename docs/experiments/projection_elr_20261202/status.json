@@ -1,0 +1,51 @@
+{
+  "observed_at": "2026-12-02T00:37:40+08:00",
+  "source_commit": "765097610c6ba7ee8c71253433e5e837a83f160f",
+  "maximum_additional_gpus": 2,
+  "full_steps": 11445,
+  "full_tokens": 3000238080,
+  "width": 256,
+  "seed": 1234,
+  "nominal_peak_lr": 0.01,
+  "beta": 0.95,
+  "nesterov": true,
+  "checkpoints": false,
+  "local_tests_passed": 307,
+  "gates": [
+    {"job": "4537209", "state": "COMPLETED", "exit": "0:0", "elapsed": "00:02:15"},
+    {"job": "4537210", "state": "COMPLETED", "exit": "0:0", "elapsed": "00:02:16"}
+  ],
+  "main_runs": [
+    {
+      "job": "4537211",
+      "input_rule": "ambient",
+      "state": "RUNNING",
+      "last_logged_step": 100,
+      "published_trace_steps": 100,
+      "max_abs_replay_error": 9.202528872265248e-8,
+      "rms_replay_error": 1.743625986698468e-9,
+      "nan_iterations": 0,
+      "skipped_iterations": 0,
+      "config_sha256": "dd0639ad4e271408fbedf7e57ae09b286caae0a4ccad11f19def46aae7655347"
+    },
+    {
+      "job": "4537212",
+      "input_rule": "all",
+      "state": "RUNNING",
+      "last_logged_step": 100,
+      "published_trace_steps": 100,
+      "max_abs_replay_error": 9.202528872265248e-8,
+      "rms_replay_error": 1.6805051615456575e-9,
+      "nan_iterations": 0,
+      "skipped_iterations": 0,
+      "config_sha256": "65a14735c3eaed8855e86d68200bb4dc5cebe3bf0df29007a6dfac2fa7310bad"
+    }
+  ],
+  "final_cpu_verifier": {"job": "4537236", "state": "PENDING", "gpus": 0, "dependency": "afterok:4537211:4537212"},
+  "superseded_attempt": {
+    "failed_gates": ["4537192", "4537193"],
+    "dependency_cancelled_mains": ["4537194", "4537195"],
+    "reason": "Missing logical-matrix name registration; failed before first optimizer update; receipts retained"
+  },
+  "claim_scope": "Canonical common-return matched-AUS mechanism comparison; not an untouched MuonH benchmark or final performance result"
+}
