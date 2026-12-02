@@ -1,5 +1,10 @@
 # Frobenius Sphere Experiments
 
+**Completed module/layer diagnostic:** [MuonH angles through all 11,445 updates](MUONH_MODULE_ANGLES_20261202.md)
+provides G/M/S/polar tables, all 196 matrix summaries, and layer-23 curves
+selected by full-run mean momentum angle. This completed diagnostic is
+separate from the dated training-progress snapshot below.
+
 **Latest progress: December 2, 2026, 15:01 UTC+8**
 
 [ELR projection interim readout](ELR_PROJECTION_PROGRESS_20261202.md): the

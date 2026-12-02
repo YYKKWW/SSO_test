@@ -7,6 +7,7 @@ protocols and historical results are kept separate.
 | Start here | What it contains |
 |---|---|
 | **[Results overview](docs/experiments/FROBENIUS_3B_6B_SUMMARY.md)** | Key 3B/6B comparisons, curves and next tests |
+| **[Momentum by module and layer](docs/experiments/MUONH_MODULE_ANGLES_20261202.md)** | Completed 3B native MuonH: seven-module table, all-layer heatmap and full layer-23 curves including msign |
 | **[ELR projection progress, December 2](docs/experiments/ELR_PROJECTION_PROGRESS_20261202.md)** | Equal-AUS early lead reverses by step 8800; radial robustness and held-out diagnostics kept separate |
 | **[Projection ELR 3B test, December 2](docs/experiments/PROJECTION_ELR_3B_20261202.md)** | Two full 3B arms running; common return/AUS, raw M and polar angles, paired eight-batch held-out diagnostics |
 | **[Current-norm / raw-momentum test, December 1](docs/experiments/BAND_CURRENTNORM_ELR_20261201.md)** | B current-norm vs native MuonH; full 3B running, every-step raw M / polar angles and actual AUS |
