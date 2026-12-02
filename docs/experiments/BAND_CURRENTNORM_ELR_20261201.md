@@ -1,5 +1,8 @@
 # Current Norm Band Update and Momentum Tangency Test
 
+**Completed:** see the [December 2 final readout](BAND_CURRENTNORM_RESULTS_20261202.md).
+The startup snapshot below is preserved separately from the final results.
+
 Submitted December 1, 2026. Two matched width-256, seed-1234 runs use the
 existing 3B data and original 11,445-update schedule. Each uses one H20;
 the batch never requests more than two GPUs. No checkpoints are saved.

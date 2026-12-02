@@ -1,5 +1,11 @@
 # Frobenius Sphere Experiments
 
+**Completed annulus update, December 2, 15:47 UTC+8:**
+[Current-norm B](BAND_CURRENTNORM_RESULTS_20261202.md) finishes full 3B at
+3.458393 vs matched MuonH 3.458490. Its late mean is lower by 0.000331,
+with 8/9 lower late evaluations. This improves on fixed-R B, but the gain
+is small, single-seed and still behind the historical NorMuon reference.
+
 **Completed module/layer diagnostic:** [MuonH angles through all 11,445 updates](MUONH_MODULE_ANGLES_20261202.md)
 provides G/M/S/polar tables, all 196 matrix summaries, and layer-23 curves
 selected by full-run mean momentum angle. This completed diagnostic is

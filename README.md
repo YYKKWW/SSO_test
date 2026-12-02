@@ -7,6 +7,7 @@ protocols and historical results are kept separate.
 | Start here | What it contains |
 |---|---|
 | **[Results overview](docs/experiments/FROBENIUS_3B_6B_SUMMARY.md)** | Key 3B/6B comparisons, curves and next tests |
+| **[Completed current-norm annulus](docs/experiments/BAND_CURRENTNORM_RESULTS_20261202.md)** | Full 3B: final 3.458393 vs MuonH 3.458490; lower late mean, small one-seed gain |
 | **[Momentum by module and layer](docs/experiments/MUONH_MODULE_ANGLES_20261202.md)** | Completed 3B native MuonH: seven-module table, all-layer heatmap and full layer-23 curves including msign |
 | **[ELR projection progress, December 2](docs/experiments/ELR_PROJECTION_PROGRESS_20261202.md)** | Equal-AUS early lead reverses by step 8800; radial robustness and held-out diagnostics kept separate |
 | **[Projection ELR 3B test, December 2](docs/experiments/PROJECTION_ELR_3B_20261202.md)** | Two full 3B arms running; common return/AUS, raw M and polar angles, paired eight-batch held-out diagnostics |
@@ -23,7 +24,13 @@ protocols and historical results are kept separate.
 | [Complete history](docs/experiments/ALL_EXPERIMENTS.md) | LR/momentum/seed coverage, older protocols and cancellations |
 | [Related work](docs/experiments/FROBENIUS_RELATED_WORK.md) | Recent papers, applicability and testable hypotheses |
 
-**December 2, 15:01 UTC+8:** the canonical pair is at about 8900 / 11445.
+**December 2, 15:47 UTC+8:** current-norm annulus B **4536392** and native
+MuonH observer **4536391** have completed full 3B. Final loss is 3.458393
+versus 3.458490; B's prespecified late mean is lower by 0.000331, winning
+8/9 late evaluations. The gain is small and single-seed; 83.2% of B's
+matrices end at the upper norm bound. [Final results and interpretation](docs/experiments/BAND_CURRENTNORM_RESULTS_20261202.md).
+
+**Earlier snapshot, December 2, 15:01 UTC+8:** the canonical pair is at about 8900 / 11445.
 Preprojection leads by 0.007635 at step 3000 but trails by 0.001492 at step
 8800. Equal-AUS postprojection equivalence and radial-perturbation robustness
 are verified numerically; eight-batch held-out outcomes remain state-dependent.
