@@ -7,6 +7,7 @@ protocols and historical results are kept separate.
 | Start here | What it contains |
 |---|---|
 | **[Results overview](docs/experiments/FROBENIUS_3B_6B_SUMMARY.md)** | Key 3B/6B comparisons, curves and next tests |
+| **[ELR projection progress, December 2](docs/experiments/ELR_PROJECTION_PROGRESS_20261202.md)** | Equal-AUS early lead reverses by step 8800; radial robustness and held-out diagnostics kept separate |
 | **[Projection ELR 3B test, December 2](docs/experiments/PROJECTION_ELR_3B_20261202.md)** | Two full 3B arms running; common return/AUS, raw M and polar angles, paired eight-batch held-out diagnostics |
 | **[Current-norm / raw-momentum test, December 1](docs/experiments/BAND_CURRENTNORM_ELR_20261201.md)** | B current-norm vs native MuonH; full 3B running, every-step raw M / polar angles and actual AUS |
 | **[MCSD status, November 27](docs/experiments/MCSD_SPHERE_STATUS_20261127.md)** | Fixed-sphere 3B pair running after passed H20 gates; completed MCSD results and next decisions kept separate |
@@ -21,7 +22,14 @@ protocols and historical results are kept separate.
 | [Complete history](docs/experiments/ALL_EXPERIMENTS.md) | LR/momentum/seed coverage, older protocols and cancellations |
 | [Related work](docs/experiments/FROBENIUS_RELATED_WORK.md) | Recent papers, applicability and testable hypotheses |
 
-**December 2, 00:37 UTC+8:** the canonical projection pair **4537211**
+**December 2, 15:01 UTC+8:** the canonical pair is at about 8900 / 11445.
+Preprojection leads by 0.007635 at step 3000 but trails by 0.001492 at step
+8800. Equal-AUS postprojection equivalence and radial-perturbation robustness
+are verified numerically; eight-batch held-out outcomes remain state-dependent.
+All four jobs are still running; no new full-budget endpoint is claimed.
+[Intermediate evidence and limitations](docs/experiments/ELR_PROJECTION_PROGRESS_20261202.md).
+
+**Earlier snapshot, December 2, 00:37 UTC+8:** the canonical projection pair **4537211**
 (ambient LMO input) and **4537212** (projected input) is running after both
 CUDA gates passed; both reached step 100 without NaN/skips. Both use full 3B, a common postprojection/return and
 the same matrix-wise AUS targets. Every-step raw M/polar traces and sparse

@@ -1,6 +1,15 @@
 # Frobenius Sphere Experiments
 
-**Latest checked submission: December 2, 2026, 00:37 UTC+8**
+**Latest progress: December 2, 2026, 15:01 UTC+8**
+
+[ELR projection interim readout](ELR_PROJECTION_PROGRESS_20261202.md): the
+two canonical 3B arms have reached about 8900 / 11445. Projected input's
+early lead reverses by step 7600; at common step 8800 it trails by 0.001492.
+Numerical postprojection equivalence and radial robustness are supported,
+but paired eight-batch held-out outcomes are mixed. All four current jobs
+remain running; full-budget and remaining late-audit conclusions are pending.
+
+**Earlier checked submission: December 2, 2026, 00:37 UTC+8**
 
 [Full 3B projection ELR mechanism pair](PROJECTION_ELR_3B_20261202.md):
 **4537211** (ambient LMO input) and **4537212** (projected input) are running
