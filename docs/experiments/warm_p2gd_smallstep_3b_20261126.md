@@ -1,5 +1,106 @@
 # Small-Step Warm MCSD-TP/P2GD: 3B Transfer
 
+## Final Results Checked December 3
+
+All three jobs **4519937_0--2 completed**, exit 0:0, on November 28--29.
+They reached 5723 iterations with no logged skipped or NaN iterations.
+**The small-step cluster policy does not retain the short-path advantage.**
+Ambient wins this three-arm comparison; the reused half-D0 control remains
+better than all three. This is one seed, not an independent-seed conclusion.
+
+| New near policy | Final validation | Last-four mean | Near calls | Train + validation time |
+|---|---:|---:|---:|---:|
+| Cluster top<=6 | 3.451283 | 3.468467 | 33.658% | 17:57:11 |
+| Top-1 | 3.440217 | 3.457953 | 26.853% | 17:54:31 |
+| **Ambient** | **3.430187** | **3.448983** | 16.545% | 17:55:29 |
+
+Last-four means use steps 5000, 5250, 5500, and 5723. Near rates divide by
+1,441,944 positive-LR matrix-component updates, not by training iterations.
+Scheduler times, including smoke and audits, are 17:59:44 / 17:57:05 / 17:57:31.
+The inherited `pgd` log label means a near-region branch here, **not** a
+full-SVD projected-gradient update.
+
+### The Ranking Changes Late in Training
+
+| Step | Cluster | Top-1 | Ambient | Cluster minus ambient |
+|---|---:|---:|---:|---:|
+| 500 | 4.185973 | 4.200569 | 4.175046 | +0.010927 |
+| 2500 | 3.742394 | 3.759151 | 3.767081 | -0.024687 |
+| 3000 | 3.675267 | 3.678977 | 3.695625 | -0.020358 |
+| 4000 | 3.554884 | 3.547394 | 3.555329 | -0.000445 |
+| 4250 | 3.535028 | 3.531085 | 3.532117 | +0.002911 |
+| 5000 | 3.473984 | 3.464848 | 3.458530 | +0.015454 |
+| 5723 | 3.451283 | 3.440217 | 3.430187 | +0.021096 |
+
+Cluster is below ambient at every sampled validation from 1250 through 4000,
+then above it at every evaluation from 4250 onward. Its final deficit is
+0.021096 versus ambient and 0.011066 versus top-1. The last-four means agree
+with the endpoint ranking, so the reversal is not confined to one evaluation.
+
+Against reused references below, new ambient is 0.000542 worse than current
+warm MCSD-TP and 0.006330 worse than half-D0. It is below historical
+MuonSphere/SSO, but those are contextual baselines, not fresh source-matched
+arms. The new cluster is worse than both historical baselines.
+
+### What the Diagnostics Establish
+
+- **Cost:** main training times are within 160 seconds of each other.
+  Original-matrix SVD is absent from the online adapter; each positive-LR
+  component update uses one block8/K10 solve and an 8x8 Ritz SVD. Compared
+  with the reused warm MCSD-TP control, cluster costs only 16 extra seconds.
+- **Branch occupancy:** at logged step 5720, cluster/top-1/ambient use the
+  near branch for 215/252, 191/252, and 130/252 components (85.3%, 75.8%,
+  and 51.6%). The policy therefore no longer behaves like a rare correction.
+  This is a potential mechanism to test, not proof that more near calls
+  caused the poorer validation loss.
+- **Capacity:** cluster exceeds the top-6 cap 2,578 times, 0.531% of its near
+  calls; 1,240 windows saturate block8. The size of a saturated cluster is
+  unknown. A zero `window_gt8` counter does not certify complete coverage.
+- **Precision:** the full 32-snapshot audit per arm, including startup,
+  has maximum current-gap error 2.931e-3 and maximum returned radius errors
+  1.505e-4 / 1.505e-4 / 8.145e-4. There are no observed false/missed near
+  decisions in these selected samples. This is not trajectory-wide accuracy
+  certification; quoting only the separate eight-snapshot audit understates
+  the observed numerical errors.
+- **Actual BF16 movement:** among 16/14/13 selected near snapshots, the median
+  spectral movement relative to same-state half-D0 is 0.711/0.719/0.719.
+  Ranges are 0.471--1.315, 0.507--0.816, and 0.476--0.832. Fixed raw ratio
+  0.075 does not match the returned BF16 step, and no output ELR was measured.
+- **Counter limitation:** adapter `near_repeats` differs from the host's
+  component-state burst statistics. Do not interchange their denominators
+  or report the adapter ratio as a verified consecutive-component rate.
+
+### Decision
+
+Do not promote this fixed-ratio cluster configuration or launch another
+long-run gap grid. The cheap backend is operational, but this setting does
+not establish a practical P2GD-type advantage. The earlier exact,
+BF16-matched short paths remain positive evidence for a different protocol;
+the present result neither reproduces nor isolates their geometry effect.
+
+Next, use the saved late matrix snapshots for paired **complete-return**
+audits: hold the state and momentum fixed, compare uncapped exact geometry
+with top6/warm geometry, and match returned BF16 spectral movement against
+ambient, top-1, and half-D0. Record correction rank, radial movement and
+directional work. Matrix snapshots alone cannot measure actual LLM loss.
+For that, reuse the existing step768 full-state checkpoint for a bounded
+paired replay, or separately arrange a late full-state capture; the new
+3B runs did not save full-model checkpoints. Only a repeatable advantage
+over shrinkage and simple directions justifies another independent trajectory.
+
+No jobs were submitted or cancelled on December 3. The account queue was
+empty at 15:18 UTC+08; home storage had approximately 11 GB available.
+
+[Machine-readable final report](../results/warm_p2gd_smallstep_3b_20261126/final_summary_20261203.json) |
+[Logs, configurations and offline audits](../results/warm_p2gd_smallstep_3b_20261126/final_evidence_20261203.tar.gz) |
+[Report generator](../../scripts/report_warm_p2gd_transfer.py)
+
+To reproduce the report, extract the evidence archive and run:
+
+```bash
+python -B scripts/report_warm_p2gd_transfer.py /path/to/extracted/results /tmp/final_summary.json
+```
+
 ## Question
 
 Does the cluster-direction benefit seen in the
@@ -12,17 +113,17 @@ cluster direction, top<=6**, compared with top-1 and ambient at the same raw
 momentum coefficient. This is not another claim that the spectral backend is
 new, and not a rerun of the old `c8` cluster experiment.
 
-**Update, November 27 at 12:11 UTC+08:** submitted as **4519937_0--2** after
+**Historical launch, November 27 at 12:11 UTC+08:** submitted as **4519937_0--2** after
 network recovery. Cluster and top-1 passed CUDA tests and separate four-step
 smokes; their fresh main-training processes started. Ambient is queued behind
 the two-concurrent-job cap.
 The independent ELR jobs were not changed.
 
-**Progress at14:07 UTC+08:** cluster/top1 reached600/5723; validation at500
+**Historical progress at14:07 UTC+08:** cluster/top1 reached600/5723; validation at500
 is4.185973/4.200569. Ambient is still queued. No full-budget result yet.
 [Weekly analysis](weekly_summary_20261121_20261127.md).
 
-[Latest analysis and next decisions](results_update_20261127.md) |
+[November 27 analysis](results_update_20261127.md) |
 [Submission receipt](../results/warm_p2gd_smallstep_3b_20261126/submission.json)
 
 ## Three New Arms

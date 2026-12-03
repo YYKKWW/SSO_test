@@ -6,7 +6,7 @@ and **MuonSphere / SSO** baselines in Megatron-LM pretraining.
 [Results ledger](docs/experiments/mcsd_p2gd_results_summary.md) ·
 [Weekly summary](docs/experiments/weekly_summary_20261121_20261127.md) ·
 [November 27 update](docs/experiments/results_update_20261127.md) ·
-[New 3B transfer](docs/experiments/warm_p2gd_smallstep_3b_20261126.md) ·
+[Final 3B transfer results](docs/experiments/warm_p2gd_smallstep_3b_20261126.md) ·
 [Latest paired results](docs/experiments/p2gd_replication_recovery_20261125.md) ·
 [BF16-matched results](docs/experiments/p2gd_late_controls_20261122.md) ·
 [Independent short trajectories](docs/experiments/p2gd_trajectory_panel_20261122.md) ·
@@ -20,22 +20,37 @@ and **MuonSphere / SSO** baselines in Megatron-LM pretraining.
 [Reproduction](docs/runbooks/cluster_experiments_reproduction.md) ·
 [Related work](docs/related_work.md)
 
-> **November 27, 14:07 UTC+08:** warm K10 3B cluster/top-1 arms **4519937_0--1**
-> reached600/5723 updates, with step500 validation **4.185973 / 4.200569**.
-> Ambient **4519937_2** queues under the two-H20 cap. No completed new3B
-> result yet. The separate64-update common-AUS study favors the
-> Muon-direction/common-exact-return control over MCSD-TP, not native
-> MuonSphere versus P2GD. [Weekly conclusions and next steps](docs/experiments/weekly_summary_20261121_20261127.md).
->
-> **Completed results checked November 26:** all four later-start paths **4506265_0-3**,
-> restore **4506264** and audit **4506266** COMPLETED, exit0:0. Cluster remains
-> better than top-1 and shrinkage controls under the BF16 matching rule, but
-> costs more. This is two starts of **one seed**, not independent-seed proof.
-> No new jobs were submitted. The 49-run 1B/3B ledger is unchanged.
-> Original failed jobs remain documented, not relabeled. This is a research
-> branch, not a frozen paper release.
+> **December 3:** all three warm K10 3B jobs **4519937_0--2 completed**.
+> Cluster's intermediate advantage reversed: final loss is **3.451283**,
+> versus top-1 **3.440217** and ambient **3.430187**. All took about 18 hours.
+> Fixed raw coefficient is not BF16 actual-step matching. Do not promote
+> this cluster setting based on the earlier exact/matched short tests.
+> [Final curves, numerical audits and next decision](docs/experiments/warm_p2gd_smallstep_3b_20261126.md).
+> No new jobs were submitted; the checked account queue is empty.
 
-## Latest: Later-Start BF16-Matched Paths
+## Latest: Completed Warm 3B Transfer
+
+Width256, seed2345, 5723 updates, LR0.015, gap/cluster window2e-4,
+warm block8/K10 and approximate radial return. Near momentum ratio0.075;
+only the near-direction correction differs between the three new arms.
+
+| Near policy | Final loss | Last-four mean | Train + validation time |
+|---|---:|---:|---:|
+| Cluster top<=6 | 3.451283 | 3.468467 | 17:57:11 |
+| Top-1 | 3.440217 | 3.457953 | 17:54:31 |
+| **Ambient** | **3.430187** | **3.448983** | 17:55:29 |
+| Reused warm MCSD-TP | 3.429645 | 3.453379 | 17:56:55 |
+| Reused near-only half-D0 | **3.423857** | **3.445343** | 17:57:09 |
+
+Cluster trails ambient at every evaluation from step4250 onward. Near
+occupancy grows to85.3% at logged step5720; it is no longer a rare fallback.
+The selected32-snapshot audits do not certify global spectral accuracy or
+equal returned steps. There is no original-matrix SVD online. Historical
+MuonSphere/SSO finish at3.436023/3.435041, but are not fresh source-matched
+baselines. Keep half-D0 as a strong control and investigate late complete
+returns before another long run.
+
+## Previous: Later-Start BF16-Matched Paths
 
 Width256, shared step768 checkpoint and optimizer state, same training
 batches, 256 updates per policy, 20 fresh fixed held-out batches.
@@ -55,11 +70,11 @@ against MuonSphere/SSO or a full validation benchmark.
 
 Top6 covers all observed clusters in this panel; top4 misses directions in
 4.85% of near calls. Oracle-warm block8/K10 looks accurate in 23 snapshots.
-Persistent warm K10 training already exists; the new top6/small-step policy
-is the untested transfer, and per-call speed is not training throughput.
+Persistent warm K10 training already exists; the top6/small-step transfer
+is now completed above, and per-call speed is not training throughput.
 BF16 budget search still costs about31.5 norm SVDs per cluster call.
 
-**Requested next:** three width256/3B arms (top<=6 cluster, top-1, ambient),
+**Subsequent transfer, now completed:** three width256/3B arms (top<=6 cluster, top-1, ambient),
 persistent block8/K10, a shared frozen small-step coefficient, no online
 budget search. Sparse offline BF16 audits disclose actual step differences;
 this is not the exact matched-step protocol. At most two new concurrent H20s.
