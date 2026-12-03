@@ -7,6 +7,7 @@ protocols and historical results are kept separate.
 | Start here | What it contains |
 |---|---|
 | **[Results overview](docs/experiments/FROBENIUS_3B_6B_SUMMARY.md)** | Key 3B/6B comparisons, curves and next tests |
+| **[Common-ELR crossover 3B batch](docs/experiments/ELR_CROSSOVER_3B_20261204.md)** | Four continuous A/B switch arms after step 5000; same-state direction-by-ELR probes and CPU prefix verification |
 | **[Step size and river-valley hypotheses](docs/experiments/PROJECTION_LR_RIVER_VALLEY_20261204.md)** | Measured LR/ELR versus loss gap; a proposed dual-direction crossover and cross-architecture observers |
 | **[LMO projection four-way comparison](docs/experiments/LMO_PROJECTION_FOUR_WAY_20261203.md)** | All four historical pre/post combinations at 3B; latest canonical pair shown separately |
 | **[Completed ELR projection pair, December 3](docs/experiments/ELR_PROJECTION_FINAL_20261203.md)** | Equal-AUS 3B: projected input 3.460975 vs ambient 3.458309; early gains reverse, all late audits complete |

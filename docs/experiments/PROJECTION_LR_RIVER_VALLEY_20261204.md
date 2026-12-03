@@ -7,6 +7,11 @@ association, but does not identify a causal step-size effect. Training
 age, momentum, data exposure and accumulated trajectory differences change
 at the same time. No new GPU training was submitted for this analysis.
 
+**Subsequent authorized test:** the [common-ELR crossover batch](ELR_CROSSOVER_3B_20261204.md)
+is now running after passed CUDA/prefix gates. It uses independent continuous
+prefix recomputation and no checkpoints, rather than the checkpoint-fork
+strategy proposed below. This analysis remains a dated hypothesis record.
+
 ## Measured Step Sizes And Validation Gaps
 
 Use only the latest canonical pair: ambient S, job 4537211, versus P(S),

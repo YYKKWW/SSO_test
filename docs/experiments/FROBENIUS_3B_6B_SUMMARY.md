@@ -1,12 +1,20 @@
 # Frobenius Sphere Experiments
 
+**Running December 4, 02:59 UTC+8:** [Common-ELR crossover batch](ELR_CROSSOVER_3B_20261204.md).
+AA/BB/BA/AB full 3B jobs 4545791--4545794 passed all four CUDA gates and CPU
+prefix-identity verification, and are running at logged step 20. A uses ambient LMO input;
+B preprojects S. Both omit postprojection and record AUS without control.
+No new validation outcome is claimed. Concurrency is at most four H20s;
+old completed point-pilot checkpoint cleanup recovered 14.014 GiB.
+
 **Step-size analysis, December 4:**
 [Measured LR/ELR and river-valley test plan](PROJECTION_LR_RIVER_VALLEY_20261204.md).
 From step 5000, LR and projected-minus-ambient loss have descriptive Pearson
 r=-0.980, consistent with projection becoming less favorable as steps shrink.
 All-point Pearson is +0.074 and phase behavior differs; this is not a causal
-LR test. The proposed four crossover branches and dense MLA/Gated-DeltaNet
-observers have not been submitted.
+LR test. That earlier analysis did not submit jobs; the subsequently
+authorized crossover batch is recorded above. Dense MLA/Gated-DeltaNet
+observers remain proposals, not submitted work.
 
 **Completed four-way inventory, December 3:**
 [LMO pre/post projection comparison](LMO_PROJECTION_FOUR_WAY_20261203.md)
