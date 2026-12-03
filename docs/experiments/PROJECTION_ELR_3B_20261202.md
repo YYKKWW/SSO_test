@@ -1,5 +1,9 @@
 # Projection ELR Full 3B Mechanism Test
 
+**Completed:** both full 3B arms and all five audit stages are now available.
+See the [December 3 final readout](ELR_PROJECTION_FINAL_20261203.md);
+startup and pending states below are preserved as dated protocol history.
+
 Two single-H20 runs test whether projecting the momentum mixture before
 the LMO improves the tangent direction after actual angular step size is
 controlled. Both process 3,000,238,080 tokens from initialization. The

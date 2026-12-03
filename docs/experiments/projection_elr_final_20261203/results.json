@@ -1,0 +1,4295 @@
+{
+  "observed_at": "2026-12-03T15:24:17.015946+08:00",
+  "source_commit": "765097610c6ba7ee8c71253433e5e837a83f160f",
+  "manual_verification_passed": true,
+  "verifier_sha256": "2ea5baf05f6c451727da428a9eecc1e3b90957ff3d12a9e47990a9133bba1d65",
+  "failed_cpu_verifier": {
+    "job": "4537236",
+    "reason": "CPU environment could not find git; no training failure"
+  },
+  "late_steps": [
+    9000,
+    9200,
+    9400,
+    9600,
+    9800,
+    10000,
+    10200,
+    10400,
+    10600,
+    10800,
+    11000,
+    11200,
+    11400,
+    11445
+  ],
+  "protocol": {
+    "width": 256,
+    "seed": 1234,
+    "tokens": 3000238080,
+    "updates": 11445,
+    "beta": 0.95,
+    "nesterov": true,
+    "nominal_peak_lr": 0.01
+  },
+  "runs": [
+    {
+      "job": "4537211",
+      "arm": "ambient",
+      "validation": {
+        "200": 5.963916,
+        "400": 4.917462,
+        "600": 4.407958,
+        "800": 4.194178,
+        "1000": 4.08316,
+        "1200": 4.009317,
+        "1400": 3.96676,
+        "1600": 3.916387,
+        "1800": 3.88606,
+        "2000": 3.864353,
+        "2200": 3.840333,
+        "2400": 3.823175,
+        "2600": 3.811167,
+        "2800": 3.802459,
+        "3000": 3.785081,
+        "3200": 3.778018,
+        "3400": 3.763525,
+        "3600": 3.75217,
+        "3800": 3.745534,
+        "4000": 3.724506,
+        "4200": 3.71276,
+        "4400": 3.714339,
+        "4600": 3.701581,
+        "4800": 3.686923,
+        "5000": 3.67591,
+        "5200": 3.661353,
+        "5400": 3.659872,
+        "5600": 3.652385,
+        "5800": 3.649863,
+        "6000": 3.629261,
+        "6200": 3.635981,
+        "6400": 3.622804,
+        "6600": 3.608873,
+        "6800": 3.590055,
+        "7000": 3.596752,
+        "7200": 3.576421,
+        "7400": 3.561677,
+        "7600": 3.548125,
+        "7800": 3.541909,
+        "8000": 3.5503,
+        "8200": 3.527027,
+        "8400": 3.538528,
+        "8600": 3.520971,
+        "8800": 3.512641,
+        "9000": 3.507158,
+        "9200": 3.49281,
+        "9400": 3.492099,
+        "9600": 3.499157,
+        "9800": 3.488288,
+        "10000": 3.4781,
+        "10200": 3.46297,
+        "10400": 3.484518,
+        "10600": 3.46926,
+        "10800": 3.460731,
+        "11000": 3.462286,
+        "11200": 3.450712,
+        "11400": 3.454493,
+        "11445": 3.458309
+      },
+      "final_loss": 3.458309,
+      "late_mean": 3.4757779285714285,
+      "config_sha256": "dd0639ad4e271408fbedf7e57ae09b286caae0a4ccad11f19def46aae7655347",
+      "trace_checks": {
+        "steps": 11445,
+        "logical_matrices": 196,
+        "norm_measurements": 4486440,
+        "aus_measurements": 2243220,
+        "maximum_relative_norm_continuity_error": 0.0,
+        "vector_scalar_measurements": 35891520,
+        "fields": [
+          "gradient_radial_cosine",
+          "gradient_norm",
+          "momentum_radial_cosine",
+          "momentum_norm",
+          "nesterov_source_radial_cosine",
+          "nesterov_source_norm",
+          "lmo_input_radial_cosine",
+          "lmo_input_norm",
+          "polar_radial_cosine",
+          "polar_norm",
+          "descent_radial_cosine",
+          "descent_norm",
+          "trial_elr",
+          "aus",
+          "nominal_lr",
+          "relative_returned_displacement"
+        ],
+        "max_abs_replay_error": 9.202528872265248e-08
+      },
+      "nan": 0,
+      "skipped": 0,
+      "same_state_records": 1260,
+      "injection_records": 840,
+      "heldout_records": 315,
+      "heldout": [
+        {
+          "step": 1400,
+          "blocks": 21,
+          "all_minus_ambient": {
+            "mean": -1.8528529575892856e-05,
+            "median": 1.7911195755004883e-05,
+            "lhs_wins_beyond_1e6": 10
+          },
+          "momentum_minus_ambient": {
+            "mean": 8.093459265572684e-06,
+            "median": 4.571676254272461e-05,
+            "lhs_wins_beyond_1e6": 9
+          },
+          "all_minus_momentum": {
+            "mean": -2.6621988841465543e-05,
+            "median": -3.775954246520996e-05,
+            "lhs_wins_beyond_1e6": 11
+          },
+          "BF16_relative_chord_difference": {
+            "median": 0.0006525744899276463,
+            "max": 0.002127517182440809
+          },
+          "gradient_linear_prediction_preprojection_wins": 8
+        },
+        {
+          "step": 3000,
+          "blocks": 21,
+          "all_minus_ambient": {
+            "mean": -2.2862638745989116e-06,
+            "median": -4.297494888305664e-05,
+            "lhs_wins_beyond_1e6": 13
+          },
+          "momentum_minus_ambient": {
+            "mean": -1.1542013713291713e-05,
+            "median": -2.0623207092285156e-05,
+            "lhs_wins_beyond_1e6": 12
+          },
+          "all_minus_momentum": {
+            "mean": 9.255749838692801e-06,
+            "median": 2.1725893020629883e-05,
+            "lhs_wins_beyond_1e6": 8
+          },
+          "BF16_relative_chord_difference": {
+            "median": 0.0004676125306449004,
+            "max": 0.0026200733426974205
+          },
+          "gradient_linear_prediction_preprojection_wins": 8
+        },
+        {
+          "step": 6000,
+          "blocks": 21,
+          "all_minus_ambient": {
+            "mean": 6.583758762904576e-05,
+            "median": 2.8192996978759766e-05,
+            "lhs_wins_beyond_1e6": 6
+          },
+          "momentum_minus_ambient": {
+            "mean": 3.750693230401902e-05,
+            "median": 2.7567148208618164e-05,
+            "lhs_wins_beyond_1e6": 6
+          },
+          "all_minus_momentum": {
+            "mean": 2.833065532502674e-05,
+            "median": 1.6987323760986328e-05,
+            "lhs_wins_beyond_1e6": 10
+          },
+          "BF16_relative_chord_difference": {
+            "median": 0.0005013659646417961,
+            "max": 0.0036377273944225106
+          },
+          "gradient_linear_prediction_preprojection_wins": 9
+        },
+        {
+          "step": 9000,
+          "blocks": 21,
+          "all_minus_ambient": {
+            "mean": 2.4984280268351238e-05,
+            "median": 5.671381950378418e-05,
+            "lhs_wins_beyond_1e6": 10
+          },
+          "momentum_minus_ambient": {
+            "mean": 9.74394026256743e-06,
+            "median": 5.185604095458984e-06,
+            "lhs_wins_beyond_1e6": 10
+          },
+          "all_minus_momentum": {
+            "mean": 1.5240340005783808e-05,
+            "median": -6.794929504394531e-06,
+            "lhs_wins_beyond_1e6": 11
+          },
+          "BF16_relative_chord_difference": {
+            "median": 0.001376669513686554,
+            "max": 0.005628768122800567
+          },
+          "gradient_linear_prediction_preprojection_wins": 2
+        },
+        {
+          "step": 11400,
+          "blocks": 21,
+          "all_minus_ambient": {
+            "mean": -2.5147483462379094e-05,
+            "median": -5.587935447692871e-05,
+            "lhs_wins_beyond_1e6": 13
+          },
+          "momentum_minus_ambient": {
+            "mean": -3.90949703398205e-05,
+            "median": -4.2945146560668945e-05,
+            "lhs_wins_beyond_1e6": 14
+          },
+          "all_minus_momentum": {
+            "mean": 1.3947486877441406e-05,
+            "median": 2.7298927307128906e-05,
+            "lhs_wins_beyond_1e6": 7
+          },
+          "BF16_relative_chord_difference": {
+            "median": 0.002030976287391641,
+            "max": 0.017275652096113
+          },
+          "gradient_linear_prediction_preprojection_wins": 0
+        }
+      ],
+      "block_pairs": [
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.967052310705185,
+            "momentum": 3.967296838760376,
+            "all": 3.966800630092621
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.010024690069258213,
+            "momentum": 0.010020753368735313,
+            "all": 0.010016963817179203
+          },
+          "target_chord": 0.009739242494106293
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.9681202471256256,
+            "momentum": 3.968025505542755,
+            "all": 3.9682445228099823
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00998385064303875,
+            "momentum": 0.009998487308621407,
+            "all": 0.009999330155551434
+          },
+          "target_chord": 0.00971281435340643
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.968242436647415,
+            "momentum": 3.9680409133434296,
+            "all": 3.9679268300533295
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009949781000614166,
+            "momentum": 0.009951331652700901,
+            "all": 0.009954371489584446
+          },
+          "target_chord": 0.009677710942924023
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.96701779961586,
+            "momentum": 3.966922402381897,
+            "all": 3.9671325981616974
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.010001366958022118,
+            "momentum": 0.009999106638133526,
+            "all": 0.010005773045122623
+          },
+          "target_chord": 0.009722613729536533
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.9674727022647858,
+            "momentum": 3.967614561319351,
+            "all": 3.967456638813019
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009979354217648506,
+            "momentum": 0.009976997040212154,
+            "all": 0.009973026812076569
+          },
+          "target_chord": 0.00969606637954712
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.9675611555576324,
+            "momentum": 3.967538982629776,
+            "all": 3.967501223087311
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009975685738027096,
+            "momentum": 0.009984674863517284,
+            "all": 0.00997996050864458
+          },
+          "target_chord": 0.009692921303212643
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.9675925076007843,
+            "momentum": 3.96721014380455,
+            "all": 3.967243582010269
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0099906325340271,
+            "momentum": 0.009993181563913822,
+            "all": 0.009993107989430428
+          },
+          "target_chord": 0.009715325199067593
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.968165010213852,
+            "momentum": 3.9682107269763947,
+            "all": 3.968120723962784
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009956353344023228,
+            "momentum": 0.009938452392816544,
+            "all": 0.009935776703059673
+          },
+          "target_chord": 0.009671668522059917
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.968145430088043,
+            "momentum": 3.9680919349193573,
+            "all": 3.9681681990623474
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.010004854761064053,
+            "momentum": 0.009997602552175522,
+            "all": 0.00999483373016119
+          },
+          "target_chord": 0.009714856743812561
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.9680763483047485,
+            "momentum": 3.968161165714264,
+            "all": 3.9681745767593384
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.010002822615206242,
+            "momentum": 0.010005174204707146,
+            "all": 0.010009707883000374
+          },
+          "target_chord": 0.009701753966510296
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.968035340309143,
+            "momentum": 3.9681554436683655,
+            "all": 3.9681084752082825
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009888962842524052,
+            "momentum": 0.009904433973133564,
+            "all": 0.009902900084853172
+          },
+          "target_chord": 0.009628621861338615
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.9681310951709747,
+            "momentum": 3.968031257390976,
+            "all": 3.9679885804653168
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009945327416062355,
+            "momentum": 0.009943030774593353,
+            "all": 0.00994169432669878
+          },
+          "target_chord": 0.00965501181781292
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.9678239226341248,
+            "momentum": 3.9679742455482483,
+            "all": 3.968024045228958
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009947587735950947,
+            "momentum": 0.009943729266524315,
+            "all": 0.009940327145159245
+          },
+          "target_chord": 0.009656267240643501
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.9679797291755676,
+            "momentum": 3.9680411517620087,
+            "all": 3.9679976403713226
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009946370497345924,
+            "momentum": 0.009949243627488613,
+            "all": 0.009950208477675915
+          },
+          "target_chord": 0.009665503166615963
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.9681805074214935,
+            "momentum": 3.968248963356018,
+            "all": 3.968162953853607
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009962410666048527,
+            "momentum": 0.009967748075723648,
+            "all": 0.009953735396265984
+          },
+          "target_chord": 0.009686022996902466
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.9683437943458557,
+            "momentum": 3.968236893415451,
+            "all": 3.9682849645614624
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009963263757526875,
+            "momentum": 0.009956756606698036,
+            "all": 0.009957882575690746
+          },
+          "target_chord": 0.009707257151603699
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.968346953392029,
+            "momentum": 3.9683097302913666,
+            "all": 3.9683692157268524
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009979129768908024,
+            "momentum": 0.009972626343369484,
+            "all": 0.00996848288923502
+          },
+          "target_chord": 0.009682212956249714
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.9681479036808014,
+            "momentum": 3.9681859016418457,
+            "all": 3.968278408050537
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009952024556696415,
+            "momentum": 0.0099721010774374,
+            "all": 0.009969111531972885
+          },
+          "target_chord": 0.009664228186011314
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.9671395421028137,
+            "momentum": 3.9673037230968475,
+            "all": 3.9670889377593994
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009936170652508736,
+            "momentum": 0.009935028851032257,
+            "all": 0.009937032125890255
+          },
+          "target_chord": 0.00965184811502695
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.967278301715851,
+            "momentum": 3.967340350151062,
+            "all": 3.9673691987991333
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009914175607264042,
+            "momentum": 0.009909376502037048,
+            "all": 0.009911700151860714
+          },
+          "target_chord": 0.009630978107452393
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.967371493577957,
+            "momentum": 3.96745365858078,
+            "all": 3.9673934876918793
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009928840212523937,
+            "momentum": 0.009927126578986645,
+            "all": 0.009925803169608116
+          },
+          "target_chord": 0.009646367281675339
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.7922241389751434,
+            "momentum": 3.792172819375992,
+            "all": 3.7922034859657288
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009007271379232407,
+            "momentum": 0.009000907652080059,
+            "all": 0.009008566848933697
+          },
+          "target_chord": 0.008698585443198681
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.793481767177582,
+            "momentum": 3.7932718992233276,
+            "all": 3.7934375405311584
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00899134948849678,
+            "momentum": 0.00900159403681755,
+            "all": 0.008998061530292034
+          },
+          "target_chord": 0.008683417923748493
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.793284684419632,
+            "momentum": 3.7933539152145386,
+            "all": 3.793184518814087
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009001047350466251,
+            "momentum": 0.009007193148136139,
+            "all": 0.009005113504827023
+          },
+          "target_chord": 0.008695563301444054
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.792347252368927,
+            "momentum": 3.7925365567207336,
+            "all": 3.7923079431056976
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009015753865242004,
+            "momentum": 0.009008151479065418,
+            "all": 0.009011583402752876
+          },
+          "target_chord": 0.008688980713486671
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.7932588160037994,
+            "momentum": 3.793076366186142,
+            "all": 3.793085753917694
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008941305801272392,
+            "momentum": 0.008943276479840279,
+            "all": 0.008943282067775726
+          },
+          "target_chord": 0.008640552870929241
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.793160527944565,
+            "momentum": 3.793137550354004,
+            "all": 3.7934503853321075
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00891197007149458,
+            "momentum": 0.008920417167246342,
+            "all": 0.008918412029743195
+          },
+          "target_chord": 0.008606511168181896
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.7930488884449005,
+            "momentum": 3.793016731739044,
+            "all": 3.7929064631462097
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009003248997032642,
+            "momentum": 0.008997945114970207,
+            "all": 0.008997421711683273
+          },
+          "target_chord": 0.008680320344865322
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.793260931968689,
+            "momentum": 3.7932081818580627,
+            "all": 3.7931165993213654
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008971699513494968,
+            "momentum": 0.008993624709546566,
+            "all": 0.008982371538877487
+          },
+          "target_chord": 0.008661244995892048
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.7932352423667908,
+            "momentum": 3.79323148727417,
+            "all": 3.7933854460716248
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008995965123176575,
+            "momentum": 0.008997865952551365,
+            "all": 0.008999978192150593
+          },
+          "target_chord": 0.008672714233398438
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.7931907773017883,
+            "momentum": 3.7932885587215424,
+            "all": 3.793289989233017
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008947085589170456,
+            "momentum": 0.008968601934611797,
+            "all": 0.008969777263700962
+          },
+          "target_chord": 0.008660702034831047
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.7929103076457977,
+            "momentum": 3.793015420436859,
+            "all": 3.7931410372257233
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008920690044760704,
+            "momentum": 0.008932797238230705,
+            "all": 0.0089261494576931
+          },
+          "target_chord": 0.008629071526229382
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.793117642402649,
+            "momentum": 3.793264478445053,
+            "all": 3.793074667453766
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008944688364863396,
+            "momentum": 0.008945934474468231,
+            "all": 0.008945758454501629
+          },
+          "target_chord": 0.008629551157355309
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.792995810508728,
+            "momentum": 3.7930339574813843,
+            "all": 3.793070912361145
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008942081592977047,
+            "momentum": 0.008944381959736347,
+            "all": 0.008945148438215256
+          },
+          "target_chord": 0.00863115768879652
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.7929520905017853,
+            "momentum": 3.792931467294693,
+            "all": 3.7930977642536163
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008949977345764637,
+            "momentum": 0.00894430372864008,
+            "all": 0.008943579159677029
+          },
+          "target_chord": 0.008637013845145702
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.793208122253418,
+            "momentum": 3.793098509311676,
+            "all": 3.7931202352046967
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008948329836130142,
+            "momentum": 0.008952789939939976,
+            "all": 0.008950861170887947
+          },
+          "target_chord": 0.008646638132631779
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.7930704057216644,
+            "momentum": 3.793233036994934,
+            "all": 3.7932691872119904
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00897928699851036,
+            "momentum": 0.008976645767688751,
+            "all": 0.00897875428199768
+          },
+          "target_chord": 0.008678863756358624
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.793269783258438,
+            "momentum": 3.793147325515747,
+            "all": 3.793145000934601
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008988632820546627,
+            "momentum": 0.00897884089499712,
+            "all": 0.008975780569016933
+          },
+          "target_chord": 0.008661985397338867
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.7930878698825836,
+            "momentum": 3.79313725233078,
+            "all": 3.7931631207466125
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008907274343073368,
+            "momentum": 0.008928544819355011,
+            "all": 0.00892137736082077
+          },
+          "target_chord": 0.008616342209279537
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.792390823364258,
+            "momentum": 3.792188674211502,
+            "all": 3.792136251926422
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008964115753769875,
+            "momentum": 0.008961687795817852,
+            "all": 0.008967447094619274
+          },
+          "target_chord": 0.008657064288854599
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.792495459318161,
+            "momentum": 3.7923794090747833,
+            "all": 3.792408674955368
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008957411162555218,
+            "momentum": 0.008962864056229591,
+            "all": 0.008958262391388416
+          },
+          "target_chord": 0.008649048395454884
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.792213946580887,
+            "momentum": 3.7922393083572388,
+            "all": 3.792162299156189
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008917925879359245,
+            "momentum": 0.00891648605465889,
+            "all": 0.008916071616113186
+          },
+          "target_chord": 0.008601256646215916
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.6267084777355194,
+            "momentum": 3.6268117427825928,
+            "all": 3.6268402338027954
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005759487394243479,
+            "momentum": 0.00575985386967659,
+            "all": 0.005760933272540569
+          },
+          "target_chord": 0.00529332784935832
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.6270989179611206,
+            "momentum": 3.626835972070694,
+            "all": 3.6271190643310547
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005767504218965769,
+            "momentum": 0.005769205279648304,
+            "all": 0.005766777787357569
+          },
+          "target_chord": 0.0052866386249661446
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.6269033551216125,
+            "momentum": 3.626991182565689,
+            "all": 3.6272835731506348
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005756208673119545,
+            "momentum": 0.005741513334214687,
+            "all": 0.005741368513554335
+          },
+          "target_chord": 0.005292128771543503
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.6266406178474426,
+            "momentum": 3.62675678730011,
+            "all": 3.626620441675186
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0057435710914433,
+            "momentum": 0.00573818339034915,
+            "all": 0.00572834350168705
+          },
+          "target_chord": 0.005294394213706255
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.6271594166755676,
+            "momentum": 3.627166301012039,
+            "all": 3.6272614002227783
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005751417949795723,
+            "momentum": 0.005749406758695841,
+            "all": 0.00574863376095891
+          },
+          "target_chord": 0.005263021215796471
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.6269582509994507,
+            "momentum": 3.627337247133255,
+            "all": 3.627218246459961
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005722738802433014,
+            "momentum": 0.005724661517888308,
+            "all": 0.005725366994738579
+          },
+          "target_chord": 0.0052420636638998985
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.627152532339096,
+            "momentum": 3.627263158559799,
+            "all": 3.627026617527008
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005779866129159927,
+            "momentum": 0.005779959727078676,
+            "all": 0.005778359714895487
+          },
+          "target_chord": 0.005286653060466051
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.627066522836685,
+            "momentum": 3.6272161304950714,
+            "all": 3.6272339522838593
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005778422113507986,
+            "momentum": 0.005789079237729311,
+            "all": 0.005784953478723764
+          },
+          "target_chord": 0.005288389977067709
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.6271862983703613,
+            "momentum": 3.627203196287155,
+            "all": 3.6273226141929626
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005787268280982971,
+            "momentum": 0.005789186339825392,
+            "all": 0.005786940921097994
+          },
+          "target_chord": 0.0052848388440907
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.627379208803177,
+            "momentum": 3.627348452806473,
+            "all": 3.627161979675293
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005794144235551357,
+            "momentum": 0.0058016288094222546,
+            "all": 0.005801926366984844
+          },
+          "target_chord": 0.005279796198010445
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.627178907394409,
+            "momentum": 3.627122610807419,
+            "all": 3.627242237329483
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005778955295681953,
+            "momentum": 0.005780515260994434,
+            "all": 0.005788291338831186
+          },
+          "target_chord": 0.005288249813020229
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.627253919839859,
+            "momentum": 3.627118408679962,
+            "all": 3.627424865961075
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005767570808529854,
+            "momentum": 0.0057657137513160706,
+            "all": 0.005766762420535088
+          },
+          "target_chord": 0.005277964752167463
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.627127945423126,
+            "momentum": 3.6273450553417206,
+            "all": 3.6273372173309326
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00576589023694396,
+            "momentum": 0.005770884919911623,
+            "all": 0.00577035965397954
+          },
+          "target_chord": 0.005278937052935362
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.6272324919700623,
+            "momentum": 3.6273452937602997,
+            "all": 3.6273622810840607
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005765976849943399,
+            "momentum": 0.005767657421529293,
+            "all": 0.005769317038357258
+          },
+          "target_chord": 0.005279846955090761
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.6271876096725464,
+            "momentum": 3.627215176820755,
+            "all": 3.627157509326935
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005743514746427536,
+            "momentum": 0.005758835002779961,
+            "all": 0.005762679502367973
+          },
+          "target_chord": 0.005268332082778215
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.6272612512111664,
+            "momentum": 3.627173662185669,
+            "all": 3.6272324919700623
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00577631127089262,
+            "momentum": 0.005775419995188713,
+            "all": 0.005774057935923338
+          },
+          "target_chord": 0.00528856972232461
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.6272274553775787,
+            "momentum": 3.6272513568401337,
+            "all": 3.627250075340271
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005759438965469599,
+            "momentum": 0.005765881855040789,
+            "all": 0.005764796864241362
+          },
+          "target_chord": 0.005282706115394831
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.627211630344391,
+            "momentum": 3.627142757177353,
+            "all": 3.6272249817848206
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005731198936700821,
+            "momentum": 0.0057337405160069466,
+            "all": 0.005733605939894915
+          },
+          "target_chord": 0.00525340111926198
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.6270569562911987,
+            "momentum": 3.6270678341388702,
+            "all": 3.6270649135112762
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005770829040557146,
+            "momentum": 0.005770955700427294,
+            "all": 0.005770831368863583
+          },
+          "target_chord": 0.005279089789837599
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.6270223557949066,
+            "momentum": 3.6270529329776764,
+            "all": 3.6270505487918854
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005758462939411402,
+            "momentum": 0.005756484344601631,
+            "all": 0.005757286213338375
+          },
+          "target_chord": 0.005275735631585121
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.6269385516643524,
+            "momentum": 3.6269750595092773,
+            "all": 3.626900017261505
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005755935329943895,
+            "momentum": 0.005756659433245659,
+            "all": 0.005755627993494272
+          },
+          "target_chord": 0.005264760460704565
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.492746591567993,
+            "momentum": 3.493131548166275,
+            "all": 3.492938071489334
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028383973985910416,
+            "momentum": 0.0028383375611156225,
+            "all": 0.002841787878423929
+          },
+          "target_chord": 0.0020154640078544617
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4925988912582397,
+            "momentum": 3.492660790681839,
+            "all": 3.492833733558655
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028397017158567905,
+            "momentum": 0.0028452773112803698,
+            "all": 0.002850378630682826
+          },
+          "target_chord": 0.002014738041907549
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.492807626724243,
+            "momentum": 3.4926656782627106,
+            "all": 3.492658883333206
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028895188588649035,
+            "momentum": 0.0028814065735787153,
+            "all": 0.002883075037971139
+          },
+          "target_chord": 0.0020132928621023893
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4930009841918945,
+            "momentum": 3.4927891194820404,
+            "all": 3.4929206371307373
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028837781865149736,
+            "momentum": 0.0028819823637604713,
+            "all": 0.0028820056468248367
+          },
+          "target_chord": 0.0020154635421931744
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4928561449050903,
+            "momentum": 3.4925857186317444,
+            "all": 3.492927134037018
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.002835605526342988,
+            "momentum": 0.002844629343599081,
+            "all": 0.002846932038664818
+          },
+          "target_chord": 0.0020122542046010494
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4927095770835876,
+            "momentum": 3.4927801489830017,
+            "all": 3.4926187694072723
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028329528868198395,
+            "momentum": 0.002843040507286787,
+            "all": 0.0028390141669660807
+          },
+          "target_chord": 0.002010165248066187
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.492834895849228,
+            "momentum": 3.492812067270279,
+            "all": 3.493023693561554
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.002862015273422003,
+            "momentum": 0.002865225775167346,
+            "all": 0.002864664886146784
+          },
+          "target_chord": 0.002014672849327326
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4926735758781433,
+            "momentum": 3.4925617575645447,
+            "all": 3.4927473664283752
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00290294224396348,
+            "momentum": 0.002898263745009899,
+            "all": 0.0028977314941585064
+          },
+          "target_chord": 0.002015073550865054
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.492804318666458,
+            "momentum": 3.4927770495414734,
+            "all": 3.4928691685199738
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.002861153334379196,
+            "momentum": 0.0028639715164899826,
+            "all": 0.0028639270458370447
+          },
+          "target_chord": 0.0020147983450442553
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4927865266799927,
+            "momentum": 3.492831230163574,
+            "all": 3.4927229285240173
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028552445583045483,
+            "momentum": 0.002860381966456771,
+            "all": 0.0028591500595211983
+          },
+          "target_chord": 0.002014277968555689
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.492730885744095,
+            "momentum": 3.4928019642829895,
+            "all": 3.492594450712204
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028615575283765793,
+            "momentum": 0.002858552150428295,
+            "all": 0.0028596618212759495
+          },
+          "target_chord": 0.0020149918273091316
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4927085041999817,
+            "momentum": 3.4928074777126312,
+            "all": 3.4927977919578552
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028641337994486094,
+            "momentum": 0.00286433775909245,
+            "all": 0.002862664172425866
+          },
+          "target_chord": 0.002014435827732086
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.492689400911331,
+            "momentum": 3.4928583800792694,
+            "all": 3.4927931129932404
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.002858840860426426,
+            "momentum": 0.002860682550817728,
+            "all": 0.0028590878937393427
+          },
+          "target_chord": 0.0020144525915384293
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4927128553390503,
+            "momentum": 3.4928010404109955,
+            "all": 3.492695927619934
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00286758691072464,
+            "momentum": 0.0028712525963783264,
+            "all": 0.0028703194111585617
+          },
+          "target_chord": 0.0020144456066191196
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.492710143327713,
+            "momentum": 3.4926690459251404,
+            "all": 3.492670089006424
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028826016932725906,
+            "momentum": 0.0028910806868225336,
+            "all": 0.00289011443965137
+          },
+          "target_chord": 0.002012341283261776
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.492646962404251,
+            "momentum": 3.4926521480083466,
+            "all": 3.492703676223755
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.002866298658773303,
+            "momentum": 0.002877466380596161,
+            "all": 0.002876571612432599
+          },
+          "target_chord": 0.00201466865837574
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.49262872338295,
+            "momentum": 3.4926083981990814,
+            "all": 3.4927180409431458
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028707035817205906,
+            "momentum": 0.0028719601687043905,
+            "all": 0.0028722183778882027
+          },
+          "target_chord": 0.0020144451409578323
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4926682114601135,
+            "momentum": 3.4927200973033905,
+            "all": 3.492627888917923
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028623430989682674,
+            "momentum": 0.0028597665950655937,
+            "all": 0.0028572522569447756
+          },
+          "target_chord": 0.002009037882089615
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4926754236221313,
+            "momentum": 3.492648184299469,
+            "all": 3.492618829011917
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028576490003615618,
+            "momentum": 0.0028542804066091776,
+            "all": 0.002855081809684634
+          },
+          "target_chord": 0.00201459345407784
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4926271736621857,
+            "momentum": 3.4927265644073486,
+            "all": 3.4926955103874207
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028653095941990614,
+            "momentum": 0.002864584093913436,
+            "all": 0.0028643363621085882
+          },
+          "target_chord": 0.0020142446737736464
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.492640346288681,
+            "momentum": 3.4925739765167236,
+            "all": 3.4926067292690277
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028670886531472206,
+            "momentum": 0.002866804599761963,
+            "all": 0.0028660923708230257
+          },
+          "target_chord": 0.0020136383827775717
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.433850973844528,
+            "momentum": 3.434046059846878,
+            "all": 3.4339367747306824
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019362913444638252,
+            "momentum": 0.0019328322960063815,
+            "all": 0.0019380036974325776
+          },
+          "target_chord": 0.001000346732325852
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.434172183275223,
+            "momentum": 3.4340184032917023,
+            "all": 3.4339007437229156
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0018699716310948133,
+            "momentum": 0.0018661890644580126,
+            "all": 0.0018674921011552215
+          },
+          "target_chord": 0.0010001568589359522
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4341502487659454,
+            "momentum": 3.4336986243724823,
+            "all": 3.4340609312057495
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.001910307095386088,
+            "momentum": 0.0019149890867993236,
+            "all": 0.0019177632639184594
+          },
+          "target_chord": 0.0010003308998420835
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4336454570293427,
+            "momentum": 3.4338394105434418,
+            "all": 3.433908373117447
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.001981049543246627,
+            "momentum": 0.0019817573484033346,
+            "all": 0.0019829219672828913
+          },
+          "target_chord": 0.0010000730399042368
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4339951276779175,
+            "momentum": 3.433715134859085,
+            "all": 3.4338546693325043
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019251914927735925,
+            "momentum": 0.0019279014086350799,
+            "all": 0.0019286531023681164
+          },
+          "target_chord": 0.0009989606915041804
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4341169595718384,
+            "momentum": 3.4338632822036743,
+            "all": 3.433798670768738
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019032295094802976,
+            "momentum": 0.0019090400310233235,
+            "all": 0.0019097533077001572
+          },
+          "target_chord": 0.000998488045297563
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4341507256031036,
+            "momentum": 3.4337432384490967,
+            "all": 3.433930069208145
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019218561938032508,
+            "momentum": 0.0019238755339756608,
+            "all": 0.0019238394452258945
+          },
+          "target_chord": 0.001000000280328095
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4337875843048096,
+            "momentum": 3.4339915215969086,
+            "all": 3.4340188205242157
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.001922709634527564,
+            "momentum": 0.0019230593461543322,
+            "all": 0.00192498997785151
+          },
+          "target_chord": 0.0010003693168982863
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.434062659740448,
+            "momentum": 3.433818817138672,
+            "all": 3.4338813424110413
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0018859115662053227,
+            "momentum": 0.001892703352496028,
+            "all": 0.0018921790178865194
+          },
+          "target_chord": 0.0010002629132941365
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.433892637491226,
+            "momentum": 3.4338084161281586,
+            "all": 3.4340086579322815
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019172846805304289,
+            "momentum": 0.0019196151988580823,
+            "all": 0.001918670255690813
+          },
+          "target_chord": 0.001000181189738214
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4338846802711487,
+            "momentum": 3.434101313352585,
+            "all": 3.4338364005088806
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019255480729043484,
+            "momentum": 0.0019273533252999187,
+            "all": 0.0019286704482510686
+          },
+          "target_chord": 0.0010003413772210479
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4336634278297424,
+            "momentum": 3.4341000020504,
+            "all": 3.43419685959816
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019125156104564667,
+            "momentum": 0.001913487445563078,
+            "all": 0.0019122695084661245
+          },
+          "target_chord": 0.0010003118077293038
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4338836669921875,
+            "momentum": 3.433825045824051,
+            "all": 3.433661997318268
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.001942555303685367,
+            "momentum": 0.0019431936088949442,
+            "all": 0.0019438761519268155
+          },
+          "target_chord": 0.0010002313647419214
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4339150190353394,
+            "momentum": 3.434075176715851,
+            "all": 3.4338591396808624
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.001916122273541987,
+            "momentum": 0.0019164149416610599,
+            "all": 0.0019145497353747487
+          },
+          "target_chord": 0.0010002509225159883
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4339044988155365,
+            "momentum": 3.433907836675644,
+            "all": 3.433946877717972
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.001912654028274119,
+            "momentum": 0.0019193802727386355,
+            "all": 0.0019151862943544984
+          },
+          "target_chord": 0.0009997306624427438
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.43398055434227,
+            "momentum": 3.4339376091957092,
+            "all": 3.433970808982849
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019090337445959449,
+            "momentum": 0.001918004360049963,
+            "all": 0.0019176738569512963
+          },
+          "target_chord": 0.0010003030765801668
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4340677857398987,
+            "momentum": 3.4339254200458527,
+            "all": 3.433928906917572
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.001942763919942081,
+            "momentum": 0.0019405062776058912,
+            "all": 0.001940732472576201
+          },
+          "target_chord": 0.0010002319468185306
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4339523911476135,
+            "momentum": 3.433938354253769,
+            "all": 3.4339661598205566
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019297803519293666,
+            "momentum": 0.001913679065182805,
+            "all": 0.0019125393591821194
+          },
+          "target_chord": 0.000997993745841086
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4339153170585632,
+            "momentum": 3.43390229344368,
+            "all": 3.4338518381118774
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00191985082346946,
+            "momentum": 0.0019194490741938353,
+            "all": 0.0019214550266042352
+          },
+          "target_chord": 0.0010002992348745465
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4339471459388733,
+            "momentum": 3.4339322447776794,
+            "all": 3.4339490830898285
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019143010722473264,
+            "momentum": 0.001915609696879983,
+            "all": 0.0019141769735142589
+          },
+          "target_chord": 0.0010001575574278831
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.433969646692276,
+            "momentum": 3.4338994920253754,
+            "all": 3.433913469314575
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019159928197041154,
+            "momentum": 0.0019147919956594706,
+            "all": 0.0019161701202392578
+          },
+          "target_chord": 0.0010001251939684153
+        }
+      ],
+      "angles": [
+        {
+          "step": 1400,
+          "gradient": 0.2141929567855806,
+          "momentum": 7.503379146255134,
+          "nesterov_source": 5.509450621692562,
+          "lmo_input": 5.509450621692562,
+          "polar": 7.434226754222616,
+          "descent": 2.777716693839639e-07,
+          "median_AUS_over_trial_ELR": 0.9999649524688721
+        },
+        {
+          "step": 3000,
+          "gradient": 0.12160305840952734,
+          "momentum": 6.526544377622271,
+          "nesterov_source": 4.922626176189684,
+          "lmo_input": 4.922626176189684,
+          "polar": 6.6984222205591175,
+          "descent": 3.0185457498763114e-07,
+          "median_AUS_over_trial_ELR": 0.9999719858169556
+        },
+        {
+          "step": 6000,
+          "gradient": 0.22901988098216486,
+          "momentum": 4.095486251464007,
+          "nesterov_source": 3.191798361518706,
+          "lmo_input": 3.191798361518706,
+          "polar": 4.14433695995053,
+          "descent": 1.7342277189485502e-07,
+          "median_AUS_over_trial_ELR": 0.9999895691871643
+        },
+        {
+          "step": 9000,
+          "gradient": 0.07555579795002432,
+          "momentum": 1.6404719188328725,
+          "nesterov_source": 1.353194062666847,
+          "lmo_input": 1.353194062666847,
+          "polar": 1.8444619510987734,
+          "descent": 9.338149573932276e-08,
+          "median_AUS_over_trial_ELR": 0.9999985098838806
+        },
+        {
+          "step": 11400,
+          "gradient": 0.07100890261158302,
+          "momentum": 0.7411905926634563,
+          "nesterov_source": 0.6292041235637075,
+          "lmo_input": 0.6292041235637075,
+          "polar": 0.9520206344751512,
+          "descent": 4.621185652210544e-08,
+          "median_AUS_over_trial_ELR": 0.9999996423721313
+        },
+        {
+          "step": 11445,
+          "gradient": 0.08219574196004702,
+          "momentum": 0.7147007948018651,
+          "nesterov_source": 0.6144101307354133,
+          "lmo_input": 0.6144101307354133,
+          "polar": 1.0027559409476727,
+          "descent": 4.716478251021872e-08,
+          "median_AUS_over_trial_ELR": 0.9999996423721313
+        }
+      ],
+      "max_equal_aus_post_return_difference": 1.877294408814123e-07,
+      "injection": {
+        "projected_input_relative_change": {
+          "median": 4.435179512540799e-08,
+          "p90": 4.574467560303219e-08,
+          "max": 5.535911640208724e-08
+        },
+        "projected_direction_change": {
+          "median": 0.0,
+          "p90": 0.008288435451686383,
+          "max": 0.026085780933499336
+        },
+        "ambient_direction_change": {
+          "median": 0.3588370829820633,
+          "p90": 0.7657811939716339,
+          "max": 1.2226340770721436
+        }
+      },
+      "same_state": [
+        {
+          "step": 1400,
+          "projected_source_objective_wins": 21,
+          "gradient_alignment_wins": 10,
+          "median_tangent_direction_cosine": 0.9847389459609985
+        },
+        {
+          "step": 3000,
+          "projected_source_objective_wins": 21,
+          "gradient_alignment_wins": 11,
+          "median_tangent_direction_cosine": 0.9751900434494019
+        },
+        {
+          "step": 6000,
+          "projected_source_objective_wins": 21,
+          "gradient_alignment_wins": 13,
+          "median_tangent_direction_cosine": 0.9888341426849365
+        },
+        {
+          "step": 9000,
+          "projected_source_objective_wins": 20,
+          "gradient_alignment_wins": 4,
+          "median_tangent_direction_cosine": 0.9993689060211182
+        },
+        {
+          "step": 11400,
+          "projected_source_objective_wins": 16,
+          "gradient_alignment_wins": 9,
+          "median_tangent_direction_cosine": 0.9996141195297241
+        },
+        {
+          "step": 11445,
+          "projected_source_objective_wins": 13,
+          "gradient_alignment_wins": 7,
+          "median_tangent_direction_cosine": 0.9997297525405884
+        }
+      ]
+    },
+    {
+      "job": "4537212",
+      "arm": "all",
+      "validation": {
+        "200": 6.000351,
+        "400": 4.990013,
+        "600": 4.4468,
+        "800": 4.210828,
+        "1000": 4.085916,
+        "1200": 4.011205,
+        "1400": 3.962512,
+        "1600": 3.912542,
+        "1800": 3.881599,
+        "2000": 3.858021,
+        "2200": 3.833144,
+        "2400": 3.81759,
+        "2600": 3.800442,
+        "2800": 3.794544,
+        "3000": 3.777446,
+        "3200": 3.770753,
+        "3400": 3.756022,
+        "3600": 3.746478,
+        "3800": 3.737606,
+        "4000": 3.715969,
+        "4200": 3.705018,
+        "4400": 3.707633,
+        "4600": 3.696171,
+        "4800": 3.682352,
+        "5000": 3.671611,
+        "5200": 3.657275,
+        "5400": 3.655049,
+        "5600": 3.649156,
+        "5800": 3.646167,
+        "6000": 3.627215,
+        "6200": 3.633371,
+        "6400": 3.619698,
+        "6600": 3.607322,
+        "6800": 3.586775,
+        "7000": 3.594859,
+        "7200": 3.575804,
+        "7400": 3.561372,
+        "7600": 3.548372,
+        "7800": 3.542321,
+        "8000": 3.551057,
+        "8200": 3.528597,
+        "8400": 3.539758,
+        "8600": 3.523218,
+        "8800": 3.514133,
+        "9000": 3.509181,
+        "9200": 3.494827,
+        "9400": 3.495128,
+        "9600": 3.501543,
+        "9800": 3.490712,
+        "10000": 3.4809,
+        "10200": 3.465888,
+        "10400": 3.487629,
+        "10600": 3.472249,
+        "10800": 3.463755,
+        "11000": 3.465486,
+        "11200": 3.453861,
+        "11400": 3.457869,
+        "11445": 3.460975
+      },
+      "final_loss": 3.460975,
+      "late_mean": 3.478571642857143,
+      "config_sha256": "65a14735c3eaed8855e86d68200bb4dc5cebe3bf0df29007a6dfac2fa7310bad",
+      "trace_checks": {
+        "steps": 11445,
+        "logical_matrices": 196,
+        "norm_measurements": 4486440,
+        "aus_measurements": 2243220,
+        "maximum_relative_norm_continuity_error": 0.0,
+        "vector_scalar_measurements": 35891520,
+        "fields": [
+          "gradient_radial_cosine",
+          "gradient_norm",
+          "momentum_radial_cosine",
+          "momentum_norm",
+          "nesterov_source_radial_cosine",
+          "nesterov_source_norm",
+          "lmo_input_radial_cosine",
+          "lmo_input_norm",
+          "polar_radial_cosine",
+          "polar_norm",
+          "descent_radial_cosine",
+          "descent_norm",
+          "trial_elr",
+          "aus",
+          "nominal_lr",
+          "relative_returned_displacement"
+        ],
+        "max_abs_replay_error": 9.202528872265248e-08
+      },
+      "nan": 0,
+      "skipped": 0,
+      "same_state_records": 1260,
+      "injection_records": 840,
+      "heldout_records": 315,
+      "heldout": [
+        {
+          "step": 1400,
+          "blocks": 21,
+          "all_minus_ambient": {
+            "mean": 1.5140998931158156e-05,
+            "median": 2.1666288375854492e-05,
+            "lhs_wins_beyond_1e6": 10
+          },
+          "momentum_minus_ambient": {
+            "mean": 2.356228374299549e-05,
+            "median": -8.016824722290039e-06,
+            "lhs_wins_beyond_1e6": 11
+          },
+          "all_minus_momentum": {
+            "mean": -8.421284811837332e-06,
+            "median": -3.3855438232421875e-05,
+            "lhs_wins_beyond_1e6": 12
+          },
+          "BF16_relative_chord_difference": {
+            "median": 0.0003727087449438132,
+            "max": 0.0018384844520041377
+          },
+          "gradient_linear_prediction_preprojection_wins": 5
+        },
+        {
+          "step": 3000,
+          "blocks": 21,
+          "all_minus_ambient": {
+            "mean": 1.618549937293643e-05,
+            "median": 3.215670585632324e-05,
+            "lhs_wins_beyond_1e6": 9
+          },
+          "momentum_minus_ambient": {
+            "mean": -2.2919405074346633e-05,
+            "median": -4.789233207702637e-05,
+            "lhs_wins_beyond_1e6": 12
+          },
+          "all_minus_momentum": {
+            "mean": 3.910490444728306e-05,
+            "median": 3.528594970703125e-05,
+            "lhs_wins_beyond_1e6": 7
+          },
+          "BF16_relative_chord_difference": {
+            "median": 0.00038362846691048484,
+            "max": 0.0016141733299386198
+          },
+          "gradient_linear_prediction_preprojection_wins": 0
+        },
+        {
+          "step": 6000,
+          "blocks": 21,
+          "all_minus_ambient": {
+            "mean": -5.766039802914574e-06,
+            "median": -9.864568710327148e-06,
+            "lhs_wins_beyond_1e6": 12
+          },
+          "momentum_minus_ambient": {
+            "mean": -1.2143736793881371e-05,
+            "median": -4.786252975463867e-05,
+            "lhs_wins_beyond_1e6": 12
+          },
+          "all_minus_momentum": {
+            "mean": 6.377696990966797e-06,
+            "median": -4.291534423828125e-06,
+            "lhs_wins_beyond_1e6": 11
+          },
+          "BF16_relative_chord_difference": {
+            "median": 0.0005521962711576636,
+            "max": 0.0044996258690474635
+          },
+          "gradient_linear_prediction_preprojection_wins": 2
+        },
+        {
+          "step": 9000,
+          "blocks": 21,
+          "all_minus_ambient": {
+            "mean": -3.2901763916015625e-05,
+            "median": -1.4901161193847656e-06,
+            "lhs_wins_beyond_1e6": 11
+          },
+          "momentum_minus_ambient": {
+            "mean": 1.0256256375994002e-05,
+            "median": -8.195638656616211e-06,
+            "lhs_wins_beyond_1e6": 11
+          },
+          "all_minus_momentum": {
+            "mean": -4.3158020292009625e-05,
+            "median": -3.3408403396606445e-05,
+            "lhs_wins_beyond_1e6": 14
+          },
+          "BF16_relative_chord_difference": {
+            "median": 0.001266405417570485,
+            "max": 0.00642532976941092
+          },
+          "gradient_linear_prediction_preprojection_wins": 0
+        },
+        {
+          "step": 11400,
+          "blocks": 21,
+          "all_minus_ambient": {
+            "mean": -5.349374952770415e-05,
+            "median": -6.753206253051758e-05,
+            "lhs_wins_beyond_1e6": 13
+          },
+          "momentum_minus_ambient": {
+            "mean": -0.00010058141890026274,
+            "median": -9.399652481079102e-05,
+            "lhs_wins_beyond_1e6": 18
+          },
+          "all_minus_momentum": {
+            "mean": 4.7087669372558594e-05,
+            "median": 1.5139579772949219e-05,
+            "lhs_wins_beyond_1e6": 8
+          },
+          "BF16_relative_chord_difference": {
+            "median": 0.0022330712467662594,
+            "max": 0.009211504439406874
+          },
+          "gradient_linear_prediction_preprojection_wins": 0
+        }
+      ],
+      "block_pairs": [
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.965513825416565,
+            "momentum": 3.9658163487911224,
+            "all": 3.965622752904892
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.010011816397309303,
+            "momentum": 0.010008120909333229,
+            "all": 0.010002978146076202
+          },
+          "target_chord": 0.009739242494106293
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.96675843000412,
+            "momentum": 3.9666713774204254,
+            "all": 3.966912657022476
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009985438548028469,
+            "momentum": 0.009993561543524265,
+            "all": 0.009989058598876
+          },
+          "target_chord": 0.00971281435340643
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.9669075906276703,
+            "momentum": 3.9667643904685974,
+            "all": 3.9667910039424896
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009955891408026218,
+            "momentum": 0.00995588954538107,
+            "all": 0.009952806867659092
+          },
+          "target_chord": 0.009677710942924023
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.9658840596675873,
+            "momentum": 3.965832829475403,
+            "all": 3.9659853279590607
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.010010412894189358,
+            "momentum": 0.0100195137783885,
+            "all": 0.010028287768363953
+          },
+          "target_chord": 0.009722613729536533
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.96614870429039,
+            "momentum": 3.9660850167274475,
+            "all": 3.966174989938736
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009967365302145481,
+            "momentum": 0.009966972284018993,
+            "all": 0.00997545663267374
+          },
+          "target_chord": 0.00969606637954712
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.966146796941757,
+            "momentum": 3.966294139623642,
+            "all": 3.96587735414505
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009971306659281254,
+            "momentum": 0.00997142307460308,
+            "all": 0.00997259933501482
+          },
+          "target_chord": 0.009692921303212643
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.0.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.965847909450531,
+            "momentum": 3.966055065393448,
+            "all": 3.965976804494858
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.01000593975186348,
+            "momentum": 0.010005254298448563,
+            "all": 0.010001720860600471
+          },
+          "target_chord": 0.009715325199067593
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.966887593269348,
+            "momentum": 3.9670390486717224,
+            "all": 3.96686190366745
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009944942779839039,
+            "momentum": 0.009946023114025593,
+            "all": 0.009945865720510483
+          },
+          "target_chord": 0.009671668522059917
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.9668948650360107,
+            "momentum": 3.9668045938014984,
+            "all": 3.9669710099697113
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009981079958379269,
+            "momentum": 0.009977827779948711,
+            "all": 0.009977548383176327
+          },
+          "target_chord": 0.009714856743812561
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.966845989227295,
+            "momentum": 3.9668299555778503,
+            "all": 3.9668056070804596
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00997496210038662,
+            "momentum": 0.009967805817723274,
+            "all": 0.009974139742553234
+          },
+          "target_chord": 0.009701753966510296
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.9666576385498047,
+            "momentum": 3.966567486524582,
+            "all": 3.9666793048381805
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009898443706333637,
+            "momentum": 0.009892254136502743,
+            "all": 0.009889081120491028
+          },
+          "target_chord": 0.009628621861338615
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.9667493402957916,
+            "momentum": 3.9667599499225616,
+            "all": 3.9667080640792847
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009930194355547428,
+            "momentum": 0.009927214123308659,
+            "all": 0.009926093742251396
+          },
+          "target_chord": 0.00965501181781292
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.9665876924991608,
+            "momentum": 3.9665333032608032,
+            "all": 3.966786801815033
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009946703910827637,
+            "momentum": 0.00994573999196291,
+            "all": 0.009947729296982288
+          },
+          "target_chord": 0.009656267240643501
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.14.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.966556668281555,
+            "momentum": 3.96680811047554,
+            "all": 3.9666674435138702
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00995789933949709,
+            "momentum": 0.009957239963114262,
+            "all": 0.009955978021025658
+          },
+          "target_chord": 0.009665503166615963
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.9668810069561005,
+            "momentum": 3.966887354850769,
+            "all": 3.9668534994125366
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009956692345440388,
+            "momentum": 0.009956634603440762,
+            "all": 0.009952693246304989
+          },
+          "target_chord": 0.009686022996902466
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.966958165168762,
+            "momentum": 3.9668817818164825,
+            "all": 3.966898888349533
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009993776679039001,
+            "momentum": 0.010003502480685711,
+            "all": 0.010001806542277336
+          },
+          "target_chord": 0.009707257151603699
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.9669079184532166,
+            "momentum": 3.966851234436035,
+            "all": 3.9669675827026367
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009969803504645824,
+            "momentum": 0.009976512752473354,
+            "all": 0.009973175823688507
+          },
+          "target_chord": 0.009682212956249714
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.9669359028339386,
+            "momentum": 3.9669278860092163,
+            "all": 3.966874361038208
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009950131177902222,
+            "momentum": 0.009946885518729687,
+            "all": 0.009944134391844273
+          },
+          "target_chord": 0.009664228186011314
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.966332823038101,
+            "momentum": 3.9663501977920532,
+            "all": 3.9662900865077972
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009939194656908512,
+            "momentum": 0.009940946474671364,
+            "all": 0.009937451221048832
+          },
+          "target_chord": 0.00965184811502695
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.966372698545456,
+            "momentum": 3.9664491415023804,
+            "all": 3.9664087891578674
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009908494539558887,
+            "momentum": 0.00990830734372139,
+            "all": 0.009902040474116802
+          },
+          "target_chord": 0.009630978107452393
+        },
+        {
+          "step": 1400,
+          "parameter": "decoder.layers.27.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.9662022590637207,
+            "momentum": 3.966263473033905,
+            "all": 3.966181606054306
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.009927833452820778,
+            "momentum": 0.009931536391377449,
+            "all": 0.009929660707712173
+          },
+          "target_chord": 0.009646367281675339
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.778432697057724,
+            "momentum": 3.7783391773700714,
+            "all": 3.778466373682022
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00901051890105009,
+            "momentum": 0.009019454941153526,
+            "all": 0.009017533622682095
+          },
+          "target_chord": 0.008698585443198681
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.7791504859924316,
+            "momentum": 3.7790470123291016,
+            "all": 3.7791914343833923
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008991094306111336,
+            "momentum": 0.008991493843495846,
+            "all": 0.008995816111564636
+          },
+          "target_chord": 0.008683417923748493
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.779135972261429,
+            "momentum": 3.779069244861603,
+            "all": 3.779097706079483
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008997563272714615,
+            "momentum": 0.009001508355140686,
+            "all": 0.00900182779878378
+          },
+          "target_chord": 0.008695563301444054
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.778468906879425,
+            "momentum": 3.7785385847091675,
+            "all": 3.7784890830516815
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008982515893876553,
+            "momentum": 0.00898093543946743,
+            "all": 0.00898242648690939
+          },
+          "target_chord": 0.008688980713486671
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.779074251651764,
+            "momentum": 3.7789020240306854,
+            "all": 3.778952717781067
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00895155593752861,
+            "momentum": 0.008954005315899849,
+            "all": 0.008953169919550419
+          },
+          "target_chord": 0.008640552870929241
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.778749495744705,
+            "momentum": 3.778838723897934,
+            "all": 3.7788533866405487
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008919214829802513,
+            "momentum": 0.008920981548726559,
+            "all": 0.008926517330110073
+          },
+          "target_chord": 0.008606511168181896
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.0.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.7788787484169006,
+            "momentum": 3.7787734866142273,
+            "all": 3.7787452936172485
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008999769575893879,
+            "momentum": 0.008997120894491673,
+            "all": 0.008998497389256954
+          },
+          "target_chord": 0.008680320344865322
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.7788918018341064,
+            "momentum": 3.778987467288971,
+            "all": 3.7791267335414886
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008973808027803898,
+            "momentum": 0.00897700060158968,
+            "all": 0.008976583369076252
+          },
+          "target_chord": 0.008661244995892048
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.778951048851013,
+            "momentum": 3.778903156518936,
+            "all": 3.779005765914917
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008982645347714424,
+            "momentum": 0.008981321938335896,
+            "all": 0.008977912366390228
+          },
+          "target_chord": 0.008672714233398438
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.7788162231445312,
+            "momentum": 3.7791045010089874,
+            "all": 3.7789942026138306
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008969719521701336,
+            "momentum": 0.008962471038103104,
+            "all": 0.008961985819041729
+          },
+          "target_chord": 0.008660702034831047
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.7789176404476166,
+            "momentum": 3.7787496149539948,
+            "all": 3.778812885284424
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008937031961977482,
+            "momentum": 0.008937549777328968,
+            "all": 0.008939014747738838
+          },
+          "target_chord": 0.008629071526229382
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.7791251838207245,
+            "momentum": 3.778992235660553,
+            "all": 3.7790142595767975
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008944655768573284,
+            "momentum": 0.008944088593125343,
+            "all": 0.008945283479988575
+          },
+          "target_chord": 0.008629551157355309
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.7789759933948517,
+            "momentum": 3.7790269553661346,
+            "all": 3.779166877269745
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00895038340240717,
+            "momentum": 0.008951451629400253,
+            "all": 0.008946952410042286
+          },
+          "target_chord": 0.00863115768879652
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.14.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.7790486812591553,
+            "momentum": 3.778832584619522,
+            "all": 3.778821110725403
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00895555131137371,
+            "momentum": 0.008952580392360687,
+            "all": 0.008952411822974682
+          },
+          "target_chord": 0.008637013845145702
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.7790901958942413,
+            "momentum": 3.7790750861167908,
+            "all": 3.779165416955948
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008968123234808445,
+            "momentum": 0.008973040618002415,
+            "all": 0.008967343717813492
+          },
+          "target_chord": 0.008646638132631779
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.779117912054062,
+            "momentum": 3.779149442911148,
+            "all": 3.7792266607284546
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008997363038361073,
+            "momentum": 0.00900545995682478,
+            "all": 0.009007018059492111
+          },
+          "target_chord": 0.008678863756358624
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.779116839170456,
+            "momentum": 3.779063105583191,
+            "all": 3.7791489958763123
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008977733552455902,
+            "momentum": 0.008963067084550858,
+            "all": 0.0089637516066432
+          },
+          "target_chord": 0.008661985397338867
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.7790457606315613,
+            "momentum": 3.779086261987686,
+            "all": 3.7790337204933167
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00891974475234747,
+            "momentum": 0.008908532559871674,
+            "all": 0.008911779150366783
+          },
+          "target_chord": 0.008616342209279537
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.7787130773067474,
+            "momentum": 3.778644949197769,
+            "all": 3.778680235147476
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008972441777586937,
+            "momentum": 0.008970768190920353,
+            "all": 0.008969120681285858
+          },
+          "target_chord": 0.008657064288854599
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.7787648141384125,
+            "momentum": 3.7788078784942627,
+            "all": 3.7787612974643707
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008959166705608368,
+            "momentum": 0.008954057469964027,
+            "all": 0.008957350626587868
+          },
+          "target_chord": 0.008649048395454884
+        },
+        {
+          "step": 3000,
+          "parameter": "decoder.layers.27.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.7786849439144135,
+            "momentum": 3.778737872838974,
+            "all": 3.778736412525177
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.008917133323848248,
+            "momentum": 0.008920379914343357,
+            "all": 0.008916931226849556
+          },
+          "target_chord": 0.008601256646215916
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.6173478960990906,
+            "momentum": 3.6169256269931793,
+            "all": 3.617259591817856
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005748785566538572,
+            "momentum": 0.00574951758608222,
+            "all": 0.005751708522439003
+          },
+          "target_chord": 0.00529332784935832
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.617257297039032,
+            "momentum": 3.6173333823680878,
+            "all": 3.6172017455101013
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005737203639000654,
+            "momentum": 0.005747493822127581,
+            "all": 0.005748172756284475
+          },
+          "target_chord": 0.0052866386249661446
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.617078185081482,
+            "momentum": 3.617462068796158,
+            "all": 3.6172069013118744
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005777016747742891,
+            "momentum": 0.005779419094324112,
+            "all": 0.00577734736725688
+          },
+          "target_chord": 0.005292128771543503
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.617222487926483,
+            "momentum": 3.6171680092811584,
+            "all": 3.6171123385429382
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005764415487647057,
+            "momentum": 0.0057618869468569756,
+            "all": 0.005763365421444178
+          },
+          "target_chord": 0.005294394213706255
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.617400497198105,
+            "momentum": 3.617225617170334,
+            "all": 3.617162346839905
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005748461466282606,
+            "momentum": 0.005751252174377441,
+            "all": 0.005743405781686306
+          },
+          "target_chord": 0.005263021215796471
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.6173937618732452,
+            "momentum": 3.6172951757907867,
+            "all": 3.617092251777649
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005732768680900335,
+            "momentum": 0.005727909971028566,
+            "all": 0.005731149576604366
+          },
+          "target_chord": 0.0052420636638998985
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.0.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.6171692609786987,
+            "momentum": 3.6173905730247498,
+            "all": 3.6172925233840942
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005770825780928135,
+            "momentum": 0.005770219024270773,
+            "all": 0.005768711678683758
+          },
+          "target_chord": 0.005286653060466051
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.617341309785843,
+            "momentum": 3.6172934472560883,
+            "all": 3.6171765327453613
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005784311331808567,
+            "momentum": 0.005787311587482691,
+            "all": 0.0057885730639100075
+          },
+          "target_chord": 0.005288389977067709
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.6173120737075806,
+            "momentum": 3.617190957069397,
+            "all": 3.61712309718132
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0057730101980268955,
+            "momentum": 0.005772839300334454,
+            "all": 0.0057734036818146706
+          },
+          "target_chord": 0.0052848388440907
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.6171871721744537,
+            "momentum": 3.6172511279582977,
+            "all": 3.617500752210617
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005748853553086519,
+            "momentum": 0.005767168942838907,
+            "all": 0.0057726106606423855
+          },
+          "target_chord": 0.005279796198010445
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.6173554062843323,
+            "momentum": 3.6174730360507965,
+            "all": 3.6174687445163727
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005794222000986338,
+            "momentum": 0.005797276739031076,
+            "all": 0.005802974104881287
+          },
+          "target_chord": 0.005288249813020229
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.6173237562179565,
+            "momentum": 3.6173419058322906,
+            "all": 3.617288500070572
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005759925115853548,
+            "momentum": 0.0057594990357756615,
+            "all": 0.005760676227509975
+          },
+          "target_chord": 0.005277964752167463
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.6174175441265106,
+            "momentum": 3.617236465215683,
+            "all": 3.6173429787158966
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005753920879215002,
+            "momentum": 0.005756608676165342,
+            "all": 0.005757439881563187
+          },
+          "target_chord": 0.005278937052935362
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.14.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.617127537727356,
+            "momentum": 3.617301732301712,
+            "all": 3.6173603236675262
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005762917920947075,
+            "momentum": 0.005762447603046894,
+            "all": 0.005764746107161045
+          },
+          "target_chord": 0.005279846955090761
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.617140382528305,
+            "momentum": 3.617164045572281,
+            "all": 3.6171364784240723
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005745653063058853,
+            "momentum": 0.005737894680351019,
+            "all": 0.005738631822168827
+          },
+          "target_chord": 0.005268332082778215
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.6171893179416656,
+            "momentum": 3.6171400249004364,
+            "all": 3.6171794533729553
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00577310286462307,
+            "momentum": 0.005773969925940037,
+            "all": 0.005772924050688744
+          },
+          "target_chord": 0.00528856972232461
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.617183119058609,
+            "momentum": 3.6171352565288544,
+            "all": 3.617295891046524
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005772662814706564,
+            "momentum": 0.005769335199147463,
+            "all": 0.0057661207392811775
+          },
+          "target_chord": 0.005282706115394831
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.617150843143463,
+            "momentum": 3.6171489655971527,
+            "all": 3.617288440465927
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005750092212110758,
+            "momentum": 0.005746891722083092,
+            "all": 0.005747397895902395
+          },
+          "target_chord": 0.00525340111926198
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.6170839071273804,
+            "momentum": 3.616996467113495,
+            "all": 3.6170407235622406
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005763562396168709,
+            "momentum": 0.005767883267253637,
+            "all": 0.005766641814261675
+          },
+          "target_chord": 0.005279089789837599
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.6170333325862885,
+            "momentum": 3.617050141096115,
+            "all": 3.6170570254325867
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005764003377407789,
+            "momentum": 0.005768176633864641,
+            "all": 0.005765818525105715
+          },
+          "target_chord": 0.005275735631585121
+        },
+        {
+          "step": 6000,
+          "parameter": "decoder.layers.27.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.616996616125107,
+            "momentum": 3.616932660341263,
+            "all": 3.6170039772987366
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.005745692644268274,
+            "momentum": 0.005749326664954424,
+            "all": 0.005751359276473522
+          },
+          "target_chord": 0.005264760460704565
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4895648062229156,
+            "momentum": 3.489421010017395,
+            "all": 3.4894973635673523
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028273044154047966,
+            "momentum": 0.002832746831700206,
+            "all": 0.0028308776672929525
+          },
+          "target_chord": 0.0020154640078544617
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4894256591796875,
+            "momentum": 3.489373415708542,
+            "all": 3.4893400073051453
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028486824594438076,
+            "momentum": 0.002853051293641329,
+            "all": 0.002854202641174197
+          },
+          "target_chord": 0.002014738041907549
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4896717071533203,
+            "momentum": 3.4892626106739044,
+            "all": 3.489226311445236
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.002853533485904336,
+            "momentum": 0.0028400151059031487,
+            "all": 0.002840597415342927
+          },
+          "target_chord": 0.0020132928621023893
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4894478023052216,
+            "momentum": 3.48939710855484,
+            "all": 3.4892260432243347
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.002860461128875613,
+            "momentum": 0.002862341934815049,
+            "all": 0.0028590159490704536
+          },
+          "target_chord": 0.0020154635421931744
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4894716441631317,
+            "momentum": 3.489274322986603,
+            "all": 3.4894153475761414
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.002858188468962908,
+            "momentum": 0.0028637598734349012,
+            "all": 0.002862530993297696
+          },
+          "target_chord": 0.0020122542046010494
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4892517626285553,
+            "momentum": 3.489631623029709,
+            "all": 3.489303469657898
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.002871279139071703,
+            "momentum": 0.0028745541349053383,
+            "all": 0.0028744994197040796
+          },
+          "target_chord": 0.002010165248066187
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.0.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4894324243068695,
+            "momentum": 3.4893707036972046,
+            "all": 3.489473819732666
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028681729454547167,
+            "momentum": 0.0028688423335552216,
+            "all": 0.0028680511750280857
+          },
+          "target_chord": 0.002014672849327326
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.489302933216095,
+            "momentum": 3.489519029855728,
+            "all": 3.48937726020813
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00287703238427639,
+            "momentum": 0.0028723212890326977,
+            "all": 0.002872337121516466
+          },
+          "target_chord": 0.002015073550865054
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4893378019332886,
+            "momentum": 3.489599347114563,
+            "all": 3.4895109236240387
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028287440072745085,
+            "momentum": 0.0028308695182204247,
+            "all": 0.0028312213253229856
+          },
+          "target_chord": 0.0020147983450442553
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4895086884498596,
+            "momentum": 3.489564388990402,
+            "all": 3.4892163574695587
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028464272618293762,
+            "momentum": 0.0028460328467190266,
+            "all": 0.0028438763692975044
+          },
+          "target_chord": 0.002014277968555689
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4892433881759644,
+            "momentum": 3.489398270845413,
+            "all": 3.489381819963455
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.002878293627873063,
+            "momentum": 0.00287965452298522,
+            "all": 0.0028788901399821043
+          },
+          "target_chord": 0.0020149918273091316
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4893326461315155,
+            "momentum": 3.489220082759857,
+            "all": 3.489132195711136
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028680935502052307,
+            "momentum": 0.0028663352131843567,
+            "all": 0.002865738468244672
+          },
+          "target_chord": 0.002014435827732086
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4892820715904236,
+            "momentum": 3.4893361032009125,
+            "all": 3.4893020391464233
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028654742054641247,
+            "momentum": 0.0028620378579944372,
+            "all": 0.0028630909509956837
+          },
+          "target_chord": 0.0020144525915384293
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.14.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4893312752246857,
+            "momentum": 3.48945352435112,
+            "all": 3.4895040094852448
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.002857358893379569,
+            "momentum": 0.0028579290956258774,
+            "all": 0.0028582874219864607
+          },
+          "target_chord": 0.0020144456066191196
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.489411860704422,
+            "momentum": 3.4894036650657654,
+            "all": 3.489394962787628
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028562245424836874,
+            "momentum": 0.002867949428036809,
+            "all": 0.0028686358127743006
+          },
+          "target_chord": 0.002012341283261776
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.489362746477127,
+            "momentum": 3.489300936460495,
+            "all": 3.4893531799316406
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00283269421197474,
+            "momentum": 0.0028360786382108927,
+            "all": 0.0028362651355564594
+          },
+          "target_chord": 0.00201466865837574
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4893762469291687,
+            "momentum": 3.489364832639694,
+            "all": 3.489289343357086
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.002888416638597846,
+            "momentum": 0.002889483468607068,
+            "all": 0.0028904322534799576
+          },
+          "target_chord": 0.0020144451409578323
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.489307224750519,
+            "momentum": 3.4893636107444763,
+            "all": 3.4893057346343994
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0029090282041579485,
+            "momentum": 0.0029013457242399454,
+            "all": 0.0029008265119045973
+          },
+          "target_chord": 0.002009037882089615
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.489378660917282,
+            "momentum": 3.4892964363098145,
+            "all": 3.489399254322052
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028664569836109877,
+            "momentum": 0.0028669799212366343,
+            "all": 0.0028663589619100094
+          },
+          "target_chord": 0.00201459345407784
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4892578721046448,
+            "momentum": 3.4893280267715454,
+            "all": 3.4893190264701843
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028577642515301704,
+            "momentum": 0.0028562152292579412,
+            "all": 0.0028566664550453424
+          },
+          "target_chord": 0.0020142446737736464
+        },
+        {
+          "step": 9000,
+          "parameter": "decoder.layers.27.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.489238530397415,
+            "momentum": 3.4892740845680237,
+            "all": 3.489278346300125
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0028408952057361603,
+            "momentum": 0.002845826093107462,
+            "all": 0.0028434847481548786
+          },
+          "target_chord": 0.0020136383827775717
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4402408599853516,
+            "momentum": 3.4400742948055267,
+            "all": 3.4399640560150146
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019316354300826788,
+            "momentum": 0.0019333800300955772,
+            "all": 0.001933744759298861
+          },
+          "target_chord": 0.001000346732325852
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4401131868362427,
+            "momentum": 3.440019190311432,
+            "all": 3.4402014911174774
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0018814601935446262,
+            "momentum": 0.0018747536232694983,
+            "all": 0.0018754112534224987
+          },
+          "target_chord": 0.0010001568589359522
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4401187896728516,
+            "momentum": 3.4400487542152405,
+            "all": 3.440026581287384
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019168576691299677,
+            "momentum": 0.00191395147703588,
+            "all": 0.0019143805839121342
+          },
+          "target_chord": 0.0010003308998420835
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4399347007274628,
+            "momentum": 3.4398945569992065,
+            "all": 3.4400778114795685
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.001925762975588441,
+            "momentum": 0.00193547282833606,
+            "all": 0.00193497515283525
+          },
+          "target_chord": 0.0010000730399042368
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4402324557304382,
+            "momentum": 3.439904749393463,
+            "all": 3.4401312172412872
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019194275373592973,
+            "momentum": 0.0019217666704207659,
+            "all": 0.001921658287756145
+          },
+          "target_chord": 0.0009989606915041804
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4401048123836517,
+            "momentum": 3.4398381114006042,
+            "all": 3.43980273604393
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019162038806825876,
+            "momentum": 0.0019164170371368527,
+            "all": 0.0019195559434592724
+          },
+          "target_chord": 0.000998488045297563
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.0.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 1,
+          "candidate_mean_losses": {
+            "ambient": 3.4404381811618805,
+            "momentum": 3.44017094373703,
+            "all": 3.4405139684677124
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019243955612182617,
+            "momentum": 0.001925972755998373,
+            "all": 0.0019273458747193217
+          },
+          "target_chord": 0.001000000280328095
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.44049009680748,
+            "momentum": 3.440557211637497,
+            "all": 3.440168261528015
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019249385222792625,
+            "momentum": 0.0019273344660177827,
+            "all": 0.0019237403757870197
+          },
+          "target_chord": 0.0010003693168982863
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.440320163965225,
+            "momentum": 3.4401973485946655,
+            "all": 3.44047212600708
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.00187765434384346,
+            "momentum": 0.0018751362804323435,
+            "all": 0.0018763057887554169
+          },
+          "target_chord": 0.0010002629132941365
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4404698610305786,
+            "momentum": 3.440560460090637,
+            "all": 3.4402882158756256
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0018385408911854029,
+            "momentum": 0.0018408469622954726,
+            "all": 0.001838610740378499
+          },
+          "target_chord": 0.001000181189738214
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.440520852804184,
+            "momentum": 3.4405039846897125,
+            "all": 3.4404003620147705
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019178816583007574,
+            "momentum": 0.0019165240228176117,
+            "all": 0.001920055947266519
+          },
+          "target_chord": 0.0010003413772210479
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4405302703380585,
+            "momentum": 3.440407633781433,
+            "all": 3.440446197986603
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019169013248756528,
+            "momentum": 0.0019183167023584247,
+            "all": 0.0019192799227312207
+          },
+          "target_chord": 0.0010003118077293038
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.4406067430973053,
+            "momentum": 3.4404554665088654,
+            "all": 3.4404706060886383
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019379716832190752,
+            "momentum": 0.001939907786436379,
+            "all": 0.0019397309515625238
+          },
+          "target_chord": 0.0010002313647419214
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.14.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 15,
+          "candidate_mean_losses": {
+            "ambient": 3.44062939286232,
+            "momentum": 3.4403116703033447,
+            "all": 3.4406764805316925
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019308438058942556,
+            "momentum": 0.0019296224927529693,
+            "all": 0.0019295059610158205
+          },
+          "target_chord": 0.0010002509225159883
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.self_attention.linear_proj.weight",
+          "component": "attention.o",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.44057497382164,
+            "momentum": 3.4405389428138733,
+            "all": 3.4406779408454895
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019048420945182443,
+            "momentum": 0.0018975100247189403,
+            "all": 0.0018973508849740028
+          },
+          "target_chord": 0.0009997306624427438
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.q",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4406014680862427,
+            "momentum": 3.4404797852039337,
+            "all": 3.440518468618393
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019161406671628356,
+            "momentum": 0.0019132713787257671,
+            "all": 0.0019115062896162271
+          },
+          "target_chord": 0.0010003030765801668
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.k",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4405664801597595,
+            "momentum": 3.4405007660388947,
+            "all": 3.440498948097229
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019162583630532026,
+            "momentum": 0.001920616370625794,
+            "all": 0.001919322763569653
+          },
+          "target_chord": 0.0010002319468185306
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.self_attention.linear_qkv.weight",
+          "component": "attention.v",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.4405706226825714,
+            "momentum": 3.4404565691947937,
+            "all": 3.4405942857265472
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.001900390489026904,
+            "momentum": 0.001901488285511732,
+            "all": 0.0019027217058464885
+          },
+          "target_chord": 0.000997993745841086
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.gate",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.440464526414871,
+            "momentum": 3.440517783164978,
+            "all": 3.4405273497104645
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019162719836458564,
+            "momentum": 0.0019157786155119538,
+            "all": 0.0019170766463503242
+          },
+          "target_chord": 0.0010002992348745465
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.mlp.linear_fc1.weight",
+          "component": "mlp.up",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.440588653087616,
+            "momentum": 3.4405789375305176,
+            "all": 3.4405459463596344
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019264485454186797,
+            "momentum": 0.0019272580975666642,
+            "all": 0.0019268982578068972
+          },
+          "target_chord": 0.0010001575574278831
+        },
+        {
+          "step": 11400,
+          "parameter": "decoder.layers.27.mlp.linear_fc2.weight",
+          "component": "mlp.down",
+          "layer_number": 28,
+          "candidate_mean_losses": {
+            "ambient": 3.440511256456375,
+            "momentum": 3.4404989778995514,
+            "all": 3.4405019283294678
+          },
+          "effective_BF16_chords": {
+            "ambient": 0.0019153249450027943,
+            "momentum": 0.0019167544087395072,
+            "all": 0.001917187124490738
+          },
+          "target_chord": 0.0010001251939684153
+        }
+      ],
+      "angles": [
+        {
+          "step": 1400,
+          "gradient": 0.29515958006011633,
+          "momentum": 7.541278633205703,
+          "nesterov_source": 5.447988890669066,
+          "lmo_input": 2.002689815724339e-07,
+          "polar": 0.24514433480192677,
+          "descent": 2.944894503867425e-08,
+          "median_AUS_over_trial_ELR": 0.9999649524688721
+        },
+        {
+          "step": 3000,
+          "gradient": 0.31407582908993315,
+          "momentum": 6.84310357765744,
+          "nesterov_source": 5.278579525948509,
+          "lmo_input": 2.0379587957538074e-07,
+          "polar": 0.22686224454777948,
+          "descent": 2.668042962591699e-08,
+          "median_AUS_over_trial_ELR": 0.9999719858169556
+        },
+        {
+          "step": 6000,
+          "gradient": 0.15276900120341197,
+          "momentum": 4.27214530110688,
+          "nesterov_source": 3.2707393365586013,
+          "lmo_input": 1.3708907574132959e-07,
+          "polar": 0.15049722159146978,
+          "descent": 2.6956916834653952e-08,
+          "median_AUS_over_trial_ELR": 0.9999895691871643
+        },
+        {
+          "step": 9000,
+          "gradient": 0.08924237064036719,
+          "momentum": 1.5502526925719708,
+          "nesterov_source": 1.312506079453653,
+          "lmo_input": 5.879706331339142e-08,
+          "polar": 0.15928596672880624,
+          "descent": 2.4297643933540924e-08,
+          "median_AUS_over_trial_ELR": 0.9999985098838806
+        },
+        {
+          "step": 11400,
+          "gradient": 0.07562627768857294,
+          "momentum": 0.7046036938243386,
+          "nesterov_source": 0.5990402750669668,
+          "lmo_input": 4.155069638643639e-08,
+          "polar": 0.18087312116757423,
+          "descent": 2.310592826105272e-08,
+          "median_AUS_over_trial_ELR": 0.9999996423721313
+        },
+        {
+          "step": 11445,
+          "gradient": 0.08874964262081163,
+          "momentum": 0.7352601890184627,
+          "nesterov_source": 0.6266287481962788,
+          "lmo_input": 3.78288081176331e-08,
+          "polar": 0.20175966941698753,
+          "descent": 2.668042644536231e-08,
+          "median_AUS_over_trial_ELR": 0.9999996423721313
+        }
+      ],
+      "max_equal_aus_post_return_difference": 1.64669486935054e-07,
+      "injection": {
+        "projected_input_relative_change": {
+          "median": 4.435771927546739e-08,
+          "p90": 4.572197624952423e-08,
+          "max": 5.1546329871143826e-08
+        },
+        "projected_direction_change": {
+          "median": 0.0,
+          "p90": 0.00849813874810934,
+          "max": 0.026120128110051155
+        },
+        "ambient_direction_change": {
+          "median": 0.30181027948856354,
+          "p90": 0.8175657749176026,
+          "max": 1.2220028638839722
+        }
+      },
+      "same_state": [
+        {
+          "step": 1400,
+          "projected_source_objective_wins": 21,
+          "gradient_alignment_wins": 8,
+          "median_tangent_direction_cosine": 0.9812100529670715
+        },
+        {
+          "step": 3000,
+          "projected_source_objective_wins": 21,
+          "gradient_alignment_wins": 3,
+          "median_tangent_direction_cosine": 0.9898642301559448
+        },
+        {
+          "step": 6000,
+          "projected_source_objective_wins": 21,
+          "gradient_alignment_wins": 7,
+          "median_tangent_direction_cosine": 0.9950594305992126
+        },
+        {
+          "step": 9000,
+          "projected_source_objective_wins": 19,
+          "gradient_alignment_wins": 5,
+          "median_tangent_direction_cosine": 0.9990857839584351
+        },
+        {
+          "step": 11400,
+          "projected_source_objective_wins": 15,
+          "gradient_alignment_wins": 6,
+          "median_tangent_direction_cosine": 0.9992650747299194
+        },
+        {
+          "step": 11445,
+          "projected_source_objective_wins": 12,
+          "gradient_alignment_wins": 6,
+          "median_tangent_direction_cosine": 0.9995583295822144
+        }
+      ]
+    }
+  ],
+  "difference": {
+    "final": 0.002666000000000057,
+    "late_mean": 0.0027937142857146213,
+    "late_wins": 0,
+    "late_points": 14
+  }
+}

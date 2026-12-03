@@ -1,5 +1,9 @@
 # ELR Projection Interim Results
 
+**Archived intermediate snapshot.** Both main runs have now completed;
+see the [December 3 final results](ELR_PROJECTION_FINAL_20261203.md).
+The progress and pending-state statements below refer only to December 2.
+
 **Checked December 2, 2026, 15:01 UTC+8.** The canonical 3B pair has not
 finished. Preprojection helps the intermediate validation curve but the
 lead reverses after step 7400. Geometry and robustness benefits are

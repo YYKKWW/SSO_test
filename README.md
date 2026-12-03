@@ -7,6 +7,7 @@ protocols and historical results are kept separate.
 | Start here | What it contains |
 |---|---|
 | **[Results overview](docs/experiments/FROBENIUS_3B_6B_SUMMARY.md)** | Key 3B/6B comparisons, curves and next tests |
+| **[Completed ELR projection pair, December 3](docs/experiments/ELR_PROJECTION_FINAL_20261203.md)** | Equal-AUS 3B: projected input 3.460975 vs ambient 3.458309; early gains reverse, all late audits complete |
 | **[Completed current-norm annulus](docs/experiments/BAND_CURRENTNORM_RESULTS_20261202.md)** | Full 3B: final 3.458393 vs MuonH 3.458490; lower late mean, small one-seed gain |
 | **[Momentum by module and layer](docs/experiments/MUONH_MODULE_ANGLES_20261202.md)** | Completed 3B native MuonH: seven-module table, all-layer heatmap and full layer-23 curves including msign |
 | **[ELR projection progress, December 2](docs/experiments/ELR_PROJECTION_PROGRESS_20261202.md)** | Equal-AUS early lead reverses by step 8800; radial robustness and held-out diagnostics kept separate |
@@ -23,6 +24,13 @@ protocols and historical results are kept separate.
 | [Algorithms](docs/experiments/OPTIMIZER_PSEUDOCODE_GUIDE.md) | Pseudocode and implementation paths |
 | [Complete history](docs/experiments/ALL_EXPERIMENTS.md) | LR/momentum/seed coverage, older protocols and cancellations |
 | [Related work](docs/experiments/FROBENIUS_RELATED_WORK.md) | Recent papers, applicability and testable hypotheses |
+
+**December 3, final readout:** both canonical equal-AUS 3B arms completed.
+Projected input ends at **3.460975**, versus ambient input **3.458309**;
+its prespecified late mean is worse by **0.002794** and it loses all 14
+late evaluations. All traces and held-out stages pass external verification.
+Radial robustness is supported, but an LLM performance benefit is not.
+[Final curves, paired diagnostics and next decision](docs/experiments/ELR_PROJECTION_FINAL_20261203.md).
 
 **December 2, 15:47 UTC+8:** current-norm annulus B **4536392** and native
 MuonH observer **4536391** have completed full 3B. Final loss is 3.458393

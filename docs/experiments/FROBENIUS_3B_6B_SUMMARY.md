@@ -1,5 +1,15 @@
 # Frobenius Sphere Experiments
 
+**Final projection update, December 3, 2026:**
+[Completed equal-AUS 3B pair](ELR_PROJECTION_FINAL_20261203.md): ambient
+LMO input finishes at **3.458309**, projected P(S) at **3.460975**.
+Projected input's early lead reverses; its late mean is worse by 0.002794
+and all 14 late evaluations favor ambient input. Complete scalar traces
+and all five held-out stages pass external verification. Geometry and
+radial robustness are measurable, but full-budget performance superiority
+is not supported. Both main jobs are completed; the account queue is empty
+at this check. Older running-state paragraphs below are dated snapshots.
+
 **Completed annulus update, December 2, 15:47 UTC+8:**
 [Current-norm B](BAND_CURRENTNORM_RESULTS_20261202.md) finishes full 3B at
 3.458393 vs matched MuonH 3.458490. Its late mean is lower by 0.000331,
@@ -11,7 +21,7 @@ provides G/M/S/polar tables, all 196 matrix summaries, and layer-23 curves
 selected by full-run mean momentum angle. This completed diagnostic is
 separate from the dated training-progress snapshot below.
 
-**Latest progress: December 2, 2026, 15:01 UTC+8**
+**Archived progress: December 2, 2026, 15:01 UTC+8**
 
 [ELR projection interim readout](ELR_PROJECTION_PROGRESS_20261202.md): the
 two canonical 3B arms have reached about 8900 / 11445. Projected input's
