@@ -1,0 +1,97 @@
+{
+  "delta_definition": "projected loss minus ambient loss; negative favors preprojection",
+  "warmup_validation_points": 1,
+  "correlations": {
+    "all": {
+      "n": 58,
+      "nominal_lr": {
+        "pearson": 0.07436307224987815,
+        "spearman": -0.48278938140207334
+      },
+      "median_trial_elr": {
+        "pearson": 0.0737178009447113,
+        "spearman": -0.4797133101602633
+      },
+      "median_aus": {
+        "pearson": 0.07371204267338113,
+        "spearman": -0.4797133101602633
+      }
+    },
+    "post_warmup": {
+      "n": 57,
+      "nominal_lr": {
+        "pearson": 0.02693349027330525,
+        "spearman": -0.5341586725434275
+      },
+      "median_trial_elr": {
+        "pearson": 0.025840849596784555,
+        "spearman": -0.5341586725434275
+      },
+      "median_aus": {
+        "pearson": 0.02583456442435763,
+        "spearman": -0.5341586725434275
+      }
+    },
+    "from_1000": {
+      "n": 54,
+      "nominal_lr": {
+        "pearson": -0.8155907907554878,
+        "spearman": -0.8043834572136458
+      },
+      "median_trial_elr": {
+        "pearson": -0.816532077266383,
+        "spearman": -0.8043834572136458
+      },
+      "median_aus": {
+        "pearson": -0.8165366613596748,
+        "spearman": -0.8043834572136458
+      }
+    },
+    "400_to_5000": {
+      "n": 24,
+      "nominal_lr": {
+        "pearson": 0.4379536165931789,
+        "spearman": 0.5930434782608696
+      },
+      "median_trial_elr": {
+        "pearson": 0.4383146749041709,
+        "spearman": 0.5930434782608696
+      },
+      "median_aus": {
+        "pearson": 0.43831063932313985,
+        "spearman": 0.5930434782608696
+      }
+    },
+    "from_5000": {
+      "n": 34,
+      "nominal_lr": {
+        "pearson": -0.9796171391817405,
+        "spearman": -0.9660809778456838
+      },
+      "median_trial_elr": {
+        "pearson": -0.9796133039605351,
+        "spearman": -0.9660809778456838
+      },
+      "median_aus": {
+        "pearson": -0.9796133191250945,
+        "spearman": -0.9660809778456838
+      }
+    },
+    "late": {
+      "n": 14,
+      "nominal_lr": {
+        "pearson": -0.8026738508363983,
+        "spearman": -0.6703296703296703
+      },
+      "median_trial_elr": {
+        "pearson": -0.8026557745124502,
+        "spearman": -0.6703296703296703
+      },
+      "median_aus": {
+        "pearson": -0.8026557364835173,
+        "spearman": -0.6703296703296703
+      }
+    }
+  },
+  "warning": "Single autocorrelated training pair; phases/windows are descriptive, not causal tests. No p-values."
+}

@@ -1,5 +1,13 @@
 # Frobenius Sphere Experiments
 
+**Step-size analysis, December 4:**
+[Measured LR/ELR and river-valley test plan](PROJECTION_LR_RIVER_VALLEY_20261204.md).
+From step 5000, LR and projected-minus-ambient loss have descriptive Pearson
+r=-0.980, consistent with projection becoming less favorable as steps shrink.
+All-point Pearson is +0.074 and phase behavior differs; this is not a causal
+LR test. The proposed four crossover branches and dense MLA/Gated-DeltaNet
+observers have not been submitted.
+
 **Completed four-way inventory, December 3:**
 [LMO pre/post projection comparison](LMO_PROJECTION_FOUR_WAY_20261203.md)
 now includes verified final results for pre-only 4519941 (3.461758) and
