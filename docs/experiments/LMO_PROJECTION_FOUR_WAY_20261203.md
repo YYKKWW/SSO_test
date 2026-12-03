@@ -46,6 +46,17 @@ The late mean uses **9000:200:11400 plus 11445**, fourteen correlated
 evaluations in one seed. These are fixed-recipe comparisons, not each
 method's best learning rate or a seed-level significance test.
 
+![Historical four-way validation comparison](projection_four_way_20261203/validation_four_way.png)
+
+[Vector figure](projection_four_way_20261203/validation_four_way.pdf) |
+[All 58 validation points per recipe](projection_four_way_20261203/validation.csv).
+Left: the complete logged curve from step 200. Middle: updates 9000--11445.
+Right: loss minus native MuonH from step 1000; positive favors MuonH and
+the shaded region marks the prespecified late window. Lines connect raw
+evaluations without smoothing or seed-error bands. These are the four
+historical matched-AUS recipes above, not the latest canonical pair or
+the separate no-AUS-control experiments.
+
 | Descriptive contrast | Final difference | Late mean difference |
 |---|---:|---:|
 | Add preprojection, postprojection off | +0.003268 | +0.003102 |
@@ -105,3 +116,12 @@ A strictly canonical **four-arm training ablation is not yet complete**:
 the two no-postprojection arms have not been run with the latest common
 arithmetic. This report organizes completed evidence; it does not silently
 fill those cells with historical runs or submit new training tasks.
+
+Rebuild the figure with:
+
+```bash
+python scripts/manifold/plot_projection_four_way.py \
+  --history docs/experiments/frobenius_results_20261119/results.json \
+  --archived-pair docs/experiments/projection_four_way_20261203/archived_pair.json \
+  --output docs/experiments/projection_four_way_20261203
+```
