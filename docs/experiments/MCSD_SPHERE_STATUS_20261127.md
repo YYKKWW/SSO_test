@@ -1,5 +1,11 @@
 # MCSD Fixed Sphere Results and Active Tests
 
+**Archived startup snapshot.** Jobs 4519941 and 4519942 have now completed
+full 3B at 3.461758 and 3.459183. See the
+[December 3 four-way inventory](LMO_PROJECTION_FOUR_WAY_20261203.md)
+for verified endpoints and numerical-protocol qualifications. Running-state
+statements below describe November 27 only.
+
 **Snapshot: November 27, 2026, 12:16 UTC+8.** The two missing fixed-sphere
 3B arms are now running on one H20 each. Both CUDA/Megatron gates passed.
 The main logs reach update **10 / 11,445** and have no NaNs or skipped

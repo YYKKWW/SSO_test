@@ -7,6 +7,7 @@ protocols and historical results are kept separate.
 | Start here | What it contains |
 |---|---|
 | **[Results overview](docs/experiments/FROBENIUS_3B_6B_SUMMARY.md)** | Key 3B/6B comparisons, curves and next tests |
+| **[LMO projection four-way comparison](docs/experiments/LMO_PROJECTION_FOUR_WAY_20261203.md)** | All four historical pre/post combinations at 3B; latest canonical pair shown separately |
 | **[Completed ELR projection pair, December 3](docs/experiments/ELR_PROJECTION_FINAL_20261203.md)** | Equal-AUS 3B: projected input 3.460975 vs ambient 3.458309; early gains reverse, all late audits complete |
 | **[Completed current-norm annulus](docs/experiments/BAND_CURRENTNORM_RESULTS_20261202.md)** | Full 3B: final 3.458393 vs MuonH 3.458490; lower late mean, small one-seed gain |
 | **[Momentum by module and layer](docs/experiments/MUONH_MODULE_ANGLES_20261202.md)** | Completed 3B native MuonH: seven-module table, all-layer heatmap and full layer-23 curves including msign |

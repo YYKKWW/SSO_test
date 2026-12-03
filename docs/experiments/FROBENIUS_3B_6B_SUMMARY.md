@@ -1,5 +1,13 @@
 # Frobenius Sphere Experiments
 
+**Completed four-way inventory, December 3:**
+[LMO pre/post projection comparison](LMO_PROJECTION_FOUR_WAY_20261203.md)
+now includes verified final results for pre-only 4519941 (3.461758) and
+post-only 4519942 (3.459183), alongside native MuonH (3.458490) and the
+historical both-projections replay (3.462119). The latest canonical
+two-arm pair is reported separately; historical arithmetic differences
+prevent labeling the combined inventory a strict canonical 2x2 ablation.
+
 **Final projection update, December 3, 2026:**
 [Completed equal-AUS 3B pair](ELR_PROJECTION_FINAL_20261203.md): ambient
 LMO input finishes at **3.458309**, projected P(S) at **3.460975**.
@@ -103,7 +111,7 @@ at their respective endpoints.
 | Norm-band pilot | Four completed 3,000-step runs; 28,224 sampled matrix records | [Validation, norm saturation, AUS and measured msign angles](FROBENIUS_BAND_RESULTS_20261122.md) |
 | Full 3B norm-band A/B | Both complete; full every-matrix norm/AUS traces | [Pilot gains reverse; neither beats MuonH/NorMuon at full budget](FROBENIUS_BAND_RESULTS_20261125.md) |
 | B with MuonH AUS targets | Complete full 3B; 58 validation points | [Late loss nearly matches MuonH; all trace checks pass](FROBENIUS_BAND_AUS_RESULTS_20261126.md) |
-| Fixed-sphere MCSD and post-only AUS pair | Two main jobs running after passed gates | [Verified status, existing endpoints and planned contrasts](MCSD_SPHERE_STATUS_20261127.md) |
+| Fixed-sphere MCSD and post-only AUS pair | Both full 3B jobs completed; final 3.461758 / 3.459183 | [Verified four-way inventory and arithmetic qualifications](LMO_PROJECTION_FOUR_WAY_20261203.md) |
 
 This is a dated evidence summary, not a live dashboard. All losses are
 validation cross-entropy; lower is better. No historical results were removed:
@@ -272,9 +280,9 @@ under the tested recipes, which use different peak LRs.
 | Completed | Frobenius norm-band pilot | 4479797--4479800; best early endpoint 3.773680; [not full 3B](FROBENIUS_BAND_RESULTS_20261122.md) |
 | Completed | Full-budget narrow cone / wider ambient band | 4487882: 3.459655; 4487881: 3.460861; neither beats MuonH |
 | Completed mechanism test | B with matrix-wise MuonH AUS targets | 4504355; final 3.458382, late mean 3.464850; no stable late win vs. MuonH |
-| Running | MCSD + unit-F with general-ray AUS matching, full 3B | 4519941; gate 4519939 passed; fills the no-postprojection contrast |
-| Running | Nesterov no-pre-projection arm through full 3B, same post-projection/AUS | 4519942; gate 4519940 passed; always-projected reference 4427415 already complete |
-| Cheap mechanism diagnostic | Same-state radial-gradient contamination, matched sphere/AUS | Proposed; tests extension sensitivity before claiming practical gains |
+| Completed | MCSD + unit-F with general-ray AUS matching, full 3B | 4519941; final 3.461758; late mean 3.479235 |
+| Completed | Nesterov no-pre-projection arm through full 3B, same post-projection/AUS | 4519942; final 3.459183; late mean 3.477013 |
+| Completed mechanism diagnostic | Same-state radial-gradient contamination, matched sphere/AUS | [Canonical pair](ELR_PROJECTION_FINAL_20261203.md): robust to radial injection, but no full-budget preprojection win |
 | Replication | Broader held-out samples, then a seed-specific matched-AUS pair if warranted | Endpoint-and-late-mean promotion condition not met; defer width/6B and band grids |
 
 The completed eight-job batch used two serial single-GPU lanes. Six full 3B runs were
