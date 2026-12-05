@@ -123,6 +123,11 @@ python scripts/manifold/report_elr_crossover_final.py \
 
 ## Next Test: A Frozen Second Seed
 
+**Subsequent user-requested follow-up:** an
+[AIR schedule comparison](AIR_ELR_PLAN_20261205.md) is now prepared locally.
+Keep that schedule intervention separate from the second-seed replication
+below; neither batch has been submitted.
+
 **Recommended, not submitted:** repeat AA/BB/BA/AB at **seed 2026**, keeping
 all other settings, the step-5000 switch and full 3B budget unchanged.
 Within that seed, share initialization, data order and held-out batches

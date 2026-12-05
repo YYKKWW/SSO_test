@@ -10,6 +10,10 @@ but does not catch AA. Switching A to B nearly matches AA (late difference
 hybrid advantage. A frozen seed-2026 replication is recommended, **not submitted**.
 The [launch protocol](ELR_CROSSOVER_3B_20261204.md) and December 4 startup
 receipt remain archived separately; cleanup recovered 14.014 GiB.
+The subsequently requested [AIR schedule follow-up](AIR_ELR_PLAN_20261205.md)
+is prepared locally: matched-cumulative AIR has peak 0.0186469074 versus
+cosine 0.010, with terminal 0.001. Batch selection is pending; no AIR jobs
+have been submitted.
 
 **Step-size analysis, December 4:**
 [Measured LR/ELR and river-valley test plan](PROJECTION_LR_RIVER_VALLEY_20261204.md).
