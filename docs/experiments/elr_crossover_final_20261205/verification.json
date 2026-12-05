@@ -1,0 +1,261 @@
+{
+  "passed": true,
+  "mode": "main",
+  "source_commit": "6caac3d8ab5af088b73e0d1a91f576e01f12d153",
+  "prefix_pairs": [
+    [
+      "AA",
+      "AB"
+    ],
+    [
+      "BB",
+      "BA"
+    ]
+  ],
+  "runs": {
+    "AA": {
+      "job": "4545791",
+      "report": {
+        "steps": 11445,
+        "logical_matrices": 196,
+        "norm_measurements": 4486440,
+        "aus_measurements": 2243220,
+        "maximum_relative_norm_continuity_error": 0.0,
+        "max_trial_elr_lr_error": 9.313225746154785e-09,
+        "vector_scalar_measurements": 35891520,
+        "fields": [
+          "gradient_radial_cosine",
+          "gradient_norm",
+          "momentum_radial_cosine",
+          "momentum_norm",
+          "nesterov_source_radial_cosine",
+          "nesterov_source_norm",
+          "lmo_input_radial_cosine",
+          "lmo_input_norm",
+          "polar_radial_cosine",
+          "polar_norm",
+          "descent_radial_cosine",
+          "descent_norm",
+          "trial_elr",
+          "aus",
+          "nominal_lr",
+          "relative_returned_displacement"
+        ],
+        "audit_records": 660,
+        "arm": "AA",
+        "switch_after": 5000,
+        "postprojection": false,
+        "aus_control": false
+      },
+      "initial": {
+        "schema": 1,
+        "completed_optimizer_updates": 0,
+        "model_sha256": "8044eb2f79da521a0597733965fbaa61e8e0584c6a4545d10ea57fade8a7063f",
+        "buffers_sha256": "2e6f384bfbb39a3b5946fd90cad11b9d6379b9ad9ff85008d58b5275e3fd89e1",
+        "optimizer_sha256": "431ddd215b2e230cba155c4100e7c52eda906112903461415790e16ef9554ac8",
+        "gradients_sha256": "1b8c5db58255c0d1fd9aac3f44d2d759e8ba9709970cee0c4debc26ad982f93e",
+        "rng_sha256": "80c15b56bc291da0e61d33519fbc823d393232a5df60e986f95adcb0bc3ab6a8",
+        "consumed_train_samples_before_outer_increment": 0,
+        "horizon": 11445,
+        "warmup": 229,
+        "note": "Taken inside the chained optimizer hook; shared-prefix comparisons omit experiment labels."
+      },
+      "switch": {
+        "schema": 1,
+        "completed_optimizer_updates": 5000,
+        "model_sha256": "c4e77da69b41963930564d3234b33b9662fbe5af0caa6028f314a75272bc9d5b",
+        "buffers_sha256": "2e6f384bfbb39a3b5946fd90cad11b9d6379b9ad9ff85008d58b5275e3fd89e1",
+        "optimizer_sha256": "95dde43c75449b45d1258814d8b0575e588b31970e12181eedee380f9ced396a",
+        "gradients_sha256": "f984c0815d234791e5802417830a6d65d9d8ef61d2d4318784e5179f16ea4e7c",
+        "rng_sha256": "80c15b56bc291da0e61d33519fbc823d393232a5df60e986f95adcb0bc3ab6a8",
+        "consumed_train_samples_before_outer_increment": 639872,
+        "horizon": 11445,
+        "warmup": 229,
+        "note": "Taken inside the chained optimizer hook; shared-prefix comparisons omit experiment labels."
+      }
+    },
+    "BB": {
+      "job": "4545792",
+      "report": {
+        "steps": 11445,
+        "logical_matrices": 196,
+        "norm_measurements": 4486440,
+        "aus_measurements": 2243220,
+        "maximum_relative_norm_continuity_error": 0.0,
+        "max_trial_elr_lr_error": 9.313225746154785e-09,
+        "vector_scalar_measurements": 35891520,
+        "fields": [
+          "gradient_radial_cosine",
+          "gradient_norm",
+          "momentum_radial_cosine",
+          "momentum_norm",
+          "nesterov_source_radial_cosine",
+          "nesterov_source_norm",
+          "lmo_input_radial_cosine",
+          "lmo_input_norm",
+          "polar_radial_cosine",
+          "polar_norm",
+          "descent_radial_cosine",
+          "descent_norm",
+          "trial_elr",
+          "aus",
+          "nominal_lr",
+          "relative_returned_displacement"
+        ],
+        "audit_records": 660,
+        "arm": "BB",
+        "switch_after": 5000,
+        "postprojection": false,
+        "aus_control": false
+      },
+      "initial": {
+        "schema": 1,
+        "completed_optimizer_updates": 0,
+        "model_sha256": "8044eb2f79da521a0597733965fbaa61e8e0584c6a4545d10ea57fade8a7063f",
+        "buffers_sha256": "2e6f384bfbb39a3b5946fd90cad11b9d6379b9ad9ff85008d58b5275e3fd89e1",
+        "optimizer_sha256": "431ddd215b2e230cba155c4100e7c52eda906112903461415790e16ef9554ac8",
+        "gradients_sha256": "1b8c5db58255c0d1fd9aac3f44d2d759e8ba9709970cee0c4debc26ad982f93e",
+        "rng_sha256": "80c15b56bc291da0e61d33519fbc823d393232a5df60e986f95adcb0bc3ab6a8",
+        "consumed_train_samples_before_outer_increment": 0,
+        "horizon": 11445,
+        "warmup": 229,
+        "note": "Taken inside the chained optimizer hook; shared-prefix comparisons omit experiment labels."
+      },
+      "switch": {
+        "schema": 1,
+        "completed_optimizer_updates": 5000,
+        "model_sha256": "ce1f5e0cd7207e6983ec922f7f6e9805ab505cf354f2e2c0917e3af93610a66e",
+        "buffers_sha256": "2e6f384bfbb39a3b5946fd90cad11b9d6379b9ad9ff85008d58b5275e3fd89e1",
+        "optimizer_sha256": "0aed7bff969c251ce2237e2dc501b8258b03ecb9ce8ccdb925bfe70cca1e6370",
+        "gradients_sha256": "29d37bcdf301e81f82604ffc7a6d050b97dafdf5ca881784d27fd7b525703aab",
+        "rng_sha256": "80c15b56bc291da0e61d33519fbc823d393232a5df60e986f95adcb0bc3ab6a8",
+        "consumed_train_samples_before_outer_increment": 639872,
+        "horizon": 11445,
+        "warmup": 229,
+        "note": "Taken inside the chained optimizer hook; shared-prefix comparisons omit experiment labels."
+      }
+    },
+    "BA": {
+      "job": "4545793",
+      "report": {
+        "steps": 11445,
+        "logical_matrices": 196,
+        "norm_measurements": 4486440,
+        "aus_measurements": 2243220,
+        "maximum_relative_norm_continuity_error": 0.0,
+        "max_trial_elr_lr_error": 9.313225746154785e-09,
+        "vector_scalar_measurements": 35891520,
+        "fields": [
+          "gradient_radial_cosine",
+          "gradient_norm",
+          "momentum_radial_cosine",
+          "momentum_norm",
+          "nesterov_source_radial_cosine",
+          "nesterov_source_norm",
+          "lmo_input_radial_cosine",
+          "lmo_input_norm",
+          "polar_radial_cosine",
+          "polar_norm",
+          "descent_radial_cosine",
+          "descent_norm",
+          "trial_elr",
+          "aus",
+          "nominal_lr",
+          "relative_returned_displacement"
+        ],
+        "audit_records": 660,
+        "arm": "BA",
+        "switch_after": 5000,
+        "postprojection": false,
+        "aus_control": false
+      },
+      "initial": {
+        "schema": 1,
+        "completed_optimizer_updates": 0,
+        "model_sha256": "8044eb2f79da521a0597733965fbaa61e8e0584c6a4545d10ea57fade8a7063f",
+        "buffers_sha256": "2e6f384bfbb39a3b5946fd90cad11b9d6379b9ad9ff85008d58b5275e3fd89e1",
+        "optimizer_sha256": "431ddd215b2e230cba155c4100e7c52eda906112903461415790e16ef9554ac8",
+        "gradients_sha256": "1b8c5db58255c0d1fd9aac3f44d2d759e8ba9709970cee0c4debc26ad982f93e",
+        "rng_sha256": "80c15b56bc291da0e61d33519fbc823d393232a5df60e986f95adcb0bc3ab6a8",
+        "consumed_train_samples_before_outer_increment": 0,
+        "horizon": 11445,
+        "warmup": 229,
+        "note": "Taken inside the chained optimizer hook; shared-prefix comparisons omit experiment labels."
+      },
+      "switch": {
+        "schema": 1,
+        "completed_optimizer_updates": 5000,
+        "model_sha256": "ce1f5e0cd7207e6983ec922f7f6e9805ab505cf354f2e2c0917e3af93610a66e",
+        "buffers_sha256": "2e6f384bfbb39a3b5946fd90cad11b9d6379b9ad9ff85008d58b5275e3fd89e1",
+        "optimizer_sha256": "0aed7bff969c251ce2237e2dc501b8258b03ecb9ce8ccdb925bfe70cca1e6370",
+        "gradients_sha256": "29d37bcdf301e81f82604ffc7a6d050b97dafdf5ca881784d27fd7b525703aab",
+        "rng_sha256": "80c15b56bc291da0e61d33519fbc823d393232a5df60e986f95adcb0bc3ab6a8",
+        "consumed_train_samples_before_outer_increment": 639872,
+        "horizon": 11445,
+        "warmup": 229,
+        "note": "Taken inside the chained optimizer hook; shared-prefix comparisons omit experiment labels."
+      }
+    },
+    "AB": {
+      "job": "4545794",
+      "report": {
+        "steps": 11445,
+        "logical_matrices": 196,
+        "norm_measurements": 4486440,
+        "aus_measurements": 2243220,
+        "maximum_relative_norm_continuity_error": 0.0,
+        "max_trial_elr_lr_error": 9.313225746154785e-09,
+        "vector_scalar_measurements": 35891520,
+        "fields": [
+          "gradient_radial_cosine",
+          "gradient_norm",
+          "momentum_radial_cosine",
+          "momentum_norm",
+          "nesterov_source_radial_cosine",
+          "nesterov_source_norm",
+          "lmo_input_radial_cosine",
+          "lmo_input_norm",
+          "polar_radial_cosine",
+          "polar_norm",
+          "descent_radial_cosine",
+          "descent_norm",
+          "trial_elr",
+          "aus",
+          "nominal_lr",
+          "relative_returned_displacement"
+        ],
+        "audit_records": 660,
+        "arm": "AB",
+        "switch_after": 5000,
+        "postprojection": false,
+        "aus_control": false
+      },
+      "initial": {
+        "schema": 1,
+        "completed_optimizer_updates": 0,
+        "model_sha256": "8044eb2f79da521a0597733965fbaa61e8e0584c6a4545d10ea57fade8a7063f",
+        "buffers_sha256": "2e6f384bfbb39a3b5946fd90cad11b9d6379b9ad9ff85008d58b5275e3fd89e1",
+        "optimizer_sha256": "431ddd215b2e230cba155c4100e7c52eda906112903461415790e16ef9554ac8",
+        "gradients_sha256": "1b8c5db58255c0d1fd9aac3f44d2d759e8ba9709970cee0c4debc26ad982f93e",
+        "rng_sha256": "80c15b56bc291da0e61d33519fbc823d393232a5df60e986f95adcb0bc3ab6a8",
+        "consumed_train_samples_before_outer_increment": 0,
+        "horizon": 11445,
+        "warmup": 229,
+        "note": "Taken inside the chained optimizer hook; shared-prefix comparisons omit experiment labels."
+      },
+      "switch": {
+        "schema": 1,
+        "completed_optimizer_updates": 5000,
+        "model_sha256": "c4e77da69b41963930564d3234b33b9662fbe5af0caa6028f314a75272bc9d5b",
+        "buffers_sha256": "2e6f384bfbb39a3b5946fd90cad11b9d6379b9ad9ff85008d58b5275e3fd89e1",
+        "optimizer_sha256": "95dde43c75449b45d1258814d8b0575e588b31970e12181eedee380f9ced396a",
+        "gradients_sha256": "f984c0815d234791e5802417830a6d65d9d8ef61d2d4318784e5179f16ea4e7c",
+        "rng_sha256": "80c15b56bc291da0e61d33519fbc823d393232a5df60e986f95adcb0bc3ab6a8",
+        "consumed_train_samples_before_outer_increment": 639872,
+        "horizon": 11445,
+        "warmup": 229,
+        "note": "Taken inside the chained optimizer hook; shared-prefix comparisons omit experiment labels."
+      }
+    }
+  }
+}

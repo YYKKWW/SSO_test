@@ -7,7 +7,7 @@ protocols and historical results are kept separate.
 | Start here | What it contains |
 |---|---|
 | **[Results overview](docs/experiments/FROBENIUS_3B_6B_SUMMARY.md)** | Key 3B/6B comparisons, curves and next tests |
-| **[Common-ELR crossover 3B batch](docs/experiments/ELR_CROSSOVER_3B_20261204.md)** | Four continuous A/B switch arms after step 5000; same-state direction-by-ELR probes and CPU prefix verification |
+| **[Completed common-ELR crossover](docs/experiments/ELR_CROSSOVER_RESULTS_20261205.md)** | All four 3B arms verified; AA 3.458612, BB 3.461124, BA 3.459497, AB 3.458847; paired audits and second-seed plan |
 | **[Step size and river-valley hypotheses](docs/experiments/PROJECTION_LR_RIVER_VALLEY_20261204.md)** | Measured LR/ELR versus loss gap; a proposed dual-direction crossover and cross-architecture observers |
 | **[LMO projection four-way comparison](docs/experiments/LMO_PROJECTION_FOUR_WAY_20261203.md)** | All four historical pre/post combinations at 3B; latest canonical pair shown separately |
 | **[Completed ELR projection pair, December 3](docs/experiments/ELR_PROJECTION_FINAL_20261203.md)** | Equal-AUS 3B: projected input 3.460975 vs ambient 3.458309; early gains reverse, all late audits complete |
@@ -27,6 +27,14 @@ protocols and historical results are kept separate.
 | [Algorithms](docs/experiments/OPTIMIZER_PSEUDOCODE_GUIDE.md) | Pseudocode and implementation paths |
 | [Complete history](docs/experiments/ALL_EXPERIMENTS.md) | LR/momentum/seed coverage, older protocols and cancellations |
 | [Related work](docs/experiments/FROBENIUS_RELATED_WORK.md) | Recent papers, applicability and testable hypotheses |
+
+**December 5, final crossover readout:** all four common-ELR/no-postprojection
+3B arms completed and passed shared-prefix verification. B-to-A improves
+on continuous B but remains behind continuous A. A-to-B nearly matches A;
+neither hybrid establishes a win. The same-state step-size audit does not
+support a universal small-step penalty for preprojection. A seed-2026
+replication is recommended, not submitted.
+[Final curves, paired contrasts and next test](docs/experiments/ELR_CROSSOVER_RESULTS_20261205.md).
 
 **December 3, final readout:** both canonical equal-AUS 3B arms completed.
 Projected input ends at **3.460975**, versus ambient input **3.458309**;

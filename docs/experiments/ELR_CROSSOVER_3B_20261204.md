@@ -1,9 +1,9 @@
 # Common ELR Crossover Experiment
 
-**Running; checked December 4, 2026, 02:59 UTC+8.** All four CUDA gates and
-CPU shared-prefix checks passed. Main jobs 4545791--4545794 are running on
-SPG-7-2, each at logged step 20 with zero NaNs/skips. All four main initial
-numeric states match exactly. There is no new validation result yet.
+**Completed; verified December 5, 2026, UTC+8.** All four main runs and the
+final CPU verifier passed, including exact step-5000 shared-prefix checks.
+[Final curves, switch effects and second-seed recommendation](ELR_CROSSOVER_RESULTS_20261205.md)
+are now available. This page preserves the launch protocol and dated receipts.
 
 Four full 3B trajectories test whether
 the late reversal comes from the current LMO input or from earlier training
@@ -12,7 +12,7 @@ variation. No MLA/Gated-DeltaNet, extra LR grid or longer-token jobs are
 included. Results from the earlier equal-AUS pair are not reused as controls.
 
 [Motivation and measured correlation](PROJECTION_LR_RIVER_VALLEY_20261204.md) |
-[Job receipts and checked status](elr_crossover_20261204/status.json) |
+[Archived December 4 startup receipts](elr_crossover_20261204/status.json) |
 [Overview](FROBENIUS_3B_6B_SUMMARY.md)
 
 ## Four Full Budget Arms
@@ -144,8 +144,8 @@ Each has 264 paired candidate records with eight microbatch losses per
 record. CPU verifier 4545790 completed in 19 seconds and passed full
 initial-state, shared-prefix fingerprint and scalar-trace identity checks.
 Maximum absolute trial-ELR/LR discrepancy in the CUDA gates is 6.534e-9.
-The analogous update-5000 identity check remains a required final-run
-verification, not an already observed main-training milestone.
+The analogous update-5000 identity check subsequently passed for both
+main-run prefix pairs in final CPU verification job 4545795.
 
 The first attempt's gates 4545763/4545764 failed before any optimizer
 update because layout checking ran before Megatron registered logical

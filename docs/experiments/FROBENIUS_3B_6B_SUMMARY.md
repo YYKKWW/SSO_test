@@ -1,11 +1,15 @@
 # Frobenius Sphere Experiments
 
-**Running December 4, 02:59 UTC+8:** [Common-ELR crossover batch](ELR_CROSSOVER_3B_20261204.md).
-AA/BB/BA/AB full 3B jobs 4545791--4545794 passed all four CUDA gates and CPU
-prefix-identity verification, and are running at logged step 20. A uses ambient LMO input;
-B preprojects S. Both omit postprojection and record AUS without control.
-No new validation outcome is claimed. Concurrency is at most four H20s;
-old completed point-pilot checkpoint cleanup recovered 14.014 GiB.
+**Completed December 5:** [Common-ELR crossover results](ELR_CROSSOVER_RESULTS_20261205.md).
+All four full 3B runs and final prefix/trace verification passed. Final loss:
+AA **3.458612**, BB **3.461124**, BA **3.459497**, AB **3.458847**.
+A uses ambient LMO input; B preprojects S; both omit postprojection and
+observe AUS without control. Switching B to A helps versus continuous B
+but does not catch AA. Switching A to B nearly matches AA (late difference
+-0.000024), suggesting a history-by-rule interaction, not an established
+hybrid advantage. A frozen seed-2026 replication is recommended, **not submitted**.
+The [launch protocol](ELR_CROSSOVER_3B_20261204.md) and December 4 startup
+receipt remain archived separately; cleanup recovered 14.014 GiB.
 
 **Step-size analysis, December 4:**
 [Measured LR/ELR and river-valley test plan](PROJECTION_LR_RIVER_VALLEY_20261204.md).
