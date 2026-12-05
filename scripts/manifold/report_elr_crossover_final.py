@@ -59,7 +59,109 @@ def contrasts(data):
     }
 
 
-def report(source, output):
+def load_training(path, data):
+    training = json.loads(path.read_text())
+    if (not training["verification_passed"] or training["source_commit"] != data["source_commit"]
+            or set(training["runs"]) != set(ARMS)):
+        raise ValueError("training and validation provenance differs")
+    expected = [1, *range(10, 11441, 10)]
+    for arm in ARMS:
+        row = training["runs"][arm]
+        if row["job"] != data["runs"][arm]["job"]:
+            raise ValueError("training and validation jobs differ")
+        if [r["step"] for r in row["training"]] != expected:
+            raise ValueError("incomplete training curve")
+        if [r["step"] for r in row["geometry"]] != expected:
+            raise ValueError("incomplete geometry curve")
+        if not all(math.isfinite(r["loss"]) for r in row["training"]):
+            raise ValueError("nonfinite training loss")
+        if not all(0 <= r["aus_p10"] <= r["aus_median"] <= r["aus_p90"]
+                   and math.isfinite(r["aus_p90"]) and math.isfinite(r["trial_elr"])
+                   and r["trial_elr"] >= 0 for r in row["geometry"]):
+            raise ValueError("invalid ELR/AUS samples")
+    return training
+
+
+def report_training(path, data, output):
+    import matplotlib.pyplot as plt
+    import numpy as np
+
+    training = load_training(path, data)
+    steps = [r["step"] for r in training["runs"]["AA"]["training"]]
+    curves = {a: [r["loss"] for r in training["runs"][a]["training"]] for a in ARMS}
+    with (output/"training.csv").open("w", newline="") as stream:
+        writer = csv.writer(stream, lineterminator="\n")
+        writer.writerow(["step", "log_window_updates", *ARMS])
+        for i, step in enumerate(steps):
+            writer.writerow([step, training["runs"]["AA"]["training"][i]["log_window_updates"],
+                             *[curves[a][i] for a in ARMS]])
+    with (output/"training_summary.csv").open("w", newline="") as stream:
+        writer = csv.writer(stream, lineterminator="\n")
+        writer.writerow(["arm", "job", "first_update_in_mean", "last_update_in_mean", "mean_training_loss"])
+        for arm in ARMS:
+            tail = [r for r in training["runs"][arm]["training"] if r["step"] >= 11250]
+            writer.writerow([arm, data["runs"][arm]["job"], 11241, 11440,
+                             sum(r["loss"] for r in tail)/len(tail)])
+    with (output/"elr_aus.csv").open("w", newline="") as stream:
+        fields = ("arm", "step", "trial_elr", "aus_median", "aus_p10", "aus_p90")
+        writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\n")
+        writer.writeheader()
+        for arm in ARMS:
+            writer.writerows(dict(arm=arm, **r) for r in training["runs"][arm]["geometry"])
+    # Drop the special first-update log; 20 subsequent log windows span 200 updates.
+    window = 20
+    x = np.asarray(steps[1:])[window-1:]
+    smooth = {a: np.convolve(curves[a][1:], np.ones(window)/window, mode="valid") for a in ARMS}
+    fig, axes = plt.subplots(1, 2, figsize=(10.8, 4.1), layout="constrained")
+    for arm in ARMS:
+        label, color, style = STYLES[arm]
+        axes[0].plot(x, smooth[arm], color=color, linestyle=style, linewidth=1.7, label=label)
+        if arm != "AA":
+            axes[1].plot(x, smooth[arm]-smooth["AA"], color=color, linestyle=style, linewidth=1.6)
+    axes[0].set(ylabel="Logged training loss", title="Training loss: trailing 200-update mean")
+    selected = [v for values in smooth.values() for s, v in zip(x, values) if s >= 1000]
+    pad = (max(selected)-min(selected))*.06
+    axes[0].set_ylim(min(selected)-pad, max(selected)+pad)
+    axes[0].legend(frameon=False, fontsize=9)
+    axes[1].set(ylabel="Training loss minus A -> A", title="Training loss difference (same smoothing)")
+    axes[1].axhline(0, color="#50575D", linewidth=.9)
+    selected = [v-ref for arm in ARMS if arm != "AA"
+                for s, v, ref in zip(x, smooth[arm], smooth["AA"]) if s >= 1000]
+    pad = (max(selected)-min(selected))*.1
+    axes[1].set_ylim(min(selected)-pad, max(selected)+pad)
+    for ax in axes:
+        ax.set(xlim=(1000, 11550), xlabel="Training step")
+        ax.axvline(5000, color="#727A82", linestyle=":", linewidth=1)
+        ax.grid(axis="y", color="#DFE3E7", linewidth=.65)
+    for ext in ("png", "pdf"):
+        fig.savefig(output/f"training.{ext}", dpi=190)
+    plt.close(fig)
+    fig, axes = plt.subplots(1, 2, figsize=(10.8, 4.1), layout="constrained")
+    for arm in ARMS:
+        label, color, style = STYLES[arm]
+        rows = training["runs"][arm]["geometry"]
+        sx = [r["step"] for r in rows]
+        if arm == "AA":
+            axes[0].plot(sx, [r["trial_elr"] for r in rows], color="#343A40", label="Shared trial ELR", linewidth=1.7)
+        positive = [r for r in rows if r["trial_elr"] > 0]
+        axes[1].plot([r["step"] for r in positive],
+                     [r["aus_median"]/r["trial_elr"] for r in positive],
+                     label=label, color=color, linestyle=style, linewidth=1.5)
+    axes[0].set(title="Recorded common cosine ELR", ylabel="Trial ELR")
+    axes[0].legend(frameon=False)
+    axes[1].set(title="Returned FP32-master displacement", ylabel="Median matrix AUS / trial ELR")
+    axes[1].axhline(1, color="#727A82", linestyle=":", linewidth=1)
+    axes[1].legend(frameon=False, fontsize=9)
+    for ax in axes:
+        ax.set(xlim=(0, 11550), xlabel="Training step")
+        ax.axvline(5000, color="#727A82", linestyle=":", linewidth=1)
+        ax.grid(axis="y", color="#DFE3E7", linewidth=.65)
+    for ext in ("png", "pdf"):
+        fig.savefig(output/f"elr_aus.{ext}", dpi=190)
+    plt.close(fig)
+
+
+def report(source, output, training=None):
     import matplotlib
 
     matplotlib.use("Agg")
@@ -127,6 +229,27 @@ def report(source, output):
     for extension in ("png", "pdf"):
         fig.savefig(output/f"validation.{extension}", dpi=190)
     plt.close(fig)
+    # A separate late panel stays legible in short reports and slides.
+    fig, ax = plt.subplots(figsize=(7.2, 4.2), layout="constrained")
+    for arm in ARMS:
+        label, color, style = STYLES[arm]
+        ax.plot(STEPS, curves[arm], label=label, color=color, linestyle=style, linewidth=1.8)
+    ax.set(xlim=(9000, 11550), ylim=(min(late_values)-.004, max(late_values)+.004),
+           xlabel="Training step", ylabel="Validation loss", title="Late validation after the step-5000 switch")
+    ax.legend(frameon=False, ncol=2, fontsize=9)
+    ax.grid(axis="y", color="#DFE3E7", linewidth=.65)
+    for extension in ("png", "pdf"):
+        fig.savefig(output/f"validation_late.{extension}", dpi=190)
+    plt.close(fig)
+    with (output/"summary.csv").open("w", newline="") as stream:
+        writer = csv.writer(stream, lineterminator="\n")
+        writer.writerow(["arm", "job", "final_validation", "late_mean", "elapsed", "final_minus_AA"])
+        for arm in ARMS:
+            row = data["runs"][arm]
+            writer.writerow([arm, row["job"], row["final_loss"], row["late_mean"], row["elapsed"],
+                             row["final_loss"]-data["runs"]["AA"]["final_loss"]])
+    if training is not None:
+        report_training(training, data, output)
     print(json.dumps(differences, indent=2))
 
 
@@ -134,5 +257,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--training", type=Path)
     args = parser.parse_args()
-    report(args.source, args.output)
+    report(args.source, args.output, args.training)

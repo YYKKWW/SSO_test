@@ -1,0 +1,399 @@
+{
+  "observed_at": "2026-12-05T20:19:36.068329+08:00",
+  "source_commit": "a756148cc021e34409e798fbef23e4ca488c1f38",
+  "origin": {
+    "source_project": "/home/u3013198/projects/SSO_test-elr-crossover-20261204-v2",
+    "source_commit": "6caac3d8ab5af088b73e0d1a91f576e01f12d153",
+    "created_at": "2026-12-05T20:02:36.930537+08:00",
+    "note": "Independent current-tree snapshot; old ancestry is incomplete, failed clone retained outside runtime; model/data unchanged"
+  },
+  "maximum_gpus": 2,
+  "validation_jobs": {
+    "gates": "4556116",
+    "main": "4556119"
+  },
+  "validation_accounting": {
+    "gates": {
+      "job": "4556116",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:17",
+      "start": "2026-12-05T20:13:05",
+      "end": "2026-12-05T20:13:22",
+      "node": "GPI-2-3"
+    },
+    "main": {
+      "job": "4556119",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00",
+      "start": "Unknown",
+      "end": "Unknown",
+      "node": "None assigned"
+    }
+  },
+  "gates_passed": true,
+  "gate_verification": {
+    "passed": true,
+    "mode": "gates",
+    "source_commit": "a756148cc021e34409e798fbef23e4ca488c1f38",
+    "prefix_pairs": [],
+    "runs": {
+      "AA": {
+        "job": "4556114",
+        "report": {
+          "steps": 8,
+          "logical_matrices": 196,
+          "norm_measurements": 3136,
+          "aus_measurements": 1568,
+          "maximum_relative_norm_continuity_error": 0.0,
+          "max_trial_elr_lr_error": 4.452886059880257e-09,
+          "vector_scalar_measurements": 25088,
+          "fields": [
+            "gradient_radial_cosine",
+            "gradient_norm",
+            "momentum_radial_cosine",
+            "momentum_norm",
+            "nesterov_source_radial_cosine",
+            "nesterov_source_norm",
+            "lmo_input_radial_cosine",
+            "lmo_input_norm",
+            "polar_radial_cosine",
+            "polar_norm",
+            "descent_radial_cosine",
+            "descent_norm",
+            "trial_elr",
+            "aus",
+            "nominal_lr",
+            "relative_returned_displacement"
+          ],
+          "audit_records": 264,
+          "arm": "AA",
+          "switch_after": 4,
+          "postprojection": false,
+          "aus_control": false,
+          "matrix_schedule": "air",
+          "schedule_steps_verified": 8,
+          "full_horizon": 11445,
+          "full_executed_sum": 62.8325,
+          "peak": 0.018646907398475916,
+          "terminal": 0.001
+        },
+        "initial": {
+          "schema": 1,
+          "completed_optimizer_updates": 0,
+          "model_sha256": "8044eb2f79da521a0597733965fbaa61e8e0584c6a4545d10ea57fade8a7063f",
+          "buffers_sha256": "2e6f384bfbb39a3b5946fd90cad11b9d6379b9ad9ff85008d58b5275e3fd89e1",
+          "optimizer_sha256": "431ddd215b2e230cba155c4100e7c52eda906112903461415790e16ef9554ac8",
+          "gradients_sha256": "1b8c5db58255c0d1fd9aac3f44d2d759e8ba9709970cee0c4debc26ad982f93e",
+          "rng_sha256": "80c15b56bc291da0e61d33519fbc823d393232a5df60e986f95adcb0bc3ab6a8",
+          "consumed_train_samples_before_outer_increment": 0,
+          "horizon": 11445,
+          "warmup": 229,
+          "note": "Taken inside the chained optimizer hook; shared-prefix comparisons omit experiment labels."
+        },
+        "switch": {
+          "schema": 1,
+          "completed_optimizer_updates": 4,
+          "model_sha256": "25e5544414ab1489411488a999f3e37e2c7f3674dba59a943b4fbb24f647d175",
+          "buffers_sha256": "2e6f384bfbb39a3b5946fd90cad11b9d6379b9ad9ff85008d58b5275e3fd89e1",
+          "optimizer_sha256": "bb67d04896066a97a658b0ef16d26af2a975394fea56ad314824f476032f4b43",
+          "gradients_sha256": "50c48c059d1a9238dd36d71c53144bbe9b66e968de5fba9b222d2b2a86ac7108",
+          "rng_sha256": "80c15b56bc291da0e61d33519fbc823d393232a5df60e986f95adcb0bc3ab6a8",
+          "consumed_train_samples_before_outer_increment": 384,
+          "horizon": 11445,
+          "warmup": 229,
+          "note": "Taken inside the chained optimizer hook; shared-prefix comparisons omit experiment labels."
+        }
+      },
+      "BB": {
+        "job": "4556115",
+        "report": {
+          "steps": 8,
+          "logical_matrices": 196,
+          "norm_measurements": 3136,
+          "aus_measurements": 1568,
+          "maximum_relative_norm_continuity_error": 0.0,
+          "max_trial_elr_lr_error": 3.7834979593753815e-09,
+          "vector_scalar_measurements": 25088,
+          "fields": [
+            "gradient_radial_cosine",
+            "gradient_norm",
+            "momentum_radial_cosine",
+            "momentum_norm",
+            "nesterov_source_radial_cosine",
+            "nesterov_source_norm",
+            "lmo_input_radial_cosine",
+            "lmo_input_norm",
+            "polar_radial_cosine",
+            "polar_norm",
+            "descent_radial_cosine",
+            "descent_norm",
+            "trial_elr",
+            "aus",
+            "nominal_lr",
+            "relative_returned_displacement"
+          ],
+          "audit_records": 264,
+          "arm": "BB",
+          "switch_after": 4,
+          "postprojection": false,
+          "aus_control": false,
+          "matrix_schedule": "air",
+          "schedule_steps_verified": 8,
+          "full_horizon": 11445,
+          "full_executed_sum": 62.8325,
+          "peak": 0.018646907398475916,
+          "terminal": 0.001
+        },
+        "initial": {
+          "schema": 1,
+          "completed_optimizer_updates": 0,
+          "model_sha256": "8044eb2f79da521a0597733965fbaa61e8e0584c6a4545d10ea57fade8a7063f",
+          "buffers_sha256": "2e6f384bfbb39a3b5946fd90cad11b9d6379b9ad9ff85008d58b5275e3fd89e1",
+          "optimizer_sha256": "431ddd215b2e230cba155c4100e7c52eda906112903461415790e16ef9554ac8",
+          "gradients_sha256": "1b8c5db58255c0d1fd9aac3f44d2d759e8ba9709970cee0c4debc26ad982f93e",
+          "rng_sha256": "80c15b56bc291da0e61d33519fbc823d393232a5df60e986f95adcb0bc3ab6a8",
+          "consumed_train_samples_before_outer_increment": 0,
+          "horizon": 11445,
+          "warmup": 229,
+          "note": "Taken inside the chained optimizer hook; shared-prefix comparisons omit experiment labels."
+        },
+        "switch": {
+          "schema": 1,
+          "completed_optimizer_updates": 4,
+          "model_sha256": "464b8e617ec1cfbf23089447d9ea9f85f9823d09ff1174f57726836d2a3f72e0",
+          "buffers_sha256": "2e6f384bfbb39a3b5946fd90cad11b9d6379b9ad9ff85008d58b5275e3fd89e1",
+          "optimizer_sha256": "266f3b317c742a5336b593dbca4ccc5e5abf5eb90781166ac836076996b39ac0",
+          "gradients_sha256": "fc3c92ddafc6025c06d7eca5b3d2f176a6ac67f7007e72e0434a377351e522ef",
+          "rng_sha256": "80c15b56bc291da0e61d33519fbc823d393232a5df60e986f95adcb0bc3ab6a8",
+          "consumed_train_samples_before_outer_increment": 384,
+          "horizon": 11445,
+          "warmup": 229,
+          "note": "Taken inside the chained optimizer hook; shared-prefix comparisons omit experiment labels."
+        }
+      }
+    }
+  },
+  "unchanged_model_source_files": 2197,
+  "all_original_model_sources_identical": true,
+  "free_gib": 22.9150390625,
+  "runs": [
+    {
+      "job": "4556114",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:06:26",
+      "start": "2026-12-05T20:05:46",
+      "end": "2026-12-05T20:12:12",
+      "node": "SPG-7-2",
+      "arm": "AA",
+      "gate": true,
+      "config_sha256": "d292c83b641b369a93c7824d258dd645a0d36fcef37a18c21eb1f271b77105dc",
+      "dependency": null,
+      "last_logged_training_step": 8,
+      "health": {
+        "nan": 0,
+        "skipped": 0
+      },
+      "shared_with_cosine": {
+        "model": true,
+        "training": false,
+        "numerics": true,
+        "initialization": true,
+        "train_iters": true,
+        "warmup_iters": true,
+        "train_prefix": true,
+        "valid_prefix": true,
+        "tokenizer": true
+      },
+      "matrix_schedule": {
+        "kind": "air",
+        "horizon": 11445,
+        "warmup": 229,
+        "terminal": 0.001,
+        "peak": 0.018646907398475916,
+        "alpha_ratio": 0.125,
+        "calibration": "matched_sum",
+        "reference_peak": 0.01,
+        "reference_kind": "cosine",
+        "reference_sum": 62.83250000000001,
+        "paper": "https://arxiv.org/abs/2610.40362v2",
+        "indexing": "completed updates before current optimizer update",
+        "scope": "hidden matrix groups only; auxiliary cosine unchanged",
+        "executed_sum": 62.8325,
+        "last_executed": 0.0010003496583527597,
+        "reference_last_executed": 0.0010000001765250162
+      }
+    },
+    {
+      "job": "4556115",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:06:23",
+      "start": "2026-12-05T20:05:46",
+      "end": "2026-12-05T20:12:09",
+      "node": "SPG-7-2",
+      "arm": "BB",
+      "gate": true,
+      "config_sha256": "2d50da5d58c7881698f6e138e924191ebf804a819e5092385e3ff2ef43c93bf2",
+      "dependency": null,
+      "last_logged_training_step": 8,
+      "health": {
+        "nan": 0,
+        "skipped": 0
+      },
+      "shared_with_cosine": {
+        "model": true,
+        "training": false,
+        "numerics": true,
+        "initialization": true,
+        "train_iters": true,
+        "warmup_iters": true,
+        "train_prefix": true,
+        "valid_prefix": true,
+        "tokenizer": true
+      },
+      "matrix_schedule": {
+        "kind": "air",
+        "horizon": 11445,
+        "warmup": 229,
+        "terminal": 0.001,
+        "peak": 0.018646907398475916,
+        "alpha_ratio": 0.125,
+        "calibration": "matched_sum",
+        "reference_peak": 0.01,
+        "reference_kind": "cosine",
+        "reference_sum": 62.83250000000001,
+        "paper": "https://arxiv.org/abs/2610.40362v2",
+        "indexing": "completed updates before current optimizer update",
+        "scope": "hidden matrix groups only; auxiliary cosine unchanged",
+        "executed_sum": 62.8325,
+        "last_executed": 0.0010003496583527597,
+        "reference_last_executed": 0.0010000001765250162
+      }
+    },
+    {
+      "job": "4556117",
+      "state": "RUNNING",
+      "exit_code": "0:0",
+      "elapsed": "00:06:00",
+      "start": "2026-12-05T20:13:35",
+      "end": "Unknown",
+      "node": "SPG-7-2",
+      "arm": "AA",
+      "gate": false,
+      "config_sha256": "aef722a68a0badf6d88efa67c4a0cbb65fc11840043933e6908e0121b0f07cad",
+      "dependency": "afterok:4556116",
+      "last_logged_training_step": 50,
+      "health": {
+        "nan": 0,
+        "skipped": 0
+      },
+      "shared_with_cosine": {
+        "model": true,
+        "training": true,
+        "numerics": true,
+        "initialization": true,
+        "train_iters": true,
+        "warmup_iters": true,
+        "train_prefix": true,
+        "valid_prefix": true,
+        "tokenizer": true
+      },
+      "matrix_schedule": {
+        "kind": "air",
+        "horizon": 11445,
+        "warmup": 229,
+        "terminal": 0.001,
+        "peak": 0.018646907398475916,
+        "alpha_ratio": 0.125,
+        "calibration": "matched_sum",
+        "reference_peak": 0.01,
+        "reference_kind": "cosine",
+        "reference_sum": 62.83250000000001,
+        "paper": "https://arxiv.org/abs/2610.40362v2",
+        "indexing": "completed updates before current optimizer update",
+        "scope": "hidden matrix groups only; auxiliary cosine unchanged",
+        "executed_sum": 62.8325,
+        "last_executed": 0.0010003496583527597,
+        "reference_last_executed": 0.0010000001765250162
+      }
+    },
+    {
+      "job": "4556118",
+      "state": "RUNNING",
+      "exit_code": "0:0",
+      "elapsed": "00:06:00",
+      "start": "2026-12-05T20:13:35",
+      "end": "Unknown",
+      "node": "SPG-7-2",
+      "arm": "BB",
+      "gate": false,
+      "config_sha256": "5b40c7a74539544c3de8f4332e6b3321cf0f56b6f93c83e83816055fbec760d7",
+      "dependency": "afterok:4556116",
+      "last_logged_training_step": 50,
+      "health": {
+        "nan": 0,
+        "skipped": 0
+      },
+      "shared_with_cosine": {
+        "model": true,
+        "training": true,
+        "numerics": true,
+        "initialization": true,
+        "train_iters": true,
+        "warmup_iters": true,
+        "train_prefix": true,
+        "valid_prefix": true,
+        "tokenizer": true
+      },
+      "matrix_schedule": {
+        "kind": "air",
+        "horizon": 11445,
+        "warmup": 229,
+        "terminal": 0.001,
+        "peak": 0.018646907398475916,
+        "alpha_ratio": 0.125,
+        "calibration": "matched_sum",
+        "reference_peak": 0.01,
+        "reference_kind": "cosine",
+        "reference_sum": 62.83250000000001,
+        "paper": "https://arxiv.org/abs/2610.40362v2",
+        "indexing": "completed updates before current optimizer update",
+        "scope": "hidden matrix groups only; auxiliary cosine unchanged",
+        "executed_sum": 62.8325,
+        "last_executed": 0.0010003496583527597,
+        "reference_last_executed": 0.0010000001765250162
+      }
+    }
+  ],
+  "final_air_loss_available": false,
+  "live_schedule_checks": {
+    "AA": {
+      "initial_numeric_state_matches_cosine": {
+        "model_sha256": true,
+        "buffers_sha256": true,
+        "optimizer_sha256": true,
+        "gradients_sha256": true,
+        "rng_sha256": true
+      },
+      "flushed_steps_verified": 300,
+      "last_verified_matrix_elr": 0.0180098507553339,
+      "last_verified_trial_elr": 0.0180098507553339
+    },
+    "BB": {
+      "initial_numeric_state_matches_cosine": {
+        "model_sha256": true,
+        "buffers_sha256": true,
+        "optimizer_sha256": true,
+        "gradients_sha256": true,
+        "rng_sha256": true
+      },
+      "flushed_steps_verified": 300,
+      "last_verified_matrix_elr": 0.0180098507553339,
+      "last_verified_trial_elr": 0.0180098507553339
+    }
+  },
+  "additional_checked_at": "2026-12-05T20:50:57.104569+08:00"
+}

@@ -7,6 +7,7 @@ protocols and historical results are kept separate.
 | Start here | What it contains |
 |---|---|
 | **[Results overview](docs/experiments/FROBENIUS_3B_6B_SUMMARY.md)** | Key 3B/6B comparisons, curves and next tests |
+| **[AIR 3B schedule pair](docs/experiments/AIR_ELR_PLAN_20261205.md)** | MuonH-style 4556117 and MCSD + unit-F 4556118 running after passed gates; matched cumulative ELR, two H20s total |
 | **[Completed common-ELR crossover](docs/experiments/ELR_CROSSOVER_RESULTS_20261205.md)** | All four 3B arms verified; AA 3.458612, BB 3.461124, BA 3.459497, AB 3.458847; paired audits and second-seed plan |
 | **[Step size and river-valley hypotheses](docs/experiments/PROJECTION_LR_RIVER_VALLEY_20261204.md)** | Measured LR/ELR versus loss gap; a proposed dual-direction crossover and cross-architecture observers |
 | **[LMO projection four-way comparison](docs/experiments/LMO_PROJECTION_FOUR_WAY_20261203.md)** | All four historical pre/post combinations at 3B; latest canonical pair shown separately |
@@ -27,6 +28,12 @@ protocols and historical results are kept separate.
 | [Algorithms](docs/experiments/OPTIMIZER_PSEUDOCODE_GUIDE.md) | Pseudocode and implementation paths |
 | [Complete history](docs/experiments/ALL_EXPERIMENTS.md) | LR/momentum/seed coverage, older protocols and cancellations |
 | [Related work](docs/experiments/FROBENIUS_RELATED_WORK.md) | Recent papers, applicability and testable hypotheses |
+
+**December 5, 20:50 UTC+8:** the matched-cumulative AIR pair is running on
+two H20s after both CUDA gates and CPU verification passed. AA **4556117**
+and BB **4556118** have their actual AIR sequence verified through update 300;
+their initial numerical states match cosine exactly. No full-budget AIR outcome is
+claimed. [Configuration, checked status and comparison controls](docs/experiments/AIR_ELR_PLAN_20261205.md).
 
 **December 5, final crossover readout:** all four common-ELR/no-postprojection
 3B arms completed and passed shared-prefix verification. B-to-A improves

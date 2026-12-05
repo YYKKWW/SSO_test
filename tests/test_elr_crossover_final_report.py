@@ -55,3 +55,34 @@ def test_inconsistent_data_is_rejected(tmp_path, mutation):
     target.write_text(json.dumps(data))
     with pytest.raises(ValueError):
         REPORT.load_results(target)
+
+
+def test_complete_training_curve_and_matching_provenance():
+    data = REPORT.load_results(RESULTS)
+    training = REPORT.load_training(RESULTS.with_name("training.json"), data)
+    assert training["final_logged_training_step"] == 11440
+    for left, right in (("AA", "AB"), ("BB", "BA")):
+        a = [(r["step"], r["loss"]) for r in training["runs"][left]["training"] if r["step"] <= 5000]
+        b = [(r["step"], r["loss"]) for r in training["runs"][right]["training"] if r["step"] <= 5000]
+        assert a == b
+    assert len(training["runs"]["AA"]["training"]) == 1145
+
+
+@pytest.mark.parametrize("mutation", ["provenance", "job", "missing_point", "nonfinite", "bad_quantiles"])
+def test_inconsistent_training_is_rejected(tmp_path, mutation):
+    data = REPORT.load_results(RESULTS)
+    training = json.loads(RESULTS.with_name("training.json").read_text())
+    if mutation == "provenance":
+        training["source_commit"] = "different source"
+    elif mutation == "job":
+        training["runs"]["AA"]["job"] = "1"
+    elif mutation == "missing_point":
+        training["runs"]["AA"]["training"].pop()
+    elif mutation == "nonfinite":
+        training["runs"]["AA"]["training"][0]["loss"] = float("nan")
+    else:
+        training["runs"]["AA"]["geometry"][0]["aus_p10"] = 1.
+    target = tmp_path/"training.json"
+    target.write_text(json.dumps(training))
+    with pytest.raises(ValueError):
+        REPORT.load_training(target, data)

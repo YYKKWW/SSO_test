@@ -25,12 +25,16 @@ R=sqrt(D_out), matrix peak ELR=0.010, 229-step warmup and the unchanged
 initialization; data order and auxiliary AdamW are shared. Only the LMO
 input rule switches, after update 5000; no momentum reset or LR restart.
 
-| Arm | Before / after step 5000 | Job | Final val. loss | Late mean | H20 elapsed |
-|---|---|---:|---:|---:|---|
-| AA | Ambient / ambient | 4545791 | **3.458612** | 3.476125 | 18:50:09 |
-| BB | Projected / projected | 4545792 | 3.461124 | 3.478272 | 18:59:58 |
-| BA | Projected / ambient | 4545793 | 3.459497 | 3.476863 | 18:57:15 |
-| AB | Ambient / projected | 4545794 | 3.458847 | **3.476101** | 18:48:51 |
+| Arm | Before / after step 5000 | Job | Train mean* | Final val. loss | Late val. mean | H20 elapsed |
+|---|---|---:|---:|---:|---:|---|
+| AA | Ambient / ambient | 4545791 | **3.431872** | **3.458612** | 3.476125 | 18:50:09 |
+| BB | Projected / projected | 4545792 | 3.434159 | 3.461124 | 3.478272 | 18:59:58 |
+| BA | Projected / ambient | 4545793 | 3.432474 | 3.459497 | 3.476863 | 18:57:15 |
+| AB | Ambient / projected | 4545794 | 3.432123 | 3.458847 | **3.476101** | 18:48:51 |
+
+*Training mean covers updates 11241--11440 (20 logged interval averages).
+Training is logged through 11440, not 11445; no final training point was
+fabricated. This is a different metric/window from validation.
 
 Late mean uses 9000:200:11400 plus 11445 (14 correlated evaluations).
 AB's late-mean advantage over AA is only **0.000024** and its endpoint
@@ -39,8 +43,47 @@ is worse by **0.000235**. Treat this as a near-tie, not a performance win.
 ![Common-ELR crossover validation](elr_crossover_final_20261205/validation.png)
 
 [Vector figure](elr_crossover_final_20261205/validation.pdf) |
+[Standalone late panel](elr_crossover_final_20261205/validation_late.pdf) |
 [All 58 evaluations per arm](elr_crossover_final_20261205/validation.csv) |
+[Summary table CSV](elr_crossover_final_20261205/summary.csv) |
 [Exact paired contrasts](elr_crossover_final_20261205/contrasts.json)
+
+## Training And Actual Update Size
+
+![Training loss and difference](elr_crossover_final_20261205/training.png)
+
+The display uses a **trailing 200-update mean** without future data. The
+source export retains all **1,145** logged losses per arm: update 1,
+updates 2--10, then 10-update intervals. Raw interval losses are in
+[training CSV](elr_crossover_final_20261205/training.csv) and the
+[export with source-log hashes](elr_crossover_final_20261205/training.json).
+[Training summary](elr_crossover_final_20261205/training_summary.csv) and
+[vector training figure](elr_crossover_final_20261205/training.pdf) are separate
+from the unsmoothed validation curves.
+
+The final 200-update training means have the same ordering as final
+validation: AA, AB, BA, BB. The reversal is therefore also visible in
+training, not only the selected validation endpoint. This remains one seed
+and is not independent statistical replication.
+
+<details>
+<summary>Recorded ELR and actual AUS diagnostic</summary>
+
+![Recorded ELR and actual AUS](elr_crossover_final_20261205/elr_aus.png)
+
+All four runs share the recorded trial ELR. Actual returned AUS is not
+controlled: here it is the **unit-normalized FP32-master chord**, not an
+angle in radians or a BF16 model displacement. The per-matrix median AUS/ELR
+changes with the input rule and approaches one late. At update 11440 it is
+approximately 0.99984 (AA), 0.99999 (BB), 0.99983 (BA), and 0.99999 (AB).
+This does not establish that earlier actual-step differences are irrelevant.
+
+[ELR/AUS CSV](elr_crossover_final_20261205/elr_aus.csv) |
+[Vector figure](elr_crossover_final_20261205/elr_aus.pdf).
+Geometry is sampled at each logged interval's last update, not averaged
+over the training-loss window. Every-matrix source arrays remain on H20.
+
+</details>
 
 ## What The Switches Show
 
@@ -118,15 +161,17 @@ These common-ELR/no-postprojection runs are separate from the earlier
 ```bash
 python scripts/manifold/report_elr_crossover_final.py \
   docs/experiments/elr_crossover_final_20261205/results.json \
-  docs/experiments/elr_crossover_final_20261205
+  docs/experiments/elr_crossover_final_20261205 \
+  --training docs/experiments/elr_crossover_final_20261205/training.json
 ```
 
 ## Next Test: A Frozen Second Seed
 
 **Subsequent user-requested follow-up:** an
-[AIR schedule comparison](AIR_ELR_PLAN_20261205.md) is now prepared locally.
+[AIR schedule comparison](AIR_ELR_PLAN_20261205.md) is now running as
+AA **4556117** and BB **4556118**, after both CUDA gates and CPU verification passed.
 Keep that schedule intervention separate from the second-seed replication
-below; neither batch has been submitted.
+below; no second-seed runs have been submitted.
 
 **Recommended, not submitted:** repeat AA/BB/BA/AB at **seed 2026**, keeping
 all other settings, the step-5000 switch and full 3B budget unchanged.

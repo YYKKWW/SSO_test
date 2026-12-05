@@ -1,5 +1,15 @@
 # Frobenius Sphere Experiments
 
+**AIR pair running December 5, 20:50 UTC+8:**
+[Matched-cumulative AIR study](AIR_ELR_PLAN_20261205.md): MuonH-style AA
+**4556117** and MCSD + unit-F BB **4556118** have AIR traces verified through
+update 300 after both
+CUDA gates and CPU initial-state verification passed. Two H20s total;
+width 256, 3B, seed 1234, beta=0.95 Nesterov. Matrix peak ELR is 0.0186469074,
+terminal 0.001, cumulative amount matched to cosine. Auxiliary AdamW stays
+unchanged. Full initial numerical states match cosine exactly. No new
+full-budget validation endpoint is claimed.
+
 **Completed December 5:** [Common-ELR crossover results](ELR_CROSSOVER_RESULTS_20261205.md).
 All four full 3B runs and final prefix/trace verification passed. Final loss:
 AA **3.458612**, BB **3.461124**, BA **3.459497**, AB **3.458847**.
@@ -10,10 +20,10 @@ but does not catch AA. Switching A to B nearly matches AA (late difference
 hybrid advantage. A frozen seed-2026 replication is recommended, **not submitted**.
 The [launch protocol](ELR_CROSSOVER_3B_20261204.md) and December 4 startup
 receipt remain archived separately; cleanup recovered 14.014 GiB.
-The subsequently requested [AIR schedule follow-up](AIR_ELR_PLAN_20261205.md)
-is prepared locally: matched-cumulative AIR has peak 0.0186469074 versus
-cosine 0.010, with terminal 0.001. Batch selection is pending; no AIR jobs
-have been submitted.
+The completed report now includes all logged training losses, trailing
+training-mean curves, raw validation/late detail, and actual ELR/AUS
+diagnostics, with CSV and vector exports. These completed cosine results
+are kept separate from the running AIR pair above.
 
 **Step-size analysis, December 4:**
 [Measured LR/ELR and river-valley test plan](PROJECTION_LR_RIVER_VALLEY_20261204.md).
