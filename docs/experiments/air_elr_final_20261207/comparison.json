@@ -1,0 +1,16 @@
+{
+  "AA": {
+    "final_air_minus_cosine": 0.002661999999999942,
+    "late_air_minus_cosine": 0.0043520714285714135,
+    "late_air_worse": 13
+  },
+  "BB": {
+    "final_air_minus_cosine": 0.008541000000000132,
+    "late_air_minus_cosine": 0.00980385714285692,
+    "late_air_worse": 14
+  },
+  "final_projected_minus_ambient": {
+    "cosine": 0.0025119999999998477,
+    "air": 0.008391000000000037
+  }
+}

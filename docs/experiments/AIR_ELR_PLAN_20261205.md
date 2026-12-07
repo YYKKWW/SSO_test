@@ -1,5 +1,11 @@
 # AIR ELR Follow-Up
 
+**Completed and verified December 7:** both full 3B jobs and final CPU
+verification passed. AIR final losses are 3.461274 (A) and 3.469665 (B),
+worse than their cosine controls. See the
+[complete results and tuning decision](AIR_ELR_RESULTS_20261207.md).
+The launch and early-progress snapshots below are preserved as dated history.
+
 **Checked December 5, 2026, 20:50 UTC+8.** Both full 3B AIR jobs are running
 on SPG-7-2 after their CUDA gates and CPU verification passed. Each reached
 at least 300 updates with the executed AIR schedule verified. No full-budget AIR endpoint is available;

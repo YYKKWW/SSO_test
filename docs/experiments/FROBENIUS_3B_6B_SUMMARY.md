@@ -1,5 +1,12 @@
 # Frobenius Sphere Experiments
 
+**Completed AIR comparison, December 7:**
+[Full 3B results](AIR_ELR_RESULTS_20261207.md). AIR A/B finish at
+**3.461274 / 3.469665**, versus cosine **3.458612 / 3.461124**.
+Both late means are also worse; final trace verification passed.
+The default alpha=K/8 configuration is not a gain here. Shape tuning is
+proposed, not submitted; the separate MLA comparison retains cosine.
+
 **AIR pair running December 5, 20:50 UTC+8:**
 [Matched-cumulative AIR study](AIR_ELR_PLAN_20261205.md): MuonH-style AA
 **4556117** and MCSD + unit-F BB **4556118** have AIR traces verified through
