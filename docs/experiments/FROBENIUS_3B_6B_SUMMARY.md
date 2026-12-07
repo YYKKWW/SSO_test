@@ -1,5 +1,13 @@
 # Frobenius Sphere Experiments
 
+**Dense MLA full 3B pair, December 7, 19:20 UTC+8:**
+[Protocol and verified startup](MLA_3B_PROTOCOL_20261207.md).
+Ambient A **4566405** and projected B **4566406** have reached update 70;
+both H20 gates and paired CPU checks passed. Each uses one H20, cosine
+peak 0.010, seed 1234 and beta=0.95 Nesterov. The measured dense MLA model
+has 75,027,712 parameters and 280 logical matrices. Every-step G/M/S/polar
+and AUS diagnostics are enabled. No completed MLA loss is available yet.
+
 **Completed AIR comparison, December 7:**
 [Full 3B results](AIR_ELR_RESULTS_20261207.md). AIR A/B finish at
 **3.461274 / 3.469665**, versus cosine **3.458612 / 3.461124**.
@@ -7,7 +15,7 @@ Both late means are also worse; final trace verification passed.
 The default alpha=K/8 configuration is not a gain here. Shape tuning is
 proposed, not submitted; the separate MLA comparison retains cosine.
 
-**AIR pair running December 5, 20:50 UTC+8:**
+**Archived AIR startup, December 5, 20:50 UTC+8:**
 [Matched-cumulative AIR study](AIR_ELR_PLAN_20261205.md): MuonH-style AA
 **4556117** and MCSD + unit-F BB **4556118** have AIR traces verified through
 update 300 after both
@@ -30,7 +38,7 @@ receipt remain archived separately; cleanup recovered 14.014 GiB.
 The completed report now includes all logged training losses, trailing
 training-mean curves, raw validation/late detail, and actual ELR/AUS
 diagnostics, with CSV and vector exports. These completed cosine results
-are kept separate from the running AIR pair above.
+are kept separate from the later AIR comparison above.
 
 **Step-size analysis, December 4:**
 [Measured LR/ELR and river-valley test plan](PROJECTION_LR_RIVER_VALLEY_20261204.md).
@@ -38,8 +46,8 @@ From step 5000, LR and projected-minus-ambient loss have descriptive Pearson
 r=-0.980, consistent with projection becoming less favorable as steps shrink.
 All-point Pearson is +0.074 and phase behavior differs; this is not a causal
 LR test. That earlier analysis did not submit jobs; the subsequently
-authorized crossover batch is recorded above. Dense MLA/Gated-DeltaNet
-observers remain proposals, not submitted work.
+authorized crossover batch is recorded above. Dense MLA has since been
+submitted as the full 3B pair above; Gated DeltaNet remains a proposal.
 
 **Completed four-way inventory, December 3:**
 [LMO pre/post projection comparison](LMO_PROJECTION_FOUR_WAY_20261203.md)
