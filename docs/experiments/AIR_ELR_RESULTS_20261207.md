@@ -55,6 +55,12 @@ in the AIR results JSON; final validation remains the primary outcome.
 
 ## Is Tuning Worthwhile?
 
+**Follow-up running December 7:** the user-authorized alpha=K/2 pair is
+running as **4566495 / 4566496**, after passed matched H20 gates. Shared
+settings remain unchanged; no new endpoint is available.
+[Frozen configuration and job record](AIR_HALF_3B_20261207.md).
+The candidate statuses below describe the earlier readout before this submission.
+
 Yes, but use a small **shape** study rather than declaring 0.018647 optimal.
 For this exact horizon, changing alpha while preserving cumulative ELR,
 terminal 0.001 and warmup gives the following calibrated peaks:
@@ -70,8 +76,9 @@ Prioritize one matched A/B pair at alpha=K/2 if returning to AIR. Do not
 change alpha, terminal, seed and architecture simultaneously. Same-peak
 AIR at 0.010 is a different practical-recipe test: its cumulative amount
 is only 59.84% of the current cosine, so it cannot isolate shape alone.
-No new AIR jobs were submitted for this readout; the user-requested MLA
-3B comparison takes priority and keeps cosine fixed.
+No new AIR jobs were submitted during the original readout. The subsequently
+authorized alpha=K/2 follow-up is recorded above; the separate MLA comparison
+keeps cosine fixed.
 
 ## Verification
 

@@ -1,5 +1,15 @@
 # Frobenius Sphere Experiments
 
+**AIR shape follow-up running December 7, 20:04 UTC+8:**
+[alpha/K=1/2 matched 3B pair](AIR_HALF_3B_20261207.md), jobs
+**4566495 / 4566496**, both at update 90 after the two single-H20 gates and
+paired CPU verification passed. No NaNs/skips; initial model, buffers,
+optimizer, gradients and RNG match the previous AIR exactly.
+Only alpha and its calibrated peak change: 0.0132048439, same cumulative
+ELR 62.8325, terminal 0.001 and 229-step warmup. Width 256, seed 1234,
+beta=0.95 Nesterov and all original GQA settings are preserved.
+No new full-budget outcome is available; the MLA pair is unchanged.
+
 **Dense MLA full 3B pair, December 7, 19:20 UTC+8:**
 [Protocol and verified startup](MLA_3B_PROTOCOL_20261207.md).
 Ambient A **4566405** and projected B **4566406** have reached update 70;
@@ -13,7 +23,8 @@ and AUS diagnostics are enabled. No completed MLA loss is available yet.
 **3.461274 / 3.469665**, versus cosine **3.458612 / 3.461124**.
 Both late means are also worse; final trace verification passed.
 The default alpha=K/8 configuration is not a gain here. Shape tuning is
-proposed, not submitted; the separate MLA comparison retains cosine.
+proposed at that readout; the subsequently authorized K/2 pair is recorded
+above. The separate MLA comparison retains cosine.
 
 **Archived AIR startup, December 5, 20:50 UTC+8:**
 [Matched-cumulative AIR study](AIR_ELR_PLAN_20261205.md): MuonH-style AA

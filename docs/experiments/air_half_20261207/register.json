@@ -1,0 +1,53 @@
+{
+  "source_commit": "5b17e6582abfbafea2f2f5000922e662ac7e8c2c",
+  "maximum_gpus": 2,
+  "full_steps": 11445,
+  "processed_tokens": 3000238080,
+  "width": 256,
+  "seed": 1234,
+  "arms": [
+    "AA",
+    "BB"
+  ],
+  "matrix_schedule": "air",
+  "architecture": "gqa",
+  "runs": [
+    {
+      "job": "4566492",
+      "arm": "AA",
+      "gate": true,
+      "directory": "/home/u3013198/projects/SSO_test-elr-air-half-20261207/results/manifold/elrair_aa_8_91bc470f",
+      "dependency": null,
+      "config_sha256": "15faea0831ff97ff31506427ed5134acdd9a8aefad112a950f8ef46149916fc1"
+    },
+    {
+      "job": "4566493",
+      "arm": "BB",
+      "gate": true,
+      "directory": "/home/u3013198/projects/SSO_test-elr-air-half-20261207/results/manifold/elrair_bb_8_30e0d762",
+      "dependency": null,
+      "config_sha256": "e77ac0e5b27fa20ed6897da92389aabc7d75bcfc2864de28fe577ad3f28ac427"
+    },
+    {
+      "job": "4566495",
+      "arm": "AA",
+      "gate": false,
+      "directory": "/home/u3013198/projects/SSO_test-elr-air-half-20261207/results/manifold/elrair_aa_11445_2f1dc22d",
+      "dependency": "afterok:4566494",
+      "config_sha256": "8c5e1222f97c74ddf09ab0416b9d832bf443576b4c9056d8f49934b01757acdb"
+    },
+    {
+      "job": "4566496",
+      "arm": "BB",
+      "gate": false,
+      "directory": "/home/u3013198/projects/SSO_test-elr-air-half-20261207/results/manifold/elrair_bb_11445_f4d0179d",
+      "dependency": "afterok:4566494",
+      "config_sha256": "12a77044e894b5ced9883e0a380957cd84ee7eb9b4e85ffe3f3fa327e56e34e8"
+    }
+  ],
+  "inflight": null,
+  "validation_jobs": {
+    "gates": "4566494",
+    "main": "4566497"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-12-07T19:47:23.982888+08:00",
+  "source_project": "/home/u3013198/projects/SSO_test-elr-air-20261205",
+  "source_commit": "a756148cc021e34409e798fbef23e4ca488c1f38",
+  "runtime_project": "/home/u3013198/projects/SSO_test-elr-air-half-20261207",
+  "runtime_commit": "5b17e6582abfbafea2f2f5000922e662ac7e8c2c",
+  "unchanged_megatron_files": 3066,
+  "comparisons": [
+    {
+      "arm": "AA",
+      "gate": true,
+      "baseline_job": "4556114",
+      "shared_settings_identical": true
+    },
+    {
+      "arm": "BB",
+      "gate": true,
+      "baseline_job": "4556115",
+      "shared_settings_identical": true
+    },
+    {
+      "arm": "AA",
+      "gate": false,
+      "baseline_job": "4556117",
+      "shared_settings_identical": true
+    },
+    {
+      "arm": "BB",
+      "gate": false,
+      "baseline_job": "4556118",
+      "shared_settings_identical": true
+    }
+  ],
+  "schedule": {
+    "kind": "air",
+    "horizon": 11445,
+    "warmup": 229,
+    "terminal": 0.001,
+    "peak": 0.013204843901739158,
+    "alpha_ratio": 0.5,
+    "calibration": "matched_sum",
+    "reference_peak": 0.01,
+    "reference_kind": "cosine",
+    "reference_sum": 62.83250000000001,
+    "paper": "https://arxiv.org/abs/2610.40362v2",
+    "indexing": "completed updates before current optimizer update",
+    "scope": "hidden matrix groups only; auxiliary cosine unchanged",
+    "executed_sum": 62.83250000000002,
+    "last_executed": 0.0010004955085023027,
+    "reference_last_executed": 0.0010000001765250162
+  },
+  "only_intended_change": "alpha/K 1/8 to 1/2 with recalibrated peak; full ELR sum and terminal preserved"
+}
