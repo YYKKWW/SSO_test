@@ -1,5 +1,11 @@
 # Dense MLA: Full 3B Projection Comparison
 
+**Completed December 8:** both full runs and final verifier 4566407 passed.
+Ambient/projected final validation is **3.466278 / 3.479561**, with fixed
+late means **3.485244 / 3.497677**. The second-seed replication is now
+[submitted with corrected matched-AUS diagnostics](SEED2026_PROJECTION_REPLICATION_20261208.md).
+The startup snapshot below is archived history, not current queue status.
+
 **Checked December 7, 2026, 19:20 UTC+8.** Both full runs reached update
 70/11,445 without NaNs or skipped updates, after passing eight-update H20
 gates and the paired CPU verifier. This is a running experiment, not a

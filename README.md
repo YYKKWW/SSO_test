@@ -7,6 +7,7 @@ protocols and historical results are kept separate.
 | Start here | What it contains |
 |---|---|
 | **[Results overview](docs/experiments/FROBENIUS_3B_6B_SUMMARY.md)** | Key 3B/6B comparisons, curves and next tests |
+| **[Seed-2026 GQA/MLA replication](docs/experiments/SEED2026_PROJECTION_REPLICATION_20261208.md)** | Four full 3B runs submitted, two-H20 cap; corrected common-ELR/matched-AUS diagnostics and complete state restoration |
 | **[AIR alpha/K=1/2 follow-up](docs/experiments/AIR_HALF_3B_20261207.md)** | Full 3B pair 4566495/4566496 running at step 90 after passed gates; peak 0.01320484, same cumulative ELR |
 | **[Dense MLA full 3B pair](docs/experiments/MLA_3B_PROTOCOL_20261207.md)** | 75.03M, ambient vs projected LMO input; 4566405/4566406 running after verified gates; two H20s |
 | **[Completed AIR versus cosine](docs/experiments/AIR_ELR_RESULTS_20261207.md)** | Full 3B: AIR A/B 3.461274 / 3.469665; both worse than cosine; curves and proposed alpha tuning |

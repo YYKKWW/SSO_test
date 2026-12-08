@@ -1,0 +1,54 @@
+{
+  "source_commit": "56a3ae560b4c794e131561f6fb4874c391d11a78",
+  "maximum_gpus": 2,
+  "full_steps": 11445,
+  "processed_tokens": 3000238080,
+  "width": 256,
+  "seed": 2026,
+  "arms": [
+    "AA",
+    "BB"
+  ],
+  "matrix_schedule": "cosine",
+  "architecture": "mla",
+  "start_after": null,
+  "runs": [
+    {
+      "job": "4573697",
+      "arm": "AA",
+      "gate": true,
+      "directory": "/home/u3013198/projects/SSO_test-projection-replication-20261208/results/manifold/mlacmp_aa_8_b4a036c5",
+      "dependency": null,
+      "config_sha256": "e86ca3f1af135b83d4f1ca5e4e60e3311c0e5bf4d678bde39755c417a3ffa3e4"
+    },
+    {
+      "job": "4573698",
+      "arm": "BB",
+      "gate": true,
+      "directory": "/home/u3013198/projects/SSO_test-projection-replication-20261208/results/manifold/mlacmp_bb_8_dc7ddfac",
+      "dependency": null,
+      "config_sha256": "a434dea880c283ea542de72dc487060d4f8b26a98bf6a33fc9a75959b45cd001"
+    },
+    {
+      "job": "4573700",
+      "arm": "AA",
+      "gate": false,
+      "directory": "/home/u3013198/projects/SSO_test-projection-replication-20261208/results/manifold/mlacmp_aa_11445_1de8cb87",
+      "dependency": "afterok:4573699",
+      "config_sha256": "0678d525183bd2afba8a00929a8294dbcd162988784de506954fa0bed42078a5"
+    },
+    {
+      "job": "4573701",
+      "arm": "BB",
+      "gate": false,
+      "directory": "/home/u3013198/projects/SSO_test-projection-replication-20261208/results/manifold/mlacmp_bb_11445_ef62d55b",
+      "dependency": "afterok:4573699",
+      "config_sha256": "b347666a871c9060a8ed8ca1384389e98b4b6743cb694a7ce0e7502b0d061a91"
+    }
+  ],
+  "inflight": null,
+  "validation_jobs": {
+    "gates": "4573699",
+    "main": "4573702"
+  }
+}

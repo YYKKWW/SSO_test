@@ -1,0 +1,54 @@
+{
+  "source_commit": "56a3ae560b4c794e131561f6fb4874c391d11a78",
+  "maximum_gpus": 2,
+  "full_steps": 11445,
+  "processed_tokens": 3000238080,
+  "width": 256,
+  "seed": 2026,
+  "arms": [
+    "AA",
+    "BB"
+  ],
+  "matrix_schedule": "cosine",
+  "architecture": "gqa",
+  "start_after": "afterany:4573700:4573701",
+  "runs": [
+    {
+      "job": "4573786",
+      "arm": "AA",
+      "gate": true,
+      "directory": "/home/u3013198/projects/SSO_test-projection-replication-20261208/results/manifold/elrx_aa_8_cb9976f0",
+      "dependency": "afterany:4573700:4573701",
+      "config_sha256": "ccf19273a23e02ce736ccc8bd2f8ad40df9b08ada5a07bba74d96c9b1e4127f2"
+    },
+    {
+      "job": "4573787",
+      "arm": "BB",
+      "gate": true,
+      "directory": "/home/u3013198/projects/SSO_test-projection-replication-20261208/results/manifold/elrx_bb_8_c7daddb6",
+      "dependency": "afterany:4573700:4573701",
+      "config_sha256": "0d43e4a46d0689176c0a6854d2a9f579e453e1407fee7f75183a32008242b0cc"
+    },
+    {
+      "job": "4573789",
+      "arm": "AA",
+      "gate": false,
+      "directory": "/home/u3013198/projects/SSO_test-projection-replication-20261208/results/manifold/elrx_aa_11445_15b0e8e5",
+      "dependency": "afterok:4573788",
+      "config_sha256": "fab3bc8127066a6706d08ffb8389bbe90502268eba8e2511f9c58cc6afc67905"
+    },
+    {
+      "job": "4573790",
+      "arm": "BB",
+      "gate": false,
+      "directory": "/home/u3013198/projects/SSO_test-projection-replication-20261208/results/manifold/elrx_bb_11445_b7a01951",
+      "dependency": "afterok:4573788",
+      "config_sha256": "fc284f05f5deac4e3358c39905ee597ba0ca17d5e85baf8e6bbb788e22cc954c"
+    }
+  ],
+  "inflight": null,
+  "validation_jobs": {
+    "gates": "4573788",
+    "main": "4573791"
+  }
+}

@@ -1,5 +1,22 @@
 # Frobenius Sphere Experiments
 
+**Seed-2026 replication submitted December 8:**
+[Reviewed protocol and jobs](SEED2026_PROJECTION_REPLICATION_20261208.md).
+Two sequential one-H20 pairs: MLA **4573700/4573701**, then GQA
+**4573789/4573790**. Full 3B, cosine peak 0.010 and beta=0.95 Nesterov
+remain fixed; only the paired LMO-input rule differs. True matched-AUS
+same-state diagnostics are inert and separate from common-ELR training.
+Both MLA H20 gates passed; GQA is dependency-queued. No new outcome is claimed.
+
+**Completed December 8:** AIR alpha=K/2 endpoints are **3.459688/3.465014**,
+late means **3.483630/3.487624**; both remain worse than cosine. Dense MLA
+cosine endpoints are **3.466278/3.479561**, late means
+**3.485244/3.497677**. Both pairs completed all 11,445 updates, with final
+verification passed. Projected input loses all 14 late evaluations in both.
+The smaller AIR peak improves the endpoint but does not consistently improve
+the late window. The newer replication link above distinguishes geometry
+diagnostics from a performance claim; dated startup snapshots below are historical.
+
 **AIR shape follow-up running December 7, 20:04 UTC+8:**
 [alpha/K=1/2 matched 3B pair](AIR_HALF_3B_20261207.md), jobs
 **4566495 / 4566496**, both at update 90 after the two single-H20 gates and

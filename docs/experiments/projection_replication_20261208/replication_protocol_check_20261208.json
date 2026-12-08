@@ -1,0 +1,71 @@
+{
+  "checked_at": "2026-12-08T21:49:56.975114+08:00",
+  "runtime_commit": "56a3ae560b4c794e131561f6fb4874c391d11a78",
+  "production_update_AST_unchanged": true,
+  "unchanged_megatron_files": 3065,
+  "configuration_checks": [
+    {
+      "architecture": "mla",
+      "arm": "AA",
+      "gate": true,
+      "baseline_job": "4566402",
+      "shared_settings_identical_except_seed": true
+    },
+    {
+      "architecture": "mla",
+      "arm": "BB",
+      "gate": true,
+      "baseline_job": "4566403",
+      "shared_settings_identical_except_seed": true
+    },
+    {
+      "architecture": "mla",
+      "arm": "AA",
+      "gate": false,
+      "baseline_job": "4566405",
+      "shared_settings_identical_except_seed": true
+    },
+    {
+      "architecture": "mla",
+      "arm": "BB",
+      "gate": false,
+      "baseline_job": "4566406",
+      "shared_settings_identical_except_seed": true
+    },
+    {
+      "architecture": "gqa",
+      "arm": "AA",
+      "gate": true,
+      "baseline_job": "4545786",
+      "shared_settings_identical_except_seed": true
+    },
+    {
+      "architecture": "gqa",
+      "arm": "BB",
+      "gate": true,
+      "baseline_job": "4545787",
+      "shared_settings_identical_except_seed": true
+    },
+    {
+      "architecture": "gqa",
+      "arm": "AA",
+      "gate": false,
+      "baseline_job": "4545791",
+      "shared_settings_identical_except_seed": true
+    },
+    {
+      "architecture": "gqa",
+      "arm": "BB",
+      "gate": false,
+      "baseline_job": "4545792",
+      "shared_settings_identical_except_seed": true
+    }
+  ],
+  "local_tests_passed": 135,
+  "observation_changes": [
+    "Architecture-specific block coverage",
+    "Common-ELR and true matched-FP32-AUS candidates",
+    "Full training-state hashes before and after each audit"
+  ],
+  "maximum_concurrent_gpus": 2
+}
