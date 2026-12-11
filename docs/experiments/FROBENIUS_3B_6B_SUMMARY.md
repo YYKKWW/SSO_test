@@ -1,5 +1,8 @@
 # Frobenius Sphere Experiments
 
+**December 11 update:** [Paired 3B results and report](projection_review_20261211/README.md) · [Early tangent-space spectra](projection_review_20261211/SPECTRAL_GEOMETRY.md) · [Next experiments and job IDs](projection_review_20261211/METHOD.md).
+Both seeds and the GQA half-projection pair finished. The older submission notes below are historical.
+
 **Seed-2026 replication submitted December 8:**
 [Reviewed protocol and jobs](SEED2026_PROJECTION_REPLICATION_20261208.md).
 Two sequential one-H20 pairs: MLA **4573700/4573701**, then GQA

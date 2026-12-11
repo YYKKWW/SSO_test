@@ -1,5 +1,7 @@
 # Projection Replication: GQA and Dense MLA, Seed 2026
 
+**December 11:** All four runs finished. See the [paired results](projection_review_20261211/README.md). Earlier status notes are historical.
+
 **Checked December 8, 2026, 22:04 UTC+8:** both MLA full runs reached
 update 30/11,445 without NaNs/skips after their H20 gates and paired CPU
 verification passed. Both GQA full runs are submitted and dependency-queued.
